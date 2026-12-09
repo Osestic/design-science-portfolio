@@ -349,9 +349,14 @@
       about 1.0 A still gives &asymp; 165 N, four times what the 2 mm press needs.</li>
       <li><strong>Steadier reading:</strong> a short fixed hold before reading and about 10 HX711 samples instead of 3.</li>
       <li><strong>Check the travel sensor</strong> against a 0.01 mm dial indicator and shield it from room light.</li>
+      <li><strong>Increase compression depth to 4&ndash;5 mm.</strong> In the Instron data, new-ball scatter falls from &plusmn;8.7% at 2 mm to
+      &plusmn;5.8% at 4 mm and &plusmn;4.4% at 5 mm, and at 5 mm every six-spot average separated new from used (Table V3). On the POC's flat plates
+      that is about 60&ndash;105 N: inside the 150 N firmware stop, the 20 kg load cell and the motor (&asymp; 0.20 N&middot;m needed of 0.55 N&middot;m),
+      and the sensor table covers it if contact occurs before about 17 mm. Firmware change: <code>PRESS_MM</code> 2.0 &rarr; 4.0&ndash;5.0. Stay below
+      about 6 mm, where the force curve flattens and the ball recovers slowly.</li>
     </ul>
-    <p><strong>Next test:</strong> &ge; 10 good and &ge; 10 worn balls at 2 mm, three presses each, before the blind bounce test. A deeper press
-    (Table V3) may be tested later.</p>
+    <p><strong>Next test:</strong> &ge; 10 good and &ge; 10 worn balls at 2 mm and at 4&ndash;5 mm, three presses each, with the spherical seat,
+    before the blind bounce test. The design press depth is then set from whichever separates the balls better.</p>
   </section>
 
   <section class="section" id="activity-2">
