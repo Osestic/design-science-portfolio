@@ -3,73 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Introduction · CuPickle · Team 1 Design Portfolio</title>
-<meta name="description" content="CuPickle: design portfolio for a courtside pickleball ball-condition tester, Gate Reviews 1 to 3.">
+<title>Home · CuPickle · Team 1 Design Portfolio</title>
+<meta name="description" content="CuPickle: executive summary and roadmap for a courtside pickleball ball-condition tester. Final design portfolio, Team 1.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
 </head>
 <body>
 
 <header class="nav">
   <div class="container nav-inner">
     <a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-  <rect x="3" y="2" width="16" height="18" rx="6" fill="#6d7387" stroke="#d5d8e2" stroke-width="1.6"/>
-  <rect x="8.5" y="18" width="5" height="6" rx="2.2" fill="#d5d8e2"/>
-  <circle cx="20" cy="19" r="5" fill="url(#mg)"/>
-  <defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#e8ffae"/><stop offset="100%" stop-color="#c9e67a"/></linearGradient></defs>
-</svg><span>CuPickle</span></a>
+        <rect x="3" y="2" width="16" height="18" rx="6" fill="#6d7387" stroke="#d5d8e2" stroke-width="1.6"/>
+        <rect x="8.5" y="18" width="5" height="6" rx="2.2" fill="#d5d8e2"/>
+        <circle cx="20" cy="19" r="5" fill="url(#mg)"/>
+        <defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#e8ffae"/><stop offset="100%" stop-color="#c9e67a"/></linearGradient></defs>
+      </svg><span>CuPickle</span></a>
     <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Show site menu">
     <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span>Menu</label>
     <ul class="nav-links">
       <li><a href="index.html" aria-current="page">Home</a></li>
       <li class="has-menu">
         <a href="customers.html" class="menu-label" aria-haspopup="true">Customer &amp; Market Research</a>
-        <ul class="submenu" aria-label="Gate Review 1: Product Definition and Market Analysis">
-          <li class="submenu-caption">Gate Review 1</li>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
           <li><a href="customers.html">Customers &amp; Benefits</a></li>
           <li><a href="research.html">Market Research</a></li>
           <li><a href="product-definition.html">Product Definition</a></li>
           <li><a href="competition.html">Competition Analysis</a></li>
           <li><a href="value-proposition.html">Market Value Proposition</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr1-before-feedback/index.html">Gate Review 1 version (Oct. 1)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="concept.html" class="menu-label" aria-haspopup="true">Concept &amp; Prototyping</a>
-        <ul class="submenu" aria-label="Gate Review 2: Product Concept">
-          <li class="submenu-caption">Gate Review 2</li>
-          <li><a href="concept.html">Proposed Concept Description</a></li>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html">Product Concept Overview</a></li>
           <li><a href="conceptualization.html">Conceptualization Methods</a></li>
           <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
           <li><a href="concept-tree.html">Concept Tree</a></li>
           <li><a href="top-concepts.html">Top Concepts</a></li>
           <li><a href="downselection.html">Downselection</a></li>
           <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
-          <li><a href="social-impact.html">Social Impact Statement</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr2-before-feedback/concept.html">Gate Review 2 version (Oct. 28)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="detailed-design.html" class="menu-label" aria-haspopup="true">Development &amp; Validation</a>
-        <ul class="submenu" aria-label="Gate Review 3: Detailed Design and Validation">
-          <li class="submenu-caption">Gate Review 3</li>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
           <li><a href="detailed-design.html">Detailed Design Overview</a></li>
           <li><a href="technical-development.html">Technical Development Methods</a></li>
           <li><a href="fmea.html">FMEA</a></li>
           <li><a href="parameter-analysis.html">Parameter Analysis</a></li>
-          <li><a href="mvp.html">Minimum Viable Product</a></li>
+          <li><a href="mvp.html">Minimum Viable Product Design</a></li>
           <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
           <li><a href="validation.html">Validation &amp; Verification</a></li>
-          <li><a href="impact.html">Social Impact Evaluation</a></li>
           <li><a href="appendix.html">Appendix: Supporting Files</a></li>
         </ul>
       </li>
-      <li><span class="nav-soon" title="Business Plan (later gate review)">Business Plan</span></li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html">Cost Model</a></li>
+          <li><a href="financial-forecast.html">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
       <li><a href="team.html">Team</a></li>
     </ul>
   </div>
@@ -80,292 +91,135 @@
   <section class="hero">
     <div class="hero-grid">
       <div>
-        <p class="eyebrow">DESCI 501/ME 455 &middot; Team 1 &middot; Gate Reviews 1&ndash;3</p>
+        <p class="eyebrow">DESCI 501/ME 455 &middot; Fall 2026 &middot; Team 1 &middot; Final Design Portfolio</p>
         <h1>Nobody should lose a point to a <span class="gradient-text">soft ball</span>.</h1>
-        <p class="lead">A pickleball goes soft with play long before most players can feel it, and play
-        suffers until someone notices. CuPickle is a portable tester that lets a frequent, competitive player check at the court, before play
-        or between games, whether a ball still plays like a good ball.</p>
-        <p style="margin-bottom:0"><a href="#introduction">Read the introduction &darr;</a> &middot; <a href="detailed-design.html">Latest: Gate Review 3 detailed design &rarr;</a></p>
+        <p class="lead">Frequent, competitive pickleball players bring their own balls, and those balls lose about 10% of their stiffness per
+        hour of play without looking any different. The only check at the court is a three-second squeeze and bounce that most players
+        do not trust. <strong>CuPickle</strong> is a portable tester that presses the ball 2 mm, measures its stiffness against a new ball
+        and answers PLAY or RETIRE in about 10 seconds.</p>
+        <p style="margin-bottom:0"><a href="#summary">Executive summary &darr;</a> &middot; <a href="investment.html#recommendation">Investment recommendation &rarr;</a></p>
       </div>
-      <div><svg class="paddle-art" viewBox="0 0 220 300" role="img" aria-label="Pickleball paddle and ball">
-  <defs>
-    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#8a90a3"/><stop offset="52%" stop-color="#6d7387"/><stop offset="100%" stop-color="#4a5062"/>
-    </linearGradient>
-    <linearGradient id="grip" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#303545"/><stop offset="100%" stop-color="#20232e"/>
-    </linearGradient>
-    <linearGradient id="ballg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#e8ffae"/><stop offset="100%" stop-color="#c9e67a"/>
-    </linearGradient>
-    <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse">
-      <rect width="7" height="7" fill="none"/>
-      <path d="M0 0 V7" stroke="#20232e" stroke-opacity="0.12" stroke-width="1.1"/>
-    </pattern>
-  </defs>
-  <rect x="86" y="176" width="30" height="104" rx="13" fill="url(#grip)"/>
-  <g opacity="0.55">
-    <path d="M88 196 h26 M88 208 h26 M88 220 h26 M88 232 h26 M88 244 h26 M88 256 h26"
-          stroke="#e8ffae" stroke-width="1.4" stroke-opacity="0.6"/>
-  </g>
-  <rect x="20" y="10" width="162" height="182" rx="52" fill="url(#face)" stroke="#20232e" stroke-width="3"/>
-  <rect x="20" y="10" width="162" height="182" rx="52" fill="url(#grain)"/>
-  <rect x="32" y="22" width="138" height="158" rx="44" fill="none" stroke="#f3f4f7" stroke-opacity="0.35" stroke-width="2"/>
-  <circle cx="168" cy="214" r="34" fill="url(#ballg)" stroke="#20232e" stroke-width="2"/>
-  <g fill="#f3f4f7" fill-opacity="0.85">
-    <circle cx="156" cy="202" r="3.4"/><circle cx="172" cy="199" r="3.4"/><circle cx="184" cy="210" r="3.4"/>
-    <circle cx="150" cy="217" r="3.4"/><circle cx="166" cy="215" r="3.4"/><circle cx="180" cy="226" r="3.4"/>
-    <circle cx="158" cy="231" r="3.4"/><circle cx="172" cy="232" r="3.4"/>
-  </g>
-</svg></div>
+      <figure style="margin:0"><img src="assets/img/final/render-play.png" alt="Rendering of the CuPickle tester showing PLAY, 58% ball health and about 3 games left, with a ball seated behind the door window" style="border-radius:20px;box-shadow:var(--shadow)"></figure>
     </div>
   </section>
 
-  <section id="introduction" class="section">
-    <p class="eyebrow">Gate Review 1 &middot; Product Definition and Market Analysis</p>
-    <h2 style="margin-top:0">Introduction</h2>
+  <div class="grid grid-3" style="margin:0 0 2rem">
+    <div class="stat"><span class="stat-value">36.1%</span><span class="stat-label">have played with a ball that had gone soft; 52.8% doubt their own check</span><span class="stat-source">Team survey, n = 36</span></div>
+    <div class="stat"><span class="stat-value">11.5%</span><span class="stat-label">less force needed by used balls than new at CuPickle's 2 mm press</span><span class="stat-source">Instron study, 10 balls &times; 6 spots, p = 0.045</span></div>
+    <div class="stat"><span class="stat-value">+$174K</span><span class="stat-label">5-year NPV at 12% at $249 with contract manufacturing; break-even Year 4</span><span class="stat-source">Revised financial model</span></div>
+  </div>
 
-    <div class="grid grid-3" style="margin:1.6rem 0 2.2rem">
-      <div class="stat">
-        <span class="stat-value">36.1%</span>
-        <span class="stat-label">have played with a ball that had gone soft</span>
-        <span class="stat-source">Survey, n=36</span>
-      </div>
-      <div class="stat">
-        <span class="stat-value">52.8%</span>
-        <span class="stat-label">rank consistent performance as their #1 purchase criterion</span>
-        <span class="stat-source">Survey, n=36</span>
-      </div>
-      <div class="stat">
-        <span class="stat-value">46.7%</span>
-        <span class="stat-label">say the hardest part is that damage is difficult to see</span>
-        <span class="stat-source">Survey, n=15 asked</span>
-      </div>
-    </div>
+  <section class="section" id="summary">
+    <h2>Executive summary</h2>
+    <div class="table-wrap"><table>
+      <tbody>
+        <tr><th>Target customer and need</th><td>Frequent, competitive players (weekly or more, league or tournament) who bring their own balls. They cannot tell when a ball has softened; 46.7% say damage is hard to see. <a href="business-opportunity.html">Opportunity</a></td></tr>
+        <tr><th>Value proposition</th><td>For competitive players whose balls go soft before they can feel it, CuPickle gives an objective keep-or-retire grade at the court in about 10 s, where today's only trusted tests are lab presses ($2,900&ndash;$4,995) or a bounce rig. <a href="value-proposition.html">Value proposition</a></td></tr>
+        <tr><th>Recommended product</th><td>Battery-powered tester: aluminium force frame, stepper and lead screw, 20 kg load cell, spherical ball seat, molded case, touchscreen, door interlock. Distinguishing benefits: one controlled 2 mm press, a ratio-based grade, a ball-health readout. <a href="product-description.html">Product description</a></td></tr>
+        <tr><th>Proof of concept and validation</th><td>Full-scale working POC with the production force path. Lab study: used balls 8&ndash;12% softer at 1&ndash;5 mm (p &le; 0.045). Analysis: frame 3.3% of compliance, &asymp; 10 s per test. <strong>POC grading test (6 good + 6 worn balls) was inconclusive</strong>: readings overlapped. Peak forces were 30&ndash;42 N at a sensor-measured 2 mm (15&ndash;21 N/mm; the good balls were X-40s), <strong>matching the published 16.4 N/mm of a new Franklin X-40</strong> (Pickleball Science), so the measurement is validated; but the 4 N wear signal is smaller than the spread; fix: a spherical seat so every press lands on the top centre of the ball. <a href="validation.html">Validation</a></td></tr>
+        <tr><th>Business opportunity</th><td>24.3M U.S. players; 3.75M CORE players who bring their own balls. Forecast 15,800 units and $3.93M revenue in five years. <a href="business-opportunity.html#market">Market</a></td></tr>
+        <tr><th>Price, cost, margin</th><td>$249 fixed; $122.59 to make, $185.58 fully loaded at 5,000/yr; $68.79 cash contribution per unit. Parts are bought from contract shops. <a href="cost-model.html">Cost model</a></td></tr>
+        <tr><th>Investment and return</th><td>$185K start-up ($250K with reserve). Break-even Year 4; NPV +$174K at 12%; IRR 31%; NPV turns negative below $224. <a href="financial-forecast.html">Forecast</a></td></tr>
+        <tr><th>Key risks</th><td><strong>Technical:</strong> single-press grading not yet demonstrated (POC inconclusive). <strong>Market:</strong> willingness to pay $249 is unmeasured. <strong>Business:</strong> contract-shop quotes (NPV zero at +$20/unit).</td></tr>
+        <tr><th>Recommendation</th><td><strong>Additional engineering and validation before production investment:</strong> invest $100,000 in the spherical-seat redesign, a repeat POC test, the blind bounce test, a price study and supplier quotes; release the $150K production tranche only if grading, price and cost gates are met. <a href="investment.html#recommendation">Recommendation</a></td></tr>
+      </tbody></table></div>
+  </section>
 
-    <p>CuPickle starts from a nuisance every regular player knows: a ball that looked fine plays dead, and the
-    point is gone before anyone notices.</p>
+  <section class="section" id="ratio">
+    <h2>The core calculation</h2>
+    <p>Every CuPickle result comes from one press that compresses the <em>ball</em> 2 mm (the motor travels a little further to make up for frame
+    flex). The force becomes a stiffness, which is divided by the stored stiffness of a new ball of the same model:</p>
+    <div class="eq">\[ \text{compress the ball 2 mm:}\ x - C_m F = 2\,\text{mm} \quad\Rightarrow\quad k = \frac{F}{2\,\text{mm}}, \quad R = \frac{k_{\text{ball}}}{k_{\text{ref}}} \quad\Rightarrow\quad \text{PLAY if } R \ge 0.93 \]</div>
+    <figure><svg viewBox="0 0 760 210" style="width:100%;height:auto;font-family:inherit" role="img" aria-labelledby="rat-home-t">
+<title id="rat-home-t">Stiffness ratio at 2 mm for each ball relative to the new-ball mean. All five new balls are at or above 0.917; used balls are 0.785, 0.872, 0.877, 0.902 and 0.992. At the data-derived cut-off of 0.93, four of five new balls PLAY and four of five used balls RETIRE.</title>
+<rect x="70" y="40" width="330.0" height="120" fill="#b4532a" fill-opacity="0.08"/>
+<text x="78" y="58" font-size="13" font-weight="700" fill="#8a3d1d">RETIRE</text>
+<text x="408.0" y="58" font-size="13" font-weight="700" fill="#20232e">PLAY</text>
+<line x1="400.0" x2="400.0" y1="40" y2="160" stroke="#20232e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="400.0" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#20232e">R_cut ≈ 0.93</text>
+<text x="60" y="75" text-anchor="end" font-size="14" font-weight="700" fill="#20232e">New</text>
+<line x1="70" x2="730" y1="70" y2="70" stroke="#c4c8d3"/>
+<circle cx="377.0" cy="70" r="8.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>New ball N2: 79.9 N at 2 mm, R = 0.917</title></circle>
+<circle cx="403.3" cy="70" r="8.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>New ball N1: 81.2 N at 2 mm, R = 0.932</title></circle>
+<circle cx="507.9" cy="70" r="8.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>New ball N3: 86.5 N at 2 mm, R = 0.992</title></circle>
+<circle cx="643.0" cy="70" r="8.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>New ball N5: 93.3 N at 2 mm, R = 1.070</title></circle>
+<circle cx="676.7" cy="70" r="8.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>New ball N4: 95.0 N at 2 mm, R = 1.089</title></circle>
+<text x="60" y="135" text-anchor="end" font-size="14" font-weight="700" fill="#20232e">Used</text>
+<line x1="70" x2="730" y1="130" y2="130" stroke="#c4c8d3"/>
+<circle cx="147.3" cy="130" r="8.0" fill="#eda100" stroke="#e9ebf0" stroke-width="2"><title>Used ball U4: 68.4 N at 2 mm, R = 0.785</title></circle>
+<circle cx="299.5" cy="130" r="8.0" fill="#eda100" stroke="#e9ebf0" stroke-width="2"><title>Used ball U2: 76.0 N at 2 mm, R = 0.872</title></circle>
+<circle cx="307.5" cy="140.0" r="8.0" fill="#eda100" stroke="#e9ebf0" stroke-width="2"><title>Used ball U5: 76.4 N at 2 mm, R = 0.877</title></circle>
+<circle cx="351.0" cy="130" r="8.0" fill="#eda100" stroke="#e9ebf0" stroke-width="2"><title>Used ball U3: 78.6 N at 2 mm, R = 0.902</title></circle>
+<circle cx="508.2" cy="130" r="8.0" fill="#eda100" stroke="#e9ebf0" stroke-width="2"><title>Used ball U1: 86.5 N at 2 mm, R = 0.992</title></circle>
+<text x="87.4" y="182" text-anchor="middle" font-size="12" fill="#575d70">0.75</text>
+<text x="174.2" y="182" text-anchor="middle" font-size="12" fill="#575d70">0.80</text>
+<text x="261.1" y="182" text-anchor="middle" font-size="12" fill="#575d70">0.85</text>
+<text x="347.9" y="182" text-anchor="middle" font-size="12" fill="#575d70">0.90</text>
+<text x="434.7" y="182" text-anchor="middle" font-size="12" fill="#575d70">0.95</text>
+<text x="521.6" y="182" text-anchor="middle" font-size="12" fill="#575d70">1.00</text>
+<text x="608.4" y="182" text-anchor="middle" font-size="12" fill="#575d70">1.05</text>
+<text x="695.3" y="182" text-anchor="middle" font-size="12" fill="#575d70">1.10</text>
+<text x="400.0" y="204" text-anchor="middle" font-size="13" fill="#575d70">Stiffness ratio R = F(2 mm) / F_ref(2 mm)</text>
+</svg>
+      <figcaption><b>Figure 1.</b> Our 2 mm Instron data run through the rule (cut-off 0.93, the best single-press value in the data): four of five new
+      balls PLAY and four of five used balls RETIRE. Ball-to-ball scatter at 2 mm helps explain why the POC test was inconclusive. Derivation and limits: <a href="validation.html#ratio">Validation</a>.</figcaption></figure>
+  </section>
 
-    <h3>Project and product name</h3>
-    <p><strong>Project:</strong> Pickleball Ball-Condition Tester (tentative). <strong>Product name:</strong>
-    <strong>CuPickle</strong>, “Keep the playable balls. Retire the non-playable ones.” Team CuPickle.</p>
-
-    <h3>Sector and use context</h3>
-    <p>The product is a sports-equipment accessory for pickleball. It is used by the player courtside, before play
-    or between games, in open play, leagues and tournaments. Most respondents play outdoors (58.3%), on courts that
-    often have no wall outlet, so the product must run on its own rechargeable battery.</p>
-
-    <h3>The observed nuisance and today's workaround</h3>
-    <p>Pickleballs soften gradually and without warning. A ball softens and develops soft spots with every hit: in <a href="https://pickleballscience.org/how-many-games-will-a-pickleball-last/">Pickleball Science's
-    measured play tests</a>, a Franklin X-40 lost about 10% of its stiffness per hour of competitive play. Players
-    usually find out mid-rally, when the ball bounces in a way nobody expected, and under
-    <a href="https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf">USA Pickleball Rule 10.G</a> a damaged
-    ball is replaced only if every player agrees. The workaround is to look at, compress, bounce or hit the ball. That
-    check takes about three seconds, but 52.8% of survey respondents rate their confidence in judging equipment at 3
-    or lower of 7.</p>
-
-    <h3>Target customer and user</h3>
-    <p>The <strong>primary customer and user</strong> is the individual frequent, competitive player: someone who
-    plays at least weekly in league, rated or tournament play, brings their own balls, and checks them courtside.
-    Half of respondents bring their own balls at least some of the time, and 64.7% of frequent players find an
-    objective test useful, against 47.4% of occasional players. Clubs, venues and tournament directors that supply
-    shared balls are a possible later segment, but that is an unvalidated hypothesis: the one facility owner
-    interviewed saw no need.</p>
-
-    <h3>Motivation</h3>
-    <p>Competition is the top reason respondents play (48.5% rank it first), and consistent performance is their top
-    equipment criterion (52.8%). A ball that has quietly gone soft attacks exactly what these players value: a fair,
-    uninterrupted game they can trust.</p>
-
-    <h3>Supporting evidence, in brief</h3>
-    <p>The evidence comes from a 40-response survey (36 on the final form), four interviews (three players and one
-    owner of two indoor venues), a customer journey map, published ball-degradation tests, a QFD, competitive
-    benchmarking, a patent and standards search, and national market data. Soft balls are common (36.1% have played with
-    one) and hard to spot (46.7% of the 15 asked), confidence in the manual check is low, and interest in a
-    test is highest among frequent players. The
-    <a href="https://sfia.org/resources/sfia-releases-2026-pickleball-single-sport-report-team-sports-reports-to-follow/">SFIA
-    2026 Pickleball Single Sport Report</a> counts 24.3 million U.S. players in 2025, 7.5 million of them CORE
-    players who play eight or more times a year. The survey sample is young and university-dominated, so willingness
-    to pay among older league and tournament players is the main open question.</p>
-
-    <h3>Proposed product direction</h3>
-    <p>A portable ball-condition tester that gives the player a keep-or-retire result tied to how the ball plays,
-    judged against the <a href="https://usapickleball.org/docs/rules/USAP-Equipment-Standards-Manual.pdf">USA
-    Pickleball Equipment Standards Manual</a> bounce standard (30–34 in. rebound from a 78 in. drop). It must work
-    courtside on its own rechargeable battery, take 30 seconds or less per ball, need no special skill, not
-    damage the ball, and make no claim of official certification. Gate Review 1 deliberately does not choose a
-    sensing method.</p>
-
-    <h3>Market value proposition</h3>
-    <p>For frequent, competitive players whose balls go soft before they can tell, CuPickle offers earlier
-    detection of hidden softening and more confidence in the ball than a manual check, in a form small enough to
-    carry to the court. The instruments that measure equipment today are bench-bound and built for manufacturers
-    and labs, costing <strong>$2,900 to $4,995</strong>; no commercial tester checks a ball in service. CuPickle
-    targets a result in <strong>30 seconds or less</strong> per ball at <strong>$100 or less</strong>. The manual
-    check is faster, but players do not trust it, and because the check happens before play or between games they
-    can trade a little time for a result they trust. Success will be measured by agreement with the USA Pickleball
-    bounce test, time per ball, the gain in players' confidence, and willingness to buy at the target price.</p>
-
-    <div class="callout">
-      <span class="callout-title">Product goal</span>
-      <p>The goal of this project is to design a pickleball condition tester for frequent, competitive players that
-      tells them objectively whether a ball still plays like a good ball before or between games so that they do not
-      use a ball that reduces their performance.</p>
-    </div>
-
-    <p>The Gate Review 1 recommendation is <strong>proceed with revisions</strong>: the customer problem is well
-    supported, while willingness to pay and the gain in confidence still need to be tested
-    (<a href="value-proposition.html#recommendation">Market Value Proposition</a>).</p>
-
-    <h2>The design brief</h2>
-    <p>Gate Review 1 covers product definition and market analysis. Each page below gives the evidence and
-    reasoning behind one part of the recommendation.</p>
-
-    <p class="phase-label">Customer &amp; Market Research &middot; Gate Review 1</p>
-    <div class="grid grid-2" style="margin-top:0.6rem">
-      <a class="section-link" href="customers.html">
-        <span class="num">SECTION 01</span>
-        <h3>Customers &amp; Benefits</h3>
-        <p>Who loses points to a bad ball, where it happens in their game, and the benefit they would pay for.</p>
-      </a>
-      <a class="section-link" href="research.html">
-        <span class="num">SECTION 02</span>
-        <h3>Market Research</h3>
-        <p>The survey, interviews, journey map, market data and ball-degradation research, and what they show together.</p>
-      </a>
-      <a class="section-link" href="product-definition.html">
-        <span class="num">SECTION 03</span>
-        <h3>Product Definition</h3>
-        <p>Prioritized customer needs, the House of Quality, and every characteristic with its metric and target.</p>
-      </a>
-      <a class="section-link" href="competition.html">
-        <span class="num">SECTION 04</span>
-        <h3>Competition Analysis</h3>
-        <p>What players use today, the instruments that exist, the gap between them, and the positioning chart.</p>
-      </a>
-      <a class="section-link" href="value-proposition.html">
-        <span class="num">SECTION 05</span>
-        <h3>Market Value Proposition</h3>
-        <p>Segment, market size, entry strategy, risks, the design problem statement and the gate recommendation.</p>
-      </a>
-    </div>
-
-    <p class="phase-label">Concept &amp; Prototyping &middot; Gate Review 2</p>
-    <p style="margin-top:0.6rem">Gate Review 2 turns the product definition into a concept: CuPickle, an enclosed rolling
-    compression system that compresses a ball at multiple positions and grades it playable or non-playable. The overview summarizes the outcome; the pages after it give
-    the full record.</p>
-    <div class="grid grid-2" style="margin-top:0.6rem">
-      <a class="section-link" href="concept.html">
-        <span class="num">OVERVIEW</span>
-        <h3>Proposed Concept Description</h3>
-        <p>The selected concept, how it works, why it was chosen, and the gate recommendation.</p>
-      </a>
-      <a class="section-link" href="conceptualization.html">
-        <span class="num">SECTION 01</span>
-        <h3>Conceptualization Methods</h3>
-        <p>Seven methods used to explore the design space, and what each one produced.</p>
-      </a>
-      <a class="section-link" href="functional-decomposition.html">
-        <span class="num">SECTION 02</span>
-        <h3>Functional Decomposition</h3>
-        <p>What the tester must do, with its material, energy and signal flows.</p>
-      </a>
-      <a class="section-link" href="concept-tree.html">
-        <span class="num">SECTION 03</span>
-        <h3>Concept Tree</h3>
-        <p>Every way to sense ball damage, grouped by physical principle.</p>
-      </a>
-      <a class="section-link" href="top-concepts.html">
-        <span class="num">SECTION 04</span>
-        <h3>Top Concepts</h3>
-        <p>Five different concepts, one per team member, each with a drawing.</p>
-      </a>
-      <a class="section-link" href="downselection.html">
-        <span class="num">SECTION 05</span>
-        <h3>Downselection</h3>
-        <p>Feasibility screen, Pugh matrix and QFD-weighted scoring, with sensitivity checks.</p>
-      </a>
-      <a class="section-link" href="alpha-prototype.html">
-        <span class="num">SECTION 06</span>
-        <h3>Proposed Concept &amp; Alpha Prototype</h3>
-        <p>Architecture, operating sequence, the alpha prototype and next steps.</p>
-      </a>
-      <a class="section-link" href="social-impact.html">
-        <span class="num">SECTION 07</span>
-        <h3>Social Impact Statement</h3>
-        <p>Who the product affects, how, and the decisions made because of it.</p>
-      </a>
-    </div>
-
-    <p class="phase-label">Development &amp; Validation &middot; Gate Review 3</p>
-    <p style="margin-top:0.6rem">Gate Review 3 develops the concept into a fully engineered minimum viable product: a
-    courtside tester that seats the ball on a locating peg, presses it once by a fixed 2 mm and shows PLAY or RETIRE, plus
-    the proof of concept that will test it.</p>
-    <div class="grid grid-2" style="margin-top:0.6rem">
-      <a class="section-link" href="detailed-design.html">
-        <span class="num">OVERVIEW</span>
-        <h3>Detailed Design Overview</h3>
-        <p>The MVP, the proof of concept, the evidence, the risks and the gate recommendation.</p>
-      </a>
-      <a class="section-link" href="technical-development.html">
-        <span class="num">SECTION 01</span>
-        <h3>Technical Development Methods</h3>
-        <p>Five design drivers and the method used to resolve each.</p>
-      </a>
-      <a class="section-link" href="fmea.html">
-        <span class="num">SECTION 02</span>
-        <h3>FMEA</h3>
-        <p>How CuPickle could fail, and the design changes that followed.</p>
-      </a>
-      <a class="section-link" href="parameter-analysis.html">
-        <span class="num">SECTION 03</span>
-        <h3>Parameter Analysis</h3>
-        <p>Press depth, drive, load cell, frame, structure, time, power and materials.</p>
-      </a>
-      <a class="section-link" href="mvp.html">
-        <span class="num">SECTION 04</span>
-        <h3>Minimum Viable Product</h3>
-        <p>Architecture, operation, CAD, manufacturing, assembly and bill of materials.</p>
-      </a>
-      <a class="section-link" href="poc.html">
-        <span class="num">SECTION 05</span>
-        <h3>Proof-of-Concept Prototype</h3>
-        <p>Scope, drawings, fabrication, assembly, wiring and bill of materials.</p>
-      </a>
-      <a class="section-link" href="validation.html">
-        <span class="num">SECTION 06</span>
-        <h3>Validation &amp; Verification</h3>
-        <p>Validation matrix, the compression study with plots, and the test plans.</p>
-      </a>
-      <a class="section-link" href="impact.html">
-        <span class="num">SECTION 07</span>
-        <h3>Social Impact Evaluation</h3>
-        <p>Social impact, eco-audit and Design for X for the MVP.</p>
-      </a>
-      <a class="section-link" href="appendix.html">
-        <span class="num">APPENDIX</span>
-        <h3>Supporting Files</h3>
-        <p>Drawings, worksheets, data and reports.</p>
-      </a>
-    </div>
-
-    <p class="phase-label">Later in the project</p>
+  <section class="section" id="sections">
+    <h2>Portfolio roadmap</h2>
+    <p>Customer need &rarr; market opportunity &rarr; measurable product definition &rarr; concept selection &rarr; detailed engineering &rarr;
+    proof-of-concept validation &rarr; production plan &rarr; cost and financial analysis &rarr; social impact &rarr; recommendation.</p>
+    <p class="phase-label">1 &middot; Business Plan</p>
+  <div class="grid grid-3" style="margin-top:0.6rem">
+    <a class="section-link" href="business-opportunity.html"><span class="num">01</span><h3>Business Opportunity</h3><p>Who needs it, how many, the gap and how we enter.</p></a>
+    <a class="section-link" href="product-description.html"><span class="num">02</span><h3>Product Description</h3><p>The production product, how it works and what is proven.</p></a>
+    <a class="section-link" href="investment.html"><span class="num">03</span><h3>Business Investment Analysis</h3><p>Price, cost, margin, NPV, IRR, break-even and the ask.</p></a>
+    <a class="section-link" href="manufacturing.html"><span class="num">04</span><h3>Mass Manufacturing Plan</h3><p>Processes, assembly, BOM, flow and floor plan at 5,000/yr.</p></a>
+    <a class="section-link" href="cost-model.html"><span class="num">05</span><h3>Cost Model</h3><p>Materials, operations and overhead per unit.</p></a>
+    <a class="section-link" href="financial-forecast.html"><span class="num">06</span><h3>Financial Forecast</h3><p>Five-year DCF, pro forma, cash balance and scenarios.</p></a>
+    <a class="section-link" href="social-impact.html"><span class="num">07</span><h3>Social Impact Statement</h3><p>Who benefits, who carries risk, and what we changed.</p></a>
+  </div>
+    <p class="phase-label">2 &middot; Product Definition &amp; Market Analysis</p>
     <div class="grid grid-3" style="margin-top:0.6rem">
-      <div class="section-link is-future"><span class="num">UPCOMING</span><h3>Business Plan</h3><p>Business opportunity, cost model and financial forecast.</p></div>
+      <a class="section-link" href="customers.html"><span class="num">01</span><h3>Customers &amp; Benefits</h3><p>The player, the problem at the court and the journey.</p></a>
+      <a class="section-link" href="research.html"><span class="num">02</span><h3>Market Research</h3><p>Survey, interviews, market data and ball-wear research.</p></a>
+      <a class="section-link" href="product-definition.html"><span class="num">03</span><h3>Product Definition</h3><p>House of Quality and every target.</p></a>
+      <a class="section-link" href="competition.html"><span class="num">04</span><h3>Competition Analysis</h3><p>Alternatives, patents and positioning.</p></a>
+      <a class="section-link" href="value-proposition.html"><span class="num">05</span><h3>Market Value Proposition</h3><p>Segment, market size, risks and goals.</p></a>
     </div>
-
-    <p style="margin-top:1.6rem">CuPickle is designed by Team CuPickle (Team 1).
-    <a href="team.html">Meet the team &rarr;</a></p>
-
+    <p class="phase-label">3 &middot; Product Concept</p>
+    <div class="grid grid-3" style="margin-top:0.6rem">
+      <a class="section-link" href="concept.html"><span class="num">00</span><h3>Product Concept Overview</h3><p>How the concept led to the final product.</p></a>
+      <a class="section-link" href="conceptualization.html"><span class="num">01</span><h3>Conceptualization Methods</h3><p>Seven methods and what each produced.</p></a>
+      <a class="section-link" href="functional-decomposition.html"><span class="num">02</span><h3>Functional Decomposition</h3><p>Functions, flows and losses.</p></a>
+      <a class="section-link" href="concept-tree.html"><span class="num">03</span><h3>Concept Tree</h3><p>The design space by sensing principle.</p></a>
+      <a class="section-link" href="top-concepts.html"><span class="num">04</span><h3>Top Concepts</h3><p>Five concepts, one per team member.</p></a>
+      <a class="section-link" href="downselection.html"><span class="num">05</span><h3>Downselection</h3><p>Screening, scoring and sensitivity.</p></a>
+      <a class="section-link" href="alpha-prototype.html"><span class="num">06</span><h3>Proposed Concept &amp; Alpha Prototype</h3><p>Architecture, operation and what the alpha taught us.</p></a>
+    </div>
+    <p class="phase-label">4 &middot; Detailed Design &amp; Validation/Verification</p>
+    <div class="grid grid-3" style="margin-top:0.6rem">
+      <a class="section-link" href="detailed-design.html"><span class="num">00</span><h3>Detailed Design Overview</h3><p>MVP, POC and evidence in one page.</p></a>
+      <a class="section-link" href="technical-development.html"><span class="num">01</span><h3>Technical Development Methods</h3><p>Design drivers and how each was resolved.</p></a>
+      <a class="section-link" href="fmea.html"><span class="num">02</span><h3>FMEA</h3><p>How CuPickle could fail and what changed.</p></a>
+      <a class="section-link" href="parameter-analysis.html"><span class="num">03</span><h3>Parameter Analysis</h3><p>Drive, sensing, structure, compliance, time.</p></a>
+      <a class="section-link" href="mvp.html"><span class="num">04</span><h3>Minimum Viable Product</h3><p>Architecture, CAD, materials, assembly.</p></a>
+      <a class="section-link" href="poc.html"><span class="num">05</span><h3>Proof-of-Concept Prototype</h3><p>Scope, drawings, fabrication, BOM.</p></a>
+      <a class="section-link" href="validation.html"><span class="num">06</span><h3>Validation &amp; Verification</h3><p>Matrix, compression study, stiffness ratio, test plans.</p></a>
+      <a class="section-link" href="appendix.html"><span class="num">07</span><h3>Appendix</h3><p>Drawings, worksheets, data and spreadsheets.</p></a>
+    </div>
   </section>
 
+  <nav class="pager" aria-label="Section navigation">
+    <span></span>
+    <a href="business-opportunity.html">Business Opportunity &rarr;</a>
+  </nav>
 
 </main>
 
 <footer class="site-footer">
   <div class="container">
-    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Team CuPickle (Team 1) &middot;
-    Gate Review 1: Product Definition and Market Analysis &middot; University of Michigan</p>
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
   </div>
 </footer>
 

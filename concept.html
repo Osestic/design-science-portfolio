@@ -4,11 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Proposed Concept Description · CuPickle · Team 1 Design Portfolio</title>
-<meta name="description" content="Gate Review 2 overview: CuPickle, the enclosed rolling compression station, how it works, why it was selected, what the alpha prototype showed, and the team's recommendation.">
+<meta name="description" content="overview: CuPickle, the enclosed rolling compression station, how it works, why it was selected, what the alpha prototype showed, and the team's recommendation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
 </head>
 <body>
 
@@ -27,49 +31,56 @@
       <li><a href="index.html">Home</a></li>
       <li class="has-menu">
         <a href="customers.html" class="menu-label" aria-haspopup="true">Customer &amp; Market Research</a>
-        <ul class="submenu" aria-label="Gate Review 1: Product Definition and Market Analysis">
-          <li class="submenu-caption">Gate Review 1</li>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
           <li><a href="customers.html">Customers &amp; Benefits</a></li>
           <li><a href="research.html">Market Research</a></li>
           <li><a href="product-definition.html">Product Definition</a></li>
           <li><a href="competition.html">Competition Analysis</a></li>
           <li><a href="value-proposition.html">Market Value Proposition</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr1-before-feedback/index.html">Gate Review 1 version (Oct. 1)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="concept.html" class="menu-label is-active" aria-haspopup="true">Concept &amp; Prototyping</a>
-        <ul class="submenu" aria-label="Gate Review 2: Product Concept">
-          <li class="submenu-caption">Gate Review 2</li>
-          <li><a href="concept.html" aria-current="page">Proposed Concept Description</a></li>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html" aria-current="page">Product Concept Overview</a></li>
           <li><a href="conceptualization.html">Conceptualization Methods</a></li>
           <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
           <li><a href="concept-tree.html">Concept Tree</a></li>
           <li><a href="top-concepts.html">Top Concepts</a></li>
           <li><a href="downselection.html">Downselection</a></li>
           <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
-          <li><a href="social-impact.html">Social Impact Statement</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr2-before-feedback/concept.html">Gate Review 2 version (Oct. 28)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="detailed-design.html" class="menu-label" aria-haspopup="true">Development &amp; Validation</a>
-        <ul class="submenu" aria-label="Gate Review 3: Detailed Design and Validation">
-          <li class="submenu-caption">Gate Review 3</li>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
           <li><a href="detailed-design.html">Detailed Design Overview</a></li>
           <li><a href="technical-development.html">Technical Development Methods</a></li>
           <li><a href="fmea.html">FMEA</a></li>
           <li><a href="parameter-analysis.html">Parameter Analysis</a></li>
-          <li><a href="mvp.html">Minimum Viable Product</a></li>
+          <li><a href="mvp.html">Minimum Viable Product Design</a></li>
           <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
           <li><a href="validation.html">Validation &amp; Verification</a></li>
-          <li><a href="impact.html">Social Impact Evaluation</a></li>
           <li><a href="appendix.html">Appendix: Supporting Files</a></li>
         </ul>
       </li>
-      <li><span class="nav-soon" title="Business Plan (later gate review)">Business Plan</span></li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html">Cost Model</a></li>
+          <li><a href="financial-forecast.html">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
       <li><a href="team.html">Team</a></li>
     </ul>
   </div>
@@ -77,7 +88,7 @@
 
 <main class="container">
 
-  <p class="eyebrow">Gate Review 2 &middot; Concept &amp; Prototyping</p>
+  <p class="eyebrow">Product Concept</p>
   <h1>Proposed Concept Description</h1>
   <p class="lead">Keep the playable balls. Retire the non-playable ones. Frequent, competitive players suffer from
   performance loss due to degraded balls. They can't tell when a ball is not fit for play, and no tester checks balls
@@ -99,7 +110,7 @@
   AI-assisted), and the full-scale alpha prototype of its press and roller cradle.</p>
 
   <div class="callout">
-    <span class="callout-title">Where the design is now (Gate Review 3)</span>
+    <span class="callout-title">How this concept became the final product</span>
     <p>The concept described here is the one selected at Gate Review 2. Since then the two-roller cradle and its 4&ndash;6 presses
     have been replaced by a locating peg and one fixed 2 mm press, the frame is machined 6061 aluminium, and the result is
     shown as a check or X, the word PLAY or RETIRE, and a distinct sound. The current design is on the
@@ -300,7 +311,8 @@
   <p><strong>Open questions.</strong> What Playable threshold fits each common ball model, and how should temperature be
   handled, given that stiffness changes strongly with temperature <a class="cite" href="https://pickleballscience.org/how-does-temperature-affect-a-pickleball/" target="_blank" rel="noopener" title="[6] Pickleball Science, “How Does Temperature Affect a Pickleball?” 2024. pickleballscience.org">[6]</a>?</p>
 
-  <h2>Gate Review 2 recommendation</h2>
+  <h2>Recommendation at concept selection</h2>
+  <p><em>Superseded by the final <a href="investment.html#recommendation">investment recommendation</a>; kept to show why this concept went forward.</em></p>
   <div class="callout">
     <span class="callout-title">Proceed with CuPickle (refined concept A′) into detailed design</span>
     <p>Players need to trust that their ball does not impact their performance due to soft spot degradation. CuPickle
@@ -375,8 +387,7 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Team CuPickle (Team 1) &middot;
-    Gate Review 2: Product Concept &middot; University of Michigan</p>
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
   </div>
 </footer>
 

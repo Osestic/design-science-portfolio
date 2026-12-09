@@ -9,6 +9,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
 </head>
 <body>
 
@@ -27,49 +31,56 @@
       <li><a href="index.html">Home</a></li>
       <li class="has-menu">
         <a href="customers.html" class="menu-label" aria-haspopup="true">Customer &amp; Market Research</a>
-        <ul class="submenu" aria-label="Gate Review 1: Product Definition and Market Analysis">
-          <li class="submenu-caption">Gate Review 1</li>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
           <li><a href="customers.html">Customers &amp; Benefits</a></li>
           <li><a href="research.html">Market Research</a></li>
           <li><a href="product-definition.html">Product Definition</a></li>
           <li><a href="competition.html">Competition Analysis</a></li>
           <li><a href="value-proposition.html">Market Value Proposition</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr1-before-feedback/index.html">Gate Review 1 version (Oct. 1)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="concept.html" class="menu-label" aria-haspopup="true">Concept &amp; Prototyping</a>
-        <ul class="submenu" aria-label="Gate Review 2: Product Concept">
-          <li class="submenu-caption">Gate Review 2</li>
-          <li><a href="concept.html">Proposed Concept Description</a></li>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html">Product Concept Overview</a></li>
           <li><a href="conceptualization.html">Conceptualization Methods</a></li>
           <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
           <li><a href="concept-tree.html">Concept Tree</a></li>
           <li><a href="top-concepts.html">Top Concepts</a></li>
           <li><a href="downselection.html">Downselection</a></li>
           <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
-          <li><a href="social-impact.html">Social Impact Statement</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr2-before-feedback/concept.html">Gate Review 2 version (Oct. 28)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="detailed-design.html" class="menu-label is-active" aria-haspopup="true">Development &amp; Validation</a>
-        <ul class="submenu" aria-label="Gate Review 3: Detailed Design and Validation">
-          <li class="submenu-caption">Gate Review 3</li>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
           <li><a href="detailed-design.html">Detailed Design Overview</a></li>
           <li><a href="technical-development.html">Technical Development Methods</a></li>
           <li><a href="fmea.html">FMEA</a></li>
           <li><a href="parameter-analysis.html">Parameter Analysis</a></li>
-          <li><a href="mvp.html" aria-current="page">Minimum Viable Product</a></li>
+          <li><a href="mvp.html" aria-current="page">Minimum Viable Product Design</a></li>
           <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
           <li><a href="validation.html">Validation &amp; Verification</a></li>
-          <li><a href="impact.html">Social Impact Evaluation</a></li>
           <li><a href="appendix.html">Appendix: Supporting Files</a></li>
         </ul>
       </li>
-      <li><span class="nav-soon" title="Business Plan (later gate review)">Business Plan</span></li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html">Cost Model</a></li>
+          <li><a href="financial-forecast.html">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
       <li><a href="team.html">Team</a></li>
     </ul>
   </div>
@@ -77,12 +88,13 @@
 
 <main class="container">
   <section class="section" style="padding-top:2.4rem">
-    <p class="eyebrow">Gate Review 3 &middot; Minimum Viable Product Design</p>
+    <p class="eyebrow">Detailed Design &amp; Validation &middot; Minimum Viable Product Design</p>
     <h1>The CuPickle minimum viable product</h1>
     <p class="lead">The CuPickle MVP is a portable, battery-powered courtside tester. It seats a pickleball on a locating peg,
     presses it once, a fixed 2 mm, from above while a load cell underneath measures force, and shows PLAY or RETIRE in about
-    10 s without damaging the ball. It is planned at 5,000 units a year for an estimated $112.34 per unit. "MVP" means this production product; "POC" means the in-house <a href="poc.html">proof of concept</a>.</p>
-    <nav class="toc" aria-label="On this page">
+    10 s without damaging the ball. It is planned at 5,000 units a year for an estimated $122.59 per unit to manufacture (bought-in parts) and $185.58 fully loaded (<a href="cost-model.html">Cost Model</a>). "MVP" means this production product; "POC" means the in-house <a href="poc.html">proof of concept</a>.</p>
+    <div class="callout"><span class="callout-title">Design change after POC testing</span><p>The proof-of-concept grading run (6 good + 6 worn balls) was inconclusive. The locating peg shown below is being replaced by a spherical seat in the Load Cell Plate so the plate always meets the top centre of the ball, and the closed-loop press on the carriage displacement sensor is kept. CAD and drawings on this page show the peg version until the redesign is complete (<a href="validation.html#poc-results">POC results</a>).</p></div>
+  <nav class="toc" aria-label="On this page">
       <span class="toc-title">On this page</span>
       <a href="#scope">Purpose and scope</a><a href="#architecture">Architecture</a><a href="#operation">Operation</a>
       <a href="#cad">CAD model</a><a href="#materials">Materials and components</a><a href="#manufacturing">Mass manufacturing</a>
@@ -99,7 +111,7 @@
         <tr><td>Frame</td><td>6061-T6 Baseplate (P10) and Top Plate (P02) tied by four Frame Posts (P13)</td><td>Keeps the test force inside a stiff frame</td></tr>
         <tr><td>Press drive</td><td>NEMA 17 stepper with integrated Tr8&times;8 lead screw and brass nut (P01, P03, P04), Carriage (P06), Press Plate (P12), 4140 steel Anti-Rotation Rod (P07) with its flange as the hard stop, bronze bushing (P05), home switch (P11)</td><td>Lowers the plate onto the ball and presses it once</td></tr>
         <tr><td>Force sensing</td><td>20 kg straight-bar load cell (P09); Load Cell Plate (P15) with an M4 set-screw locating peg (P14)</td><td>Seats the ball and measures force under it</td></tr>
-        <tr><td>Electronics and power</td><td>Main board (P19: microcontroller, TMC2209 driver, HX711 amplifier, USB-C charging); 9 V NiMH rechargeable battery (P20); charger and cable (P25, P26)</td><td>Runs the test, computes stiffness, grades the ball</td></tr>
+        <tr><td>Electronics and power</td><td>Main board (P19: microcontroller, TMC2209 driver, HX711 amplifier, USB-C charging); 12 V Li-ion pack, 3S1P 18650 (P20); charger and cable (P25, P26)</td><td>Runs the test, computes stiffness, grades the ball</td></tr>
         <tr><td>Interface and safety</td><td>2.8 in. touchscreen (P21), on/off rocker (P22), IR break-beam ball sensor (P23), door reed switch with magnet (P24)</td><td>Start enabled only with the door shut; PLAY / RETIRE / CHECK BALL with icon, word and sound; door interlock; ball check</td></tr>
         <tr><td>Case</td><td>Injection-molded ABS case and door with a clear window (P16)</td><td>Encloses the pinch point; lets the player watch the press</td></tr>
       </tbody></table></div>
@@ -121,7 +133,7 @@
         <tr><td>Gives repeatable results (13%)</td><td>%GRR across operators and repeats</td><td>&lt; 10%</td></tr>
         <tr><td>Increases confidence (10%)</td><td>Gain on a 7-point scale</td><td>&ge; 2 points</td></tr>
         <tr><td>Tests quickly (10%)</td><td>Pick-up to grade</td><td>&le; 30 s</td></tr>
-        <tr><td>Affordable (10%)</td><td>Retail price</td><td>&le; $100</td></tr>
+        <tr><td>Affordable (10%)</td><td>Retail price</td><td>$249</td></tr>
         <tr><td>Fits routine (7%)</td><td>User actions</td><td>&le; 3</td></tr>
         <tr><td>Portable (7%)</td><td>Packed volume and mass</td><td>Fits a pickleball backpack (&le; 15% of capacity); &le; 2.6 kg</td></tr>
         <tr><td>Measures precisely</td><td>Displacement resolution</td><td>&le; 0.025 mm</td></tr>
@@ -246,7 +258,7 @@
         <tr><td>Load cell</td><td><a href="https://www.adafruit.com/product/4543">Adafruit 4543</a></td><td>20 kg straight bar, 1.0 mV/V</td><td>In stock; $3.16 at 100+</td></tr>
         <tr><td>Bushing</td><td>Bronze sleeve, 8 ID &times; 12 OD</td><td>Pressed into P06</td><td>Commodity</td></tr>
         <tr><td>Main board</td><td>Contract board maker; chips TMC2209 (Analog Devices), HX711</td><td>Microcontroller, driver, amplifier, USB-C charging; lead-free, RoHS</td><td>Board design by Ori; 4&ndash;6 weeks</td></tr>
-        <tr><td>Battery</td><td>Energizer NH22NBP, 9 V NiMH 175 mAh (DigiKey NH22NBP-ND)</td><td>Clip-in, replaceable; charged on the board over USB-C</td><td>&asymp; 70 tests per charge (<a href="parameter-analysis.html#power">&sect;16</a>); current per test measured on the POC</td></tr>
+        <tr><td>Battery</td><td>3S1P 18650 Li-ion pack, 11.1 V 2,200 mAh, built-in protection board (pack assembler)</td><td>Clip-in, replaceable; charged on the board over USB-C</td><td>&asymp; 1,000 tests per charge (<a href="parameter-analysis.html#power">&sect;16</a>); current per test measured on the POC</td></tr>
         <tr><td>Touchscreen</td><td>Adafruit 2770 (DigiKey 1528-2770AD-ND)</td><td>2.8 in. capacitive TFT, 240 &times; 320, SPI</td><td>18-week lead time; largest cost-down target</td></tr>
         <tr><td>On/off switch</td><td>CIT Relay and Switch RW2123KWC</td><td>Rocker</td><td>Stock part</td></tr>
         <tr><td>Ball-presence sensor</td><td>Adafruit 2167 (DigiKey 2167-ND)</td><td>IR break-beam pair, 3 mm</td><td>Stock part</td></tr>
@@ -326,7 +338,7 @@
         <tr><td>12</td><td>P15</td><td>Load Cell Plate</td><td>1</td><td>Custom</td><td>6061-T6</td><td>Laser + CNC shop</td><td>&mdash;</td><td>P15 sheet</td><td class="num">$2.00</td><td class="num">$2.00</td><td>M4 tapped for peg</td></tr>
         <tr><td>13</td><td>P16</td><td>Case and door with window</td><td>1</td><td>Custom</td><td>ABS</td><td>Injection molder</td><td>&mdash;</td><td>Case sheet</td><td class="num">$3.50</td><td class="num">$3.50</td><td>Mold lead 8&ndash;12 weeks</td></tr>
         <tr><td>14</td><td>P19</td><td>Main board: MCU, TMC2209, HX711, USB-C charging</td><td>1</td><td>Purchased (custom design)</td><td>FR-4, lead-free</td><td>Contract board maker</td><td>&mdash;</td><td>Board maker</td><td class="num">$15.00</td><td class="num">$15.00</td><td>4&ndash;6 weeks</td></tr>
-        <tr><td>15</td><td>P20</td><td>Rechargeable battery, 9 V NiMH 175 mAh</td><td>1</td><td>Purchased</td><td>NiMH</td><td>Energizer via DigiKey</td><td>NH22NBP-ND</td><td>&mdash;</td><td class="num">$9.00</td><td class="num">$9.00</td><td>Price est.; replaceable</td></tr>
+        <tr><td>15</td><td>P20</td><td>Rechargeable battery, 12 V 3S1P 18650 Li-ion, 2,200 mAh (preliminary price; $5.00 in the Cost Model)</td><td>1</td><td>Purchased</td><td>Li-ion</td><td>Pack assembler</td><td>3S1P 18650</td><td>&mdash;</td><td class="num">$9.00</td><td class="num">$9.00</td><td>Price est.; replaceable</td></tr>
         <tr><td>16</td><td>P21</td><td>Touchscreen, 2.8 in. capacitive TFT</td><td>1</td><td>Purchased</td><td>&mdash;</td><td>Adafruit via DigiKey</td><td>1528-2770AD-ND</td><td>&mdash;</td><td class="num">$19.95</td><td class="num">$19.95</td><td>Qty-1 price; 18-week lead</td></tr>
         <tr><td>17</td><td>P22</td><td>On/off rocker switch</td><td>1</td><td>Purchased</td><td>&mdash;</td><td>CIT Relay and Switch</td><td>RW2123KWC</td><td>&mdash;</td><td class="num">$0.80</td><td class="num">$0.80</td><td></td></tr>
         <tr><td>18</td><td>P23</td><td>IR break-beam pair, 3 mm</td><td>1</td><td>Purchased</td><td>&mdash;</td><td>Adafruit via DigiKey</td><td>2167-ND</td><td>&mdash;</td><td class="num">$2.00</td><td class="num">$2.00</td><td></td></tr>
@@ -356,19 +368,19 @@
         <tr><td>Tests quickly</td><td>One press at 2&ndash;4 mm/s</td><td>Time model: about 10 s</td></tr>
         <tr><td>Increases confidence</td><td>Visible press; icon + word + sound</td><td>Not tested (user study)</td></tr>
         <tr><td>Fits routine</td><td>Open, load, close, Start</td><td>4 actions against &le; 4: met by design; user study to confirm</td></tr>
-        <tr><td>Portable</td><td>Compact frame and case</td><td>3.3 L, 11&ndash;15% of a 22&ndash;30 L pickleball backpack; about 2.3 kg against 2.6 kg: met on CAD; fit test and weighing pending</td></tr>
-        <tr><td>Affordable</td><td>Off-the-shelf drive and load cell; molded case</td><td>$112.34 unit cost vs. $100 price: not yet met</td></tr>
+        <tr><td>Portable</td><td>Compact frame and case</td><td>3.3 L, 11&ndash;15% of a 22&ndash;30 L pickleball backpack; about 2.4 kg against 2.6 kg: met on CAD; fit test and weighing pending</td></tr>
+        <tr><td>Affordable</td><td>Off-the-shelf drive and load cell; molded case</td><td>$185.58 fully loaded vs. $249 price; NPV +$174K with contract manufacturing (<a href="investment.html">Investment Analysis</a>)</td></tr>
       </tbody></table></div>
     <p><strong>Strongest evidence.</strong> The Instron study (every used ball's mean below every new ball's at 5 mm; 8&ndash;12%
     gap at every depth; linear to 5 mm); the parameter analysis (compliance stack, power-screw model, structural and fatigue
     checks, time budget); and a manufacturing plan with a process, cycle time, inspection and scrap rate for every custom part.</p>
     <p><strong>Remaining questions.</strong> Single-press accuracy at the peg; 2 mm vs. deeper presses; absolute stiffness 2.3&times;
-    published (fixture check); tests per charge on the 9 V NiMH; measured mass and bag fit; unassisted completion in four actions; unit cost; motor axial-load rating; case
+    published (fixture check); tests per charge on the 12 V Li-ion pack; measured mass and bag fit; unassisted completion in four actions; unit cost; motor axial-load rating; case
     tooling lead time.</p>
     <p><strong>Not represented by the POC.</strong> Battery and USB-C charging, the custom board, touchscreen and buzzer, door
     interlock, IR ball sensor, home switch, molded case, anodized finish, steel rod and production-process variation.</p>
     <p><strong>Engineering before production.</strong> Thresholds set per ball model on balls with known play history; gauge R&amp;R
-    on the first custom board; NiMH charging circuit with charge termination and charging compliance; mold design and drop tests on molded cases;
+    on the first custom board; 3S Li-ion charging with charge termination, UN38.3 shipping and charging compliance; mold design and drop tests on molded cases;
     cost model and cost-down (Activity 29).</p>
     <p><strong>Readiness.</strong> The design is ready to advance <em>with specified revisions</em>: the peg removes the
     highest-RPN failure mode and a motor, and the analysis shows the frame, drive and load cell are adequate. It is not ready for
@@ -385,8 +397,7 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Team CuPickle (Team 1) &middot;
-    Gate Review 3: Detailed Design and Validation &middot; University of Michigan</p>
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
   </div>
 </footer>
 

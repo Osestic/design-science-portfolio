@@ -9,6 +9,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
 </head>
 <body>
 
@@ -27,49 +31,56 @@
       <li><a href="index.html">Home</a></li>
       <li class="has-menu">
         <a href="customers.html" class="menu-label is-active" aria-haspopup="true">Customer &amp; Market Research</a>
-        <ul class="submenu" aria-label="Gate Review 1: Product Definition and Market Analysis">
-          <li class="submenu-caption">Gate Review 1</li>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
           <li><a href="customers.html">Customers &amp; Benefits</a></li>
           <li><a href="research.html">Market Research</a></li>
           <li><a href="product-definition.html">Product Definition</a></li>
           <li><a href="competition.html" aria-current="page">Competition Analysis</a></li>
           <li><a href="value-proposition.html">Market Value Proposition</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr1-before-feedback/index.html">Gate Review 1 version (Oct. 1)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="concept.html" class="menu-label" aria-haspopup="true">Concept &amp; Prototyping</a>
-        <ul class="submenu" aria-label="Gate Review 2: Product Concept">
-          <li class="submenu-caption">Gate Review 2</li>
-          <li><a href="concept.html">Proposed Concept Description</a></li>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html">Product Concept Overview</a></li>
           <li><a href="conceptualization.html">Conceptualization Methods</a></li>
           <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
           <li><a href="concept-tree.html">Concept Tree</a></li>
           <li><a href="top-concepts.html">Top Concepts</a></li>
           <li><a href="downselection.html">Downselection</a></li>
           <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
-          <li><a href="social-impact.html">Social Impact Statement</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr2-before-feedback/concept.html">Gate Review 2 version (Oct. 28)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="detailed-design.html" class="menu-label" aria-haspopup="true">Development &amp; Validation</a>
-        <ul class="submenu" aria-label="Gate Review 3: Detailed Design and Validation">
-          <li class="submenu-caption">Gate Review 3</li>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
           <li><a href="detailed-design.html">Detailed Design Overview</a></li>
           <li><a href="technical-development.html">Technical Development Methods</a></li>
           <li><a href="fmea.html">FMEA</a></li>
           <li><a href="parameter-analysis.html">Parameter Analysis</a></li>
-          <li><a href="mvp.html">Minimum Viable Product</a></li>
+          <li><a href="mvp.html">Minimum Viable Product Design</a></li>
           <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
           <li><a href="validation.html">Validation &amp; Verification</a></li>
-          <li><a href="impact.html">Social Impact Evaluation</a></li>
           <li><a href="appendix.html">Appendix: Supporting Files</a></li>
         </ul>
       </li>
-      <li><span class="nav-soon" title="Business Plan (later gate review)">Business Plan</span></li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html">Cost Model</a></li>
+          <li><a href="financial-forecast.html">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
       <li><a href="team.html">Team</a></li>
     </ul>
   </div>
@@ -77,7 +88,7 @@
 
 <main class="container">
 
-  <p class="eyebrow">Gate Review 1 &middot; Customer &amp; Market Research</p>
+  <p class="eyebrow">Product Definition &amp; Market Analysis</p>
   <h1>Competition Analysis</h1>
   <p class="lead">At the court, a player can only look at a ball, compress it or bounce it, and most do not trust the
   answer. The tests that do measure a ball's condition were written for approving new ball models and need a measured
@@ -157,7 +168,7 @@
   worse without looking worse.</p>
   <p><strong>What makes the direction distinct.</strong> No commercial ball-condition tester for balls in service
   exists at any price. CuPickle would bring a check correlated with the USA Pickleball bounce test to the court,
-  portable and priced like a player accessory (≤$100) rather than an instrument.</p>
+  portable and priced like a premium player accessory ($249 price) rather than an instrument.</p>
   <p><strong>Targets that drive viability.</strong> The team's analysis is that viability depends first on time per
   test and user confidence, and then on price. The manual check takes about 3 s, but players do not trust it. The target
   is 30 s or less per ball because the check happens before play or between games, so players trade a little time for a
@@ -234,9 +245,9 @@
 <text x="475" y="452" text-anchor="middle" font-size="14" font-weight="650" fill="var(--ink-2)">Time per test (seconds, log scale)</text>
 <text transform="translate(40 220) rotate(-90)" text-anchor="middle" font-size="14" font-weight="650" fill="var(--ink-2)">User confidence in the result (1–5, team estimate)</text>
 <text x="110" y="482" font-size="12.5" fill="var(--ink-3)">Scale: 1 = would not retire a ball on it · 3 = would after a second check · 5 = would on its result alone</text>
-<line x1="250.6" y1="112" x2="545.3" y2="112" stroke="#20232e" stroke-width="8" stroke-linecap="round"><title>CuPickle target: 30 s or less per ball, confidence 4 or higher, $100 or less</title></line>
+<line x1="250.6" y1="112" x2="545.3" y2="112" stroke="#20232e" stroke-width="8" stroke-linecap="round"><title>CuPickle target: 30 s or less per ball, confidence 4 or higher, $249 price</title></line>
 <text x="398" y="100" text-anchor="middle" font-size="14" font-weight="750" fill="#20232e">CuPickle target</text>
-<text x="398" y="136" text-anchor="middle" font-size="13" fill="#303545">≤30 s · confidence ≥4 · ≤$100</text>
+<text x="398" y="136" text-anchor="middle" font-size="13" fill="#303545">≤30 s · confidence ≥4 · $249</text>
 <circle cx="250.6" cy="292" r="8" fill="var(--series-2)"><title>Manual check: about 3 s (P3); free; confidence 2 (52.8% rate confidence 3 or lower of 7)</title></circle>
 <text stroke="var(--surface)" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="264" y="288" font-size="13.5" font-weight="700" fill="var(--ink)">Manual check</text>
 <text stroke="var(--surface)" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="264" y="306" font-size="12.5" fill="var(--ink-3)">look, compress, bounce · ≈3 s · free</text>
@@ -345,7 +356,7 @@
         <tr><td>Doesn't damage the ball</td><td>Yes</td><td>Yes</td><td>Not reported</td><td>Yes (QFD est.)</td><td>Yes: non-contact</td><td>&lt;0.5 in. rebound change after 50 tests (S4)</td></tr>
         <tr><td>Tests quickly</td><td>Yes: ≈3 s</td><td>No: 60+ s</td><td>No: lab setup</td><td>Yes: ≈10 s</td><td>“Real-time” claimed</td><td>≤30 s (S7)</td></tr>
         <tr><td>Portable to court</td><td>Yes</td><td>Partial: needs a measured drop</td><td>No: bench-bound</td><td>Yes: 0.15 kg</td><td>Unknown</td><td>Fits a pickleball backpack (≤15% of capacity), ≤2.6 kg (S9, S10)</td></tr>
-        <tr><td>Affordable</td><td>Yes: free</td><td>Yes: ≈$50</td><td>No: lab instrument</td><td>Yes: $25–60</td><td>Not on sale</td><td>≤$100 (S6)</td></tr>
+        <tr><td>Affordable</td><td>Yes: free</td><td>Yes: ≈$50</td><td>No: lab instrument</td><td>Yes: $25–60</td><td>Not on sale</td><td>$249 (S6)</td></tr>
         <tr><td>Works with any ball</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Unknown</td><td>Top 5 models (S11)</td></tr>
       </tbody>
     </table>
@@ -404,8 +415,7 @@
   <a href="https://www.tennis.com/news/articles/fine-tune-your-equipment-with-head-s-new-4-in-1-diagnostic-center">Head 4-in-1</a>
   racquet diagnostic center sells for $2,900 <a class="cite" href="https://www.tennis.com/news/articles/fine-tune-your-equipment-with-head-s-new-4-in-1-diagnostic-center" target="_blank" rel="noopener" title="[15] Tennis.com, “Fine-tune your equipment with HEAD’s new 4-in-1 diagnostic center,” Mar. 25, 2024. tennis.com">[15]</a> and ships in a 92 × 62 × 40 cm,
   22.8 kg box <a class="cite" href="https://www.wdstrings.com/head-4-in-1-swingweight-tuning-machine/" target="_blank" rel="noopener" title="[10] WD Strings, “Head 4-in-1 swingweight tuning machine” (shipping box 92 × 62 × 40 cm, 22.8 kg), accessed Oct. 1, 2026. wdstrings.com">[10]</a>. These are sold or rented to events, manufacturers and shops. To
-  reach the individual player, CuPickle must cost a small fraction of them, which is why its price target is $100 or
-  less and its weight target is 2 kg or less.</p>
+  reach the individual player, CuPickle must cost a small fraction of them, which is why it is priced at $249 and its weight target is 2.6 kg or less.</p>
   <p>These products are not in Figure 16 or Tables 17–18 because they answer a different question (does a paddle
   conform?) for a different customer.</p>
 
@@ -536,8 +546,7 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Team CuPickle (Team 1) &middot;
-    Gate Review 1: Product Definition and Market Analysis &middot; University of Michigan</p>
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
   </div>
 </footer>
 

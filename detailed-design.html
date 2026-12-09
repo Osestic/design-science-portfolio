@@ -4,11 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Detailed Design Overview · CuPickle · Team 1 Design Portfolio</title>
-<meta name="description" content="Gate Review 3 summary of the CuPickle MVP, proof of concept, evidence, risks and gate recommendation.">
+<meta name="description" content="summary of the CuPickle MVP, proof of concept, evidence, risks and gate recommendation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
 </head>
 <body>
 
@@ -27,49 +31,56 @@
       <li><a href="index.html">Home</a></li>
       <li class="has-menu">
         <a href="customers.html" class="menu-label" aria-haspopup="true">Customer &amp; Market Research</a>
-        <ul class="submenu" aria-label="Gate Review 1: Product Definition and Market Analysis">
-          <li class="submenu-caption">Gate Review 1</li>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
           <li><a href="customers.html">Customers &amp; Benefits</a></li>
           <li><a href="research.html">Market Research</a></li>
           <li><a href="product-definition.html">Product Definition</a></li>
           <li><a href="competition.html">Competition Analysis</a></li>
           <li><a href="value-proposition.html">Market Value Proposition</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr1-before-feedback/index.html">Gate Review 1 version (Oct. 1)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="concept.html" class="menu-label" aria-haspopup="true">Concept &amp; Prototyping</a>
-        <ul class="submenu" aria-label="Gate Review 2: Product Concept">
-          <li class="submenu-caption">Gate Review 2</li>
-          <li><a href="concept.html">Proposed Concept Description</a></li>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html">Product Concept Overview</a></li>
           <li><a href="conceptualization.html">Conceptualization Methods</a></li>
           <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
           <li><a href="concept-tree.html">Concept Tree</a></li>
           <li><a href="top-concepts.html">Top Concepts</a></li>
           <li><a href="downselection.html">Downselection</a></li>
           <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
-          <li><a href="social-impact.html">Social Impact Statement</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr2-before-feedback/concept.html">Gate Review 2 version (Oct. 28)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="detailed-design.html" class="menu-label is-active" aria-haspopup="true">Development &amp; Validation</a>
-        <ul class="submenu" aria-label="Gate Review 3: Detailed Design and Validation">
-          <li class="submenu-caption">Gate Review 3</li>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
           <li><a href="detailed-design.html" aria-current="page">Detailed Design Overview</a></li>
           <li><a href="technical-development.html">Technical Development Methods</a></li>
           <li><a href="fmea.html">FMEA</a></li>
           <li><a href="parameter-analysis.html">Parameter Analysis</a></li>
-          <li><a href="mvp.html">Minimum Viable Product</a></li>
+          <li><a href="mvp.html">Minimum Viable Product Design</a></li>
           <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
           <li><a href="validation.html">Validation &amp; Verification</a></li>
-          <li><a href="impact.html">Social Impact Evaluation</a></li>
           <li><a href="appendix.html">Appendix: Supporting Files</a></li>
         </ul>
       </li>
-      <li><span class="nav-soon" title="Business Plan (later gate review)">Business Plan</span></li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html">Cost Model</a></li>
+          <li><a href="financial-forecast.html">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
       <li><a href="team.html">Team</a></li>
     </ul>
   </div>
@@ -77,7 +88,7 @@
 
 <main class="container">
   <section class="hero">
-    <p class="eyebrow">DESCI 501/ME 455 &middot; Gate Review 3 &middot; Detailed Design and Validation</p>
+    <p class="eyebrow">Detailed Design &amp; Validation/Verification</p>
     <h1>CuPickle <span class="gradient-text">detailed design</span></h1>
     <p class="lead">CuPickle is now a fully engineered, battery-powered courtside tester. A player sets the ball on a
     locating peg and closes the door and taps Start; a motor presses the ball a fixed 2 mm while a load cell underneath
@@ -90,6 +101,7 @@
     <div class="stat"><span class="stat-value">3.3%</span><span class="stat-label">of measured travel comes from the frame, not the ball</span><span class="stat-source">Compliance stack, <a href="parameter-analysis.html#compliance">Parameter Analysis</a></span></div>
   </div>
 
+  <div class="callout"><span class="callout-title">Design change after POC testing</span><p>The proof-of-concept grading run (6 good + 6 worn balls) was inconclusive. The locating peg shown below is being replaced by a spherical seat in the Load Cell Plate so the plate always meets the top centre of the ball, and the closed-loop press on the carriage displacement sensor is kept. CAD and drawings on this page show the peg version until the redesign is complete (<a href="validation.html#poc-results">POC results</a>).</p></div>
   <nav class="toc" aria-label="On this page">
     <span class="toc-title">On this page</span>
     <a href="#product">Product and customer</a>
@@ -118,10 +130,10 @@
   <section class="section" id="problem">
     <h2>Updated design problem statement</h2>
     <div class="callout">
-      <span class="callout-title">Design problem (Gate Review 3)</span>
+      <span class="callout-title">Final design problem statement</span>
       <p>Design a portable, battery-powered tester for frequent, competitive pickleball players that measures a ball's
       stiffness with one fixed 2 mm press at a repeatable spot and tells the player, in 30 s or less and without damaging
-      the ball, whether it still plays like a new ball of the same model, at a retail price near $100.</p>
+      the ball, whether it still plays like a new ball of the same model, at a $249 price.</p>
     </div>
     <p>Two things changed since Gate Review 2. The rolling two-roller cradle and its 4&ndash;6 presses per ball are gone:
     the alpha prototype's ball drifted on the rollers (FMEA RPN 392, the highest), and our Instron test showed the
@@ -145,7 +157,7 @@
         <tr><td>Frame</td><td>Baseplate (P10) and Top Plate (P02) tied by 4 Frame Posts (P13); 6061-T6, clear anodized</td><td>Keeps the test force inside a stiff frame</td></tr>
         <tr><td>Press drive</td><td>NEMA 17 stepper with integrated Tr8&times;8 lead screw (P01, P03, P04), Carriage (P06), Press Plate (P12), 4140 steel Anti-Rotation Rod (P07) in a bronze bushing (P05); the rod's flange is the hard stop</td><td>Lowers the plate and presses the ball once</td></tr>
         <tr><td>Force sensing</td><td>20 kg straight-bar load cell (P09), Load Cell Plate (P15) with an M4 set-screw locating peg (P14)</td><td>Seats the ball and measures force under it</td></tr>
-        <tr><td>Electronics and power</td><td>Main board (microcontroller, TMC2209 driver, HX711 amplifier, USB-C charging), 9 V NiMH rechargeable battery</td><td>Runs the test, computes stiffness, grades the ball</td></tr>
+        <tr><td>Electronics and power</td><td>Main board (microcontroller, TMC2209 driver, HX711 amplifier, USB-C charging), 12 V Li-ion pack (3S1P 18650, built-in protection)</td><td>Runs the test, computes stiffness, grades the ball</td></tr>
         <tr><td>Interface, safety, case</td><td>On/off switch, 2.8 in. touchscreen, door reed switch, IR ball-presence sensor, home switch, injection-molded ABS case</td><td>Result, door interlock, ball check, enclosure</td></tr>
       </tbody></table></div>
     <p><b>Table 1.</b> MVP subsystems. Overall size 135 &times; 116 &times; 210 mm; CAD mass 4.74 lb (2.15 kg) without the battery and case electronics.</p>
@@ -164,7 +176,7 @@
       <tbody>
         <tr><td>1. Playability grading</td><td>Identifies low-performance balls (15%, S1)</td><td>Ratio within 0.05 of 0.90 (4 games) and 0.80 (8 games); &ge; 90% grade agreement</td><td>Partly supported by test</td></tr>
         <tr><td>2. Force-path accuracy</td><td>Repeatable (13%, S16), precise (S2)</td><td>%GRR &lt; 10; &le; 0.025 mm resolution</td><td>Resolved by analysis; bench test pending</td></tr>
-        <tr><td>3. Ball location</td><td>Same spot every test (S1, S16)</td><td>&ge; 90% correct from one press; re-seat spread &le; 5%</td><td>Decided (peg); test pending</td></tr>
+        <tr><td>3. Ball location</td><td>Same spot every test (S1, S16)</td><td>&ge; 90% correct from one press; re-seat spread &le; 5%</td><td>POC run inconclusive; spherical seat in design (<a href="validation.html#poc-results">results</a>)</td></tr>
         <tr><td>4. Test cycle time</td><td>Tests quickly (10%, S7)</td><td>&le; 30 s</td><td>Analysis: about 10 s</td></tr>
         <tr><td>5. Player trust</td><td>Increases confidence (10%, S5)</td><td>&ge; 2-point gain on a 7-point scale</td><td>User study planned</td></tr>
       </tbody></table></div>
@@ -228,7 +240,7 @@
       <thead><tr><th>Element</th><th>MVP</th><th>POC</th><th>Effect on what we can conclude</th></tr></thead>
       <tbody>
         <tr><td>Electronics</td><td>Custom board</td><td>Arduino Uno, TMC2209 and HX711 breakouts</td><td>Same chips; breadboard noise makes POC repeatability conservative</td></tr>
-        <tr><td>Power</td><td>9 V NiMH rechargeable battery</td><td>12 V bench supply</td><td>Battery life not tested; current per test is measured to size it</td></tr>
+        <tr><td>Power</td><td>12 V Li-ion pack (3S1P 18650)</td><td>12 V bench supply</td><td>Battery life not tested; current per test is measured to size it</td></tr>
         <tr><td>Interface and safety</td><td>Touchscreen, door interlock, IR sensor, home switch</td><td>OLED, switches; no interlock</td><td>Interlock and UI verified on the first MVP build; trained operators only</td></tr>
         <tr><td>Rod and finish</td><td>4140 steel rod; anodized</td><td>6061 rod; bare</td><td>No effect on force; rod wear watched</td></tr>
         <tr><td>Case</td><td>Molded ABS</td><td>3D printed</td><td>Outside the force path</td></tr>
@@ -254,15 +266,16 @@
       <tbody>
         <tr><td>One press at the peg may not reach 90% grading agreement</td><td>Technical</td><td>Single-press blind grading on the POC</td></tr>
         <tr><td>2 mm signal (11.5% gap) is less certain than 5 mm (8.0%, lower p); ball play history was not recorded</td><td>Technical</td><td>Repeat with X-40 balls of known play history (0, 4, 8 games)</td></tr>
-        <tr><td>Unit cost $112 against a ~$100 price</td><td>Business / manufacturing</td><td>Cost-down in Activity 29 (display, board, motor)</td></tr>
-        <tr><td>9 V NiMH battery gives about 70 tests per charge at the estimated 0.7 A draw</td><td>Technical</td><td>Measure current per test on the POC; confirm a full session per charge</td></tr>
+        <tr><td>POC single-press grading inconclusive (6 good + 6 worn balls); seat and press-depth redesign</td><td>Business / manufacturing</td><td>Cost-down in Activity 29 (display, board, motor)</td></tr>
+        <tr><td>12 V Li-ion pack gives about 1,000 tests per charge at the estimated 0.7 A draw</td><td>Technical</td><td>Measure current per test on the POC; confirm a full session per charge</td></tr>
         <tr><td>Motor axial-load rating unknown</td><td>Technical</td><td>Get rating from Iverntech; thrust bearing if low</td></tr>
         <tr><td>Case mold lead time 8&ndash;12 weeks, $35k</td><td>Manufacturing</td><td>Freeze case CAD early</td></tr>
       </tbody></table></div>
   </section>
 
   <section class="section" id="recommendation">
-    <h2>Gate Review 3 recommendation</h2>
+    <h2>Detailed-design recommendation</h2>
+    <p><em>The business case and the final, conditional investment recommendation are on <a href="investment.html#recommendation">Business Investment Analysis</a>.</em></p>
     <div class="callout">
       <span class="callout-title">Recommendation: proceed with specified revisions before final fabrication or validation</span>
       <p>The MVP is fully defined and its mechanics are supported by analysis; the grading principle has first test
@@ -299,8 +312,7 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Team CuPickle (Team 1) &middot;
-    Gate Review 3: Detailed Design and Validation &middot; University of Michigan</p>
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
   </div>
 </footer>
 

@@ -9,6 +9,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
 </head>
 <body>
 
@@ -27,49 +31,56 @@
       <li><a href="index.html">Home</a></li>
       <li class="has-menu">
         <a href="customers.html" class="menu-label" aria-haspopup="true">Customer &amp; Market Research</a>
-        <ul class="submenu" aria-label="Gate Review 1: Product Definition and Market Analysis">
-          <li class="submenu-caption">Gate Review 1</li>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
           <li><a href="customers.html">Customers &amp; Benefits</a></li>
           <li><a href="research.html">Market Research</a></li>
           <li><a href="product-definition.html">Product Definition</a></li>
           <li><a href="competition.html">Competition Analysis</a></li>
           <li><a href="value-proposition.html">Market Value Proposition</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr1-before-feedback/index.html">Gate Review 1 version (Oct. 1)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="concept.html" class="menu-label" aria-haspopup="true">Concept &amp; Prototyping</a>
-        <ul class="submenu" aria-label="Gate Review 2: Product Concept">
-          <li class="submenu-caption">Gate Review 2</li>
-          <li><a href="concept.html">Proposed Concept Description</a></li>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html">Product Concept Overview</a></li>
           <li><a href="conceptualization.html">Conceptualization Methods</a></li>
           <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
           <li><a href="concept-tree.html">Concept Tree</a></li>
           <li><a href="top-concepts.html">Top Concepts</a></li>
           <li><a href="downselection.html">Downselection</a></li>
           <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
-          <li><a href="social-impact.html">Social Impact Statement</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr2-before-feedback/concept.html">Gate Review 2 version (Oct. 28)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="detailed-design.html" class="menu-label is-active" aria-haspopup="true">Development &amp; Validation</a>
-        <ul class="submenu" aria-label="Gate Review 3: Detailed Design and Validation">
-          <li class="submenu-caption">Gate Review 3</li>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
           <li><a href="detailed-design.html">Detailed Design Overview</a></li>
           <li><a href="technical-development.html">Technical Development Methods</a></li>
           <li><a href="fmea.html">FMEA</a></li>
           <li><a href="parameter-analysis.html" aria-current="page">Parameter Analysis</a></li>
-          <li><a href="mvp.html">Minimum Viable Product</a></li>
+          <li><a href="mvp.html">Minimum Viable Product Design</a></li>
           <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
           <li><a href="validation.html">Validation &amp; Verification</a></li>
-          <li><a href="impact.html">Social Impact Evaluation</a></li>
           <li><a href="appendix.html">Appendix: Supporting Files</a></li>
         </ul>
       </li>
-      <li><span class="nav-soon" title="Business Plan (later gate review)">Business Plan</span></li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html">Cost Model</a></li>
+          <li><a href="financial-forecast.html">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
       <li><a href="team.html">Team</a></li>
     </ul>
   </div>
@@ -77,7 +88,7 @@
 
 <main class="container">
   <section class="section" style="padding-top:2.4rem">
-    <p class="eyebrow">Gate Review 3 &middot; Parameter Analysis</p>
+    <p class="eyebrow">Detailed Design &amp; Validation &middot; Parameter Analysis</p>
     <h1>Parameter decisions and supporting calculations</h1>
     <p class="lead">Each parameter below traces to a requirement or design driver and shows its inputs, equations, result,
     margin and decision. Values marked (A) are assumptions to be replaced by measurement. Worst cases use the full-current
@@ -110,7 +121,7 @@
         <tr><td>Temperature</td><td>Driver 1</td><td>Published data</td><td>Room-temperature testing; same-session reference</td><td><a href="#temperature">&sect;13</a></td></tr>
         <tr><td>Safety and operating limits</td><td>FMEA; health and safety</td><td>ISO 10218-2 limit; overload SFs</td><td>Door interlock mandatory</td><td><a href="#safety">&sect;14</a></td></tr>
         <tr><td>Interface and ergonomics</td><td>S5, S8; accessibility</td><td>ADA 309.4; Activity 26</td><td>Controls &le; 22.2 N; Start only with door shut; icon + word + sound</td><td><a href="#ui">&sect;15</a></td></tr>
-        <tr><td>Power and battery</td><td>Courtside use</td><td>Energy per test</td><td>9 V NiMH; &asymp; 0.018 Wh per test, &asymp; 70 tests per charge</td><td><a href="#power">&sect;16</a></td></tr>
+        <tr><td>Power and battery</td><td>Courtside use</td><td>Energy per test</td><td>12 V Li-ion (3S 18650); &asymp; 0.018 Wh per test, &asymp; 1,000 tests per charge</td><td><a href="#power">&sect;16</a></td></tr>
         <tr><td>Materials and components</td><td>All</td><td>Weighted selection matrices</td><td>6061-T6, 20 kg cell, HX711, Tr8&times;8, TMC2209</td><td><a href="#materials">&sect;17</a></td></tr>
       </tbody></table></div>
   </section>
@@ -151,6 +162,10 @@
     <p><strong>Evidence.</strong> Force is linear with compression to 5 mm (R&sup2; &ge; 0.997), so the slope over any
     window is a valid stiffness. Used balls were 11.5% softer at 2 mm (p = 0.045) and 8.0% at 5 mm (p = 0.020)
     (<a href="validation.html#activity-1">Validation</a>). New balls reached about 87 N at 2 mm and 200 N at 5 mm.</p>
+    <p>Because force is linear, one press gives the stiffness and the grade directly:</p>
+    <div class="eq">\[ R = \frac{k_{\text{ball}}}{k_{\text{ref}}} = \frac{F_{\text{ball}}(2\,\text{mm})}{F_{\text{ref}}(2\,\text{mm})} = \frac{77.2}{87.2} = 0.886 \ \ \text{(used vs. new group means)} \]</div>
+    <p>This ratio is CuPickle's grading quantity; its full derivation, frame correction and the per-ball results are in
+    <a href="validation.html#ratio">Validation</a>.</p>
     <p><strong>Decision.</strong> A fixed 2 mm press from a 0.5 N contact. It keeps the force near 87 N on a new ball, inside
     the drive margin and the load-cell range; it presses less than a third of the 6.35 mm ASTM F1888 certification depth,
     which protects the ball; and it takes half the time of a 5 mm press. <strong>Tradeoff:</strong> at 2 mm the new&ndash;used
@@ -160,12 +175,18 @@
 
   <section class="section" id="drive">
     <h2>4. Drive: motor and lead screw</h2>
+    <div class="callout"><span class="callout-title">As built: POC motor and driver</span><p>The POC uses a NEMA 17 stepper with 0.55 N&middot;m holding torque (1.7 A) and a Tr8&times;8 screw with a spring-loaded POM anti-backlash nut, driven by a TMC2209 at 1/8 step. With the driver current at maximum it can push about 285 N, more than the 0.40 N&middot;m motor analysed below and above the load cell's 235 N safe overload, so the 150 N firmware stop is currently the only protection. The 2 mm press needs only about 40 N, so the reference voltage should be set for about 1.0 A (&asymp; 165 N stall). The press is closed-loop on a QRE1113 displacement sensor (<a href="validation.html#poc-results">POC results</a>).</p></div>
+    
     <p><strong>Inputs.</strong> Iverntech 42HD4027-42 NEMA 17 with integrated Tr8&times;8 screw: 0.40 N&middot;m holding torque,
     8 mm lead (2 mm pitch, 4 starts), brass nut. Mean thread diameter d<sub>m</sub> &asymp; 7.0 mm, flank half-angle
     &alpha; = 15&deg;, brass-on-steel friction &mu; = 0.10&ndash;0.25 (lubricated to dry).</p>
-    <p><strong>Equations.</strong> Lead angle &lambda; = tan<sup>&minus;1</sup>(L / &pi;d<sub>m</sub>) = 20.0&deg;. Efficiency
-    &eta; = (cos &alpha; &minus; &mu; tan &lambda;) / (cos &alpha; + &mu; cot &lambda;). Thrust F = 2&pi;&eta;T / L; torque needed
-    T = F&middot;L / (2&pi;&eta;).</p>
+    <p><strong>Equations</strong> (power screw, acme-type thread):</p>
+    <div class="eq">\[ \lambda = \tan^{-1}\!\frac{L}{\pi d_m}, \qquad \eta = \frac{\cos\alpha - \mu\tan\lambda}{\cos\alpha + \mu\cot\lambda}, \qquad
+      F = \frac{2\pi\eta T}{L}, \qquad T = \frac{F L}{2\pi\eta} \]</div>
+    <p><strong>Applied.</strong> With \(L = 8\) mm and \(d_m = 7.0\) mm, \(\lambda = \tan^{-1}(8/7\pi) = 20.0^\circ\). For a greased nut
+    (\(\mu = 0.15\)), \(\eta = (0.966 - 0.055)/(0.966 + 0.412) = 0.66\). At the 0.30 N&middot;m current limit the screw can push
+    \(F = 2\pi(0.66)(0.30)/0.008 = 156\) N, and a new ball at 2 mm (87 N) needs only \(T = 87(0.008)/(2\pi \cdot 0.66) = 0.168\) N&middot;m.
+    Table 2 repeats this for each friction value.</p>
     <div class="table-wrap"><table>
       <thead><tr><th>&mu;</th><th>&eta;</th><th>F at 0.25 N&middot;m</th><th>F at 0.30 N&middot;m</th><th>F at 0.40 N&middot;m</th><th>T for 87 N (new ball, 2 mm)</th><th>T for 140 N (worst-case ball)</th></tr></thead>
       <tbody>
@@ -213,7 +234,8 @@
 
   <section class="section" id="adc">
     <h2>7. ADC rate and press speed</h2>
-    <p>At speed v and sample rate f the plate moves v/f between samples, and the force can overshoot a limit by about k&middot;v/f.</p>
+    <p>At speed \(v\) and sample rate \(f\) the plate moves \(v/f\) between samples, so the force can overshoot a limit by</p>
+    <div class="eq">\[ \Delta F \approx k\,\frac{v}{f} \qquad\text{e.g. } 16.4\ \tfrac{\text{N}}{\text{mm}} \times \frac{2\ \text{mm/s}}{80\ \text{s}^{-1}} = 0.4\ \text{N} \]</div>
     <div class="table-wrap"><table>
       <thead><tr><th>Rate</th><th>Speed</th><th>mm per sample</th><th>Samples over the 2 mm press</th><th>Overshoot, new ball</th></tr></thead>
       <tbody>
@@ -228,14 +250,17 @@
   <section class="section" id="resolution">
     <h2>8. Displacement resolution</h2>
     <p>Travel per full step = 8 mm / 200 = 0.040 mm, which fails S2 (0.025 mm). With 1/16 microstepping it is 0.0025 mm.
-    Under load the rotor lags by &theta; &asymp; (2/&pi;)&middot;1.8&deg;&middot;sin<sup>&minus;1</sup>(T/T<sub>hold</sub>): 0.010 mm at
-    0.15 N&middot;m and 0.022 mm at 0.30 N&middot;m. The lag grows smoothly with force, so the steel-ball calibration removes it.
+    Under load the rotor lags behind the commanded step by
+    \[ \theta \approx \frac{2}{\pi}\,(1.8^\circ)\,\sin^{-1}\!\frac{T}{T_{\text{hold}}}, \qquad x_{\text{lag}} = \frac{\theta}{360^\circ}L \]
+    which is 0.010 mm at 0.15 N&middot;m and 0.022 mm at 0.30 N&middot;m. The lag grows smoothly with force, so the steel-ball calibration removes it.
     <strong>Decision:</strong> 1/16 microstepping; position from step count, checked with a 0.01 mm dial indicator.</p>
   </section>
 
   <section class="section" id="compliance">
     <h2>9. Force-path compliance stack</h2>
-    <p>Measured travel = ball + load cell + plates + carriage + screw deflection.</p>
+    <p>Every part between the motor and the load cell deflects in series with the ball, so their compliances add:</p>
+    <div class="eq">\[ \delta_{\text{meas}} = F\,\big(C_{\text{ball}} + C_m\big), \qquad C_m = C_{\text{cell}} + 2C_{\text{plate}} + C_{\text{carriage}} + C_{\text{screw}} = 0.00204\ \tfrac{\text{mm}}{\text{N}} \]</div>
+    <p>CuPickle removes \(C_m\) before computing stiffness, \(k = F/(\delta - C_m F)\) (<a href="validation.html#ratio">stiffness ratio</a>).</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Element</th><th>Model</th><th>Compliance (mm/N)</th><th>Share of new-ball compliance</th></tr></thead>
       <tbody>
@@ -312,7 +337,7 @@
         <tr><td>Finger pinch under the plate</td><td>177 N &gt; 140 N</td><td>Door reed-switch interlock; slow press; current limit</td><td>Yes</td><td>No interlock; trained operators only</td></tr>
         <tr><td>Load-cell overload</td><td>235 N at full current</td><td>Current limit, firmware stop, flange hard stop</td><td>Yes</td><td>Yes</td></tr>
         <tr><td>Ball crushed</td><td>Largest ball at the stop: 6.35 mm</td><td>2 mm press; hard stop</td><td>Yes</td><td>Yes</td></tr>
-        <tr><td>Battery overheating</td><td>Overcharge or charging fault</td><td>NiMH cell; charge termination on the main board</td><td>Planned</td><td>Bench supply</td></tr>
+        <tr><td>Battery overheating</td><td>Overcharge or charging fault</td><td>Li-ion pack with built-in protection board; charge termination on the main board; V-0 case</td><td>Planned</td><td>Bench supply</td></tr>
       </tbody></table></div>
     <p>Operating limits: press 2 mm from a 0.5 N contact; firmware force stop 150 N; thrust &le; 177 N; ball 72.9&ndash;75.4 mm; ball temperature 18&ndash;24 &deg;C for grading.</p>
   </section>
@@ -330,11 +355,12 @@
     <h2>16. Power and battery sizing</h2>
     <p>Coil dissipation at full current &asymp; 2 &times; I&sup2;R = 2 &times; 1.7&sup2; &times; 1.7 &Omega; &asymp; 9.8 W (A). At 70% current, 4.8 W
     plus 1.5 W for electronics is about 6.3 W during a 10 s test: <strong>&asymp; 0.018 Wh per test</strong>, with the motor
-    de-energized between tests. A 9 V NiMH 175 mAh cell (1.6 Wh, 80% usable) gives about 70 tests and must supply about 0.7 A,
-    near its limit. <strong>Decision:</strong> the MVP uses the Energizer NH22NBP 9 V NiMH cell: clip-in and replaceable, NiMH avoids the
-    lithium fire and shipping requirements, and it is charged on the main board over USB-C. The TMC2209 runs from 4.75 V, so it
-    works from 9 V. Current per test is measured on the POC to confirm that one charge covers a playing session; if it does not,
-    a higher-capacity NiMH pack of the same chemistry is the fallback.</p>
+    de-energized between tests. A 9 V NiMH 175 mAh cell (1.6 Wh) would give only about 70 tests at about 0.7 A, near its limit, and the POC already runs at 12 V.
+    <strong>Decision (updated):</strong> a 12 V Li-ion pack, three 18650 cells in series (11.1 V nominal, 12.6 V full, 2,200 mAh, about 24 Wh), with a
+    built-in protection board and UN38.3-certified cells, about 70 &times; 56 &times; 20 mm and 120 g, so it fits beside the frame. At 80% usable it gives about
+    1,000 tests per charge and easily supplies the motor's 1.7 A. It is charged by the circuit on the main board over USB-C, with no extra board.
+    Cost: about $5.00 in volume (Global Sources, $4.70&ndash;5.20 FOB at 100+), $1.49 less than the NiMH cell. Because lithium sits inside, the case
+    moves to flame-retardant PC/ABS (UL94 V-0), about $1 more per case.</p>
   </section>
 
   <section class="section" id="materials">
@@ -378,7 +404,7 @@
         <tr><td>Polypropylene</td><td>3</td><td>5</td><td>2</td><td>5</td><td>4</td><td>1</td><td>3.35</td></tr>
       </tbody></table></div>
     <p>The manufacturing plan prices ABS, the cheapest moldable option and the material in the eco-audit. PC/ABS V-0 scores higher
-    because the battery sits inside; with a NiMH cell rather than lithium, ABS is kept, saving roughly a dollar per case.
+    because the battery sits inside; with the 12 V lithium pack inside, PC/ABS V-0 is used, about a dollar more per case.
     POC substitutions and their effect are on the <a href="poc.html#relationship">POC page</a>.</p>
   </section>
 
@@ -432,8 +458,7 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Team CuPickle (Team 1) &middot;
-    Gate Review 3: Detailed Design and Validation &middot; University of Michigan</p>
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
   </div>
 </footer>
 

@@ -9,6 +9,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
 </head>
 <body>
 
@@ -27,49 +31,56 @@
       <li><a href="index.html">Home</a></li>
       <li class="has-menu">
         <a href="customers.html" class="menu-label" aria-haspopup="true">Customer &amp; Market Research</a>
-        <ul class="submenu" aria-label="Gate Review 1: Product Definition and Market Analysis">
-          <li class="submenu-caption">Gate Review 1</li>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
           <li><a href="customers.html">Customers &amp; Benefits</a></li>
           <li><a href="research.html">Market Research</a></li>
           <li><a href="product-definition.html">Product Definition</a></li>
           <li><a href="competition.html">Competition Analysis</a></li>
           <li><a href="value-proposition.html">Market Value Proposition</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr1-before-feedback/index.html">Gate Review 1 version (Oct. 1)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="concept.html" class="menu-label" aria-haspopup="true">Concept &amp; Prototyping</a>
-        <ul class="submenu" aria-label="Gate Review 2: Product Concept">
-          <li class="submenu-caption">Gate Review 2</li>
-          <li><a href="concept.html">Proposed Concept Description</a></li>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html">Product Concept Overview</a></li>
           <li><a href="conceptualization.html">Conceptualization Methods</a></li>
           <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
           <li><a href="concept-tree.html">Concept Tree</a></li>
           <li><a href="top-concepts.html">Top Concepts</a></li>
           <li><a href="downselection.html">Downselection</a></li>
           <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
-          <li><a href="social-impact.html">Social Impact Statement</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr2-before-feedback/concept.html">Gate Review 2 version (Oct. 28)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="detailed-design.html" class="menu-label is-active" aria-haspopup="true">Development &amp; Validation</a>
-        <ul class="submenu" aria-label="Gate Review 3: Detailed Design and Validation">
-          <li class="submenu-caption">Gate Review 3</li>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
           <li><a href="detailed-design.html">Detailed Design Overview</a></li>
           <li><a href="technical-development.html">Technical Development Methods</a></li>
           <li><a href="fmea.html">FMEA</a></li>
           <li><a href="parameter-analysis.html">Parameter Analysis</a></li>
-          <li><a href="mvp.html">Minimum Viable Product</a></li>
+          <li><a href="mvp.html">Minimum Viable Product Design</a></li>
           <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
           <li><a href="validation.html" aria-current="page">Validation &amp; Verification</a></li>
-          <li><a href="impact.html">Social Impact Evaluation</a></li>
           <li><a href="appendix.html">Appendix: Supporting Files</a></li>
         </ul>
       </li>
-      <li><span class="nav-soon" title="Business Plan (later gate review)">Business Plan</span></li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html">Cost Model</a></li>
+          <li><a href="financial-forecast.html">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
       <li><a href="team.html">Team</a></li>
     </ul>
   </div>
@@ -77,12 +88,12 @@
 
 <main class="container">
   <section class="section" style="padding-top:2.4rem">
-    <p class="eyebrow">Gate Review 3 &middot; Validation and Verification</p>
+    <p class="eyebrow">Detailed Design &amp; Validation &middot; Validation and Verification</p>
     <h1>Validation and verification status and plans</h1>
     <p class="lead">One engineering test is complete: a two-phase compression study showing used balls need 8&ndash;12% less force
     than new ones at every depth from 1 to 5 mm. It supports the grading principle (driver 1) and informed the move to one press
     at a fixed spot (driver 3). Everything that needs the POC (single-press accuracy, gauge R&amp;R, stall thrust, ball damage,
-    cycle time and player trust) is planned with criteria, procedures and dates below.</p>
+    cycle time and player trust) is planned with criteria and procedures below; the first POC grading run was inconclusive (<a href="#poc-results">results</a>).</p>
     <nav class="toc" aria-label="On this page">
       <span class="toc-title">On this page</span>
       <a href="#matrix">Validation matrix</a><a href="#activity-1">Activity 1: compression study</a>
@@ -98,7 +109,7 @@
       <thead><tr><th>Requirement / driver / failure mode</th><th>Success criterion</th><th>Method</th><th>MVP element</th><th>POC configuration</th><th>Differences affecting interpretation</th><th>Trials</th><th>Equipment</th><th>Status</th><th>Result</th><th>Conclusion</th></tr></thead>
       <tbody>
         <tr><td>Driver 1: worn balls measurably softer; FMEA 288</td><td>Ball-level difference at fixed depth, p &lt; 0.05</td><td>E (Activity 1)</td><td>Measurement principle</td><td>Instron press, flat plate (not the POC)</td><td>Different fixture and contact; unknown play history</td><td>5 + 5 balls &times; 6 positions</td><td>Instron press</td><td>Done</td><td>&minus;11.5% at 2 mm (p = 0.045); &minus;8.0% at 5 mm (p = 0.020)</td><td>Supported (preliminary)</td></tr>
-        <tr><td>S1 / Driver 1: grade agreement; FMEA 288</td><td>&ge; 90% agreement with bounce test, thresholds frozen</td><td>E (Activity 2a)</td><td>Grading firmware, force path</td><td>Full POC</td><td>Breadboard electronics</td><td>&ge; 20 held-out balls</td><td>POC, USAP drop rig</td><td>Planned</td><td>&mdash;</td><td>Open</td></tr>
+        <tr><td>S1 / Driver 1: grade agreement; FMEA 288</td><td>&ge; 90% agreement with bounce test, thresholds frozen</td><td>E (Activity 2a)</td><td>Grading firmware, force path</td><td>Full POC</td><td>Breadboard electronics</td><td>&ge; 20 held-out balls</td><td>POC, USAP drop rig</td><td>Pre-test run: 6 good + 6 worn balls</td><td>Readings overlapped within error</td><td><strong>Inconclusive</strong>; redesign, retest</td></tr>
         <tr><td>Driver 1: ratio vs. Pickleball Science</td><td>Within 0.05 of 0.90 (4 games) and 0.80 (8 games)</td><td>E (2a)</td><td>Grading</td><td>Full POC</td><td>As above</td><td>X-40s at 0, 4, 8 games</td><td>POC, thermometer</td><td>Planned</td><td>&mdash;</td><td>Open</td></tr>
         <tr><td>Driver 3: single press at the peg; FMEA 392</td><td>Re-seat spread &le; 5% of stiffness</td><td>E (2b)</td><td>Peg and plate</td><td>Full POC</td><td>None</td><td>5 balls &times; 20 re-seats</td><td>POC, marked balls</td><td>Planned</td><td>In-sample random spot: 75%</td><td>Open</td></tr>
         <tr><td>S16 / Driver 2: repeatability; FMEA 175</td><td>%GRR &lt; 10</td><td>E (2c)</td><td>Measurement chain</td><td>Full POC</td><td>Breadboard noise: conservative</td><td>10 balls &times; 3 operators &times; 3</td><td>POC, steel ball</td><td>Planned</td><td>Analysis: ratio error 0.005</td><td>Analysis only</td></tr>
@@ -111,7 +122,7 @@
         <tr><td>S8: routine</td><td>&le; 4 actions; &ge; 90% unassisted completion</td><td>U (3)</td><td>Open, load, close, Start</td><td>POC + mock-up</td><td>No door on POC; start simulated by the operator</td><td>&ge; 21 players</td><td>Observation sheet</td><td>Planned</td><td>Sequence has 4 actions by design</td><td>Open</td></tr>
         <tr><td>S14: appearance</td><td>&ge; 75% of players rate the look 5 or higher on a 1&ndash;7 scale</td><td>U (3)</td><td>Case form, color and finish</td><td>MVP renders + printed POC case</td><td>Printed case finish differs from molded ABS</td><td>&ge; 21 players</td><td>Renders, survey</td><td>Planned</td><td>&mdash;</td><td>Open</td></tr>
         <tr><td>Door interlock; FMEA 48, 90</td><td>No open-door start; door opening stops motion, no restart</td><td>D</td><td>Reed switch</td><td>First MVP build</td><td>Not on POC</td><td>10 per condition</td><td>Non-human probe</td><td>After POC</td><td>&mdash;</td><td>Open</td></tr>
-        <tr><td>S9, S10: portability</td><td>Fits upright in a pickleball backpack, &le; 15% of its capacity; &le; 2.6 kg</td><td>A + I</td><td>Packaged MVP</td><td>CAD; printed POC case for the fit test</td><td>POC case is printed</td><td>1 CAD check; fit test in 1 backpack with 2 paddles</td><td>CAD, backpack, scale</td><td>CAD done; fit test and weighing planned</td><td>3.3 L = 11&ndash;15% of 22&ndash;30 L bags; 2.15 kg + electronics (&asymp; 2.3 kg est.)</td><td>Met on CAD (preliminary)</td></tr>
+        <tr><td>S9, S10: portability</td><td>Fits upright in a pickleball backpack, &le; 15% of its capacity; &le; 2.6 kg</td><td>A + I</td><td>Packaged MVP</td><td>CAD; printed POC case for the fit test</td><td>POC case is printed</td><td>1 CAD check; fit test in 1 backpack with 2 paddles</td><td>CAD, backpack, scale</td><td>CAD done; fit test and weighing planned</td><td>3.3 L = 11&ndash;15% of 22&ndash;30 L bags; 2.15 kg + electronics (&asymp; 2.4 kg est.)</td><td>Met on CAD (preliminary)</td></tr>
         <tr><td>FMEA 210: model and temperature</td><td>Same-session reference drifts &le; 2%</td><td>E</td><td>Reference management</td><td>Full POC</td><td>External thermometer</td><td>Every session</td><td>Thermometer</td><td>Planned</td><td>&mdash;</td><td>Open</td></tr>
       </tbody></table></div>
   </section>
@@ -183,12 +194,171 @@
     (0, 4, 8 games) on the POC, with thresholds set on separate balls.</p>
   </section>
 
+
+  <section class="section" id="ratio">
+    <h2>From the 2 mm data to a grade: the stiffness ratio</h2>
+    <p>The compression study above is the evidence for CuPickle's most important formula, the one the firmware runs on every ball.
+    This section shows each step, applies it to our measured 2 mm forces, and shows what the data say about the grading threshold.</p>
+
+    <h3>Step 1 &middot; Force at the end of the press</h3>
+    <p>The HX711 reading is tared on contact and converted with the calibration constant \(c\) (counts per newton):</p>
+    <div class="eq">\[ F = \frac{N_{\text{counts}} - N_{\text{tare}}}{c} \]</div>
+
+    <h3>Step 2 &middot; Compress the <em>ball</em> 2 mm, not the machine</h3>
+    <p>Every part between motor and load cell deflects in series with the ball, \(C_m = 0.00204\) mm/N
+    (<a href="parameter-analysis.html#compliance">compliance stack</a>). If the motor simply travels 2 mm, the ball is compressed only
+    \(2 - C_m F\): about 1.8 mm on a new ball. CuPickle therefore keeps pressing until the <em>ball's</em> compression reaches the target:</p>
+    <div class="eq">\[ \text{stop when } \; x_{\text{travel}} - C_m F \ge \delta = 2\ \text{mm}, \qquad\text{then}\qquad k_{\text{ball}} = \frac{F}{\delta} \]</div>
+    <p>The POC already does this with a QRE1113 reflective displacement sensor on the carriage, so the press stops on measured travel, not step count. This matches how the Instron data were taken (ball-only compression), so the thresholds below transfer directly. On a new ball the
+    motor travels about 2.18 mm. The 0.00204 mm/N is <em>calculated</em> from the compliance stack; it has not yet been measured on the POC. In production it is measured on each unit at calibration by pressing a steel ball (stiffness effectively infinite). The POC's displacement sensor reads the carriage, so screw and top-plate flex are already excluded; only the load cell and base remain.</p>
+
+    <h3>Step 3 &middot; Ratio to a new ball of the same model</h3>
+    <div class="eq">\[ R = \frac{k_{\text{ball}}}{k_{\text{ref}}} = \frac{F_{\text{ball}}(2\,\text{mm})}{F_{\text{ref}}(2\,\text{mm})} \]</div>
+    <p>Our Instron forces read 2.3&times; the published stiffness because of the fixture, so absolute values are not trusted; a ratio
+    cancels any constant fixture or calibration error.</p>
+
+    <h3>Step 4 &middot; Where to set the threshold: what the data support</h3>
+    <div class="eq">\[ \text{PLAY if } R \ge R_{\text{cut}} \]</div>
+    <p>We tested every possible cut-off against all 60 single presses (10 balls &times; 6 spots) at each depth:</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Depth</th><th>New-ball scatter (1 sd)</th><th>Used mean R</th><th>Best cut</th><th>1 press correct</th><th>6-spot avg. correct</th></tr></thead>
+      <tbody>
+        <tr><td>1 mm</td><td class="num">&plusmn;10.2%</td><td class="num">0.882</td><td class="num">1.00</td><td class="num">75%</td><td class="num">90%</td></tr>
+        <tr><td>2 mm</td><td class="num">&plusmn;8.7%</td><td class="num">0.885</td><td class="num">0.93</td><td class="num">78%</td><td class="num">90%</td></tr>
+        <tr><td>3 mm</td><td class="num">&plusmn;6.8%</td><td class="num">0.903</td><td class="num">0.93</td><td class="num">80%</td><td class="num">90%</td></tr>
+        <tr><td>4 mm</td><td class="num">&plusmn;5.8%</td><td class="num">0.910</td><td class="num">0.96</td><td class="num">82%</td><td class="num">90%</td></tr>
+        <tr><td>5 mm</td><td class="num">&plusmn;4.4%</td><td class="num">0.920</td><td class="num">0.94</td><td class="num">80%</td><td class="num">100%</td></tr>
+      </tbody></table></div>
+    <p><b>Table V3.</b> In-sample results (cut-offs chosen on the same balls), so real accuracy will be lower.</p>
+    <p><strong>Reading the table.</strong> At 2 mm the best single-press cut is \(R_{\text{cut}} \approx 0.93\), and even then only 78% of
+    presses grade correctly, short of the 90% requirement. The reason is scatter: one press on a new ball varies by &plusmn;8.7%, made up of
+    &plusmn;4.9% from where on the ball we press and &plusmn;7.0% between new balls of the same model. That is almost as large as the 11.5% wear
+    signal. A deeper press helps: at 5 mm both parts fall to about &plusmn;3% and six-spot averages separate every ball. A seat that fixes the
+    press point removes the first part; the ball-to-ball part remains unless the press is deeper or each ball is compared with its own
+    first reading.</p>
+
+    <h3>Step 5 &middot; Ball health and games left (display)</h3>
+    <div class="eq">\[ H = \frac{R - R_{\text{cut}}}{1 - R_{\text{cut}}}, \qquad N_{\text{games}} \approx \frac{R - R_{\text{cut}}}{0.0245} \]</div>
+    <p>0.0245 per game is the Franklin X-40 ratio loss from Pickleball Science (0.898 after 4 games, 0.804 after 8)
+    <a href="research.html#degradation">[ball-wear research]</a>. Given the &plusmn;7% spread between new balls, games-left is shown only as a
+    rough guide until per-ball baselines are tested. The rendered screen elsewhere on this site is an illustrative readout.</p>
+
+    <h3>Worked example: why Step 2 matters</h3>
+    <p>Group means from the Instron at 2 mm of ball compression: new 87.2 N, used 77.2 N, so \(k_{\text{new}} = 43.6\) and
+    \(k_{\text{used}} = 38.6\) N/mm and \(R = 0.886\). If CuPickle only commanded 2 mm of travel, its frame would take part of it:</p>
+    <div class="eq">\[ F = \frac{\delta}{1/k + C_m}: \quad F_{\text{new}} = \frac{2}{0.02294 + 0.00204} = 80.1\ \text{N}, \quad
+      F_{\text{used}} = \frac{2}{0.02591 + 0.00204} = 71.6\ \text{N}, \quad \frac{71.6}{80.1} = 0.894 \]</div>
+    <p>The ratio would read 0.009 high, a fifth of the &plusmn;0.05 tolerance and enough to move balls near the cut. Controlling ball
+    compression (Step 2) gives the true 0.886.</p>
+
+    <figure><svg viewBox="0 0 760 210" style="width:100%;height:auto;font-family:inherit" role="img" aria-labelledby="rat-val-t">
+<title id="rat-val-t">Stiffness ratio at 2 mm for each ball relative to the new-ball mean. All five new balls are at or above 0.917; used balls are 0.785, 0.872, 0.877, 0.902 and 0.992. At the data-derived cut-off of 0.93, four of five new balls PLAY and four of five used balls RETIRE.</title>
+<rect x="70" y="40" width="330.0" height="120" fill="#b4532a" fill-opacity="0.08"/>
+<text x="78" y="58" font-size="13" font-weight="700" fill="#8a3d1d">RETIRE</text>
+<text x="408.0" y="58" font-size="13" font-weight="700" fill="#20232e">PLAY</text>
+<line x1="400.0" x2="400.0" y1="40" y2="160" stroke="#20232e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="400.0" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#20232e">R_cut ≈ 0.93</text>
+<text x="60" y="75" text-anchor="end" font-size="14" font-weight="700" fill="#20232e">New</text>
+<line x1="70" x2="730" y1="70" y2="70" stroke="#c4c8d3"/>
+<circle cx="377.0" cy="70" r="8.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>New ball N2: 79.9 N at 2 mm, R = 0.917</title></circle>
+<circle cx="403.3" cy="70" r="8.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>New ball N1: 81.2 N at 2 mm, R = 0.932</title></circle>
+<circle cx="507.9" cy="70" r="8.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>New ball N3: 86.5 N at 2 mm, R = 0.992</title></circle>
+<circle cx="643.0" cy="70" r="8.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>New ball N5: 93.3 N at 2 mm, R = 1.070</title></circle>
+<circle cx="676.7" cy="70" r="8.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>New ball N4: 95.0 N at 2 mm, R = 1.089</title></circle>
+<text x="60" y="135" text-anchor="end" font-size="14" font-weight="700" fill="#20232e">Used</text>
+<line x1="70" x2="730" y1="130" y2="130" stroke="#c4c8d3"/>
+<circle cx="147.3" cy="130" r="8.0" fill="#eda100" stroke="#e9ebf0" stroke-width="2"><title>Used ball U4: 68.4 N at 2 mm, R = 0.785</title></circle>
+<circle cx="299.5" cy="130" r="8.0" fill="#eda100" stroke="#e9ebf0" stroke-width="2"><title>Used ball U2: 76.0 N at 2 mm, R = 0.872</title></circle>
+<circle cx="307.5" cy="140.0" r="8.0" fill="#eda100" stroke="#e9ebf0" stroke-width="2"><title>Used ball U5: 76.4 N at 2 mm, R = 0.877</title></circle>
+<circle cx="351.0" cy="130" r="8.0" fill="#eda100" stroke="#e9ebf0" stroke-width="2"><title>Used ball U3: 78.6 N at 2 mm, R = 0.902</title></circle>
+<circle cx="508.2" cy="130" r="8.0" fill="#eda100" stroke="#e9ebf0" stroke-width="2"><title>Used ball U1: 86.5 N at 2 mm, R = 0.992</title></circle>
+<text x="87.4" y="182" text-anchor="middle" font-size="12" fill="#575d70">0.75</text>
+<text x="174.2" y="182" text-anchor="middle" font-size="12" fill="#575d70">0.80</text>
+<text x="261.1" y="182" text-anchor="middle" font-size="12" fill="#575d70">0.85</text>
+<text x="347.9" y="182" text-anchor="middle" font-size="12" fill="#575d70">0.90</text>
+<text x="434.7" y="182" text-anchor="middle" font-size="12" fill="#575d70">0.95</text>
+<text x="521.6" y="182" text-anchor="middle" font-size="12" fill="#575d70">1.00</text>
+<text x="608.4" y="182" text-anchor="middle" font-size="12" fill="#575d70">1.05</text>
+<text x="695.3" y="182" text-anchor="middle" font-size="12" fill="#575d70">1.10</text>
+<text x="400.0" y="204" text-anchor="middle" font-size="13" fill="#575d70">Stiffness ratio R = F(2 mm) / F_ref(2 mm)</text>
+</svg>
+      <figcaption><b>Figure V7.</b> Each ball's 2 mm ratio (6-spot mean) to the new-ball mean (87.2 N), with the data-derived cut-off.</figcaption></figure>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Ball</th><th>Group</th><th>F at 2 mm (N)</th><th>k (N/mm)</th><th>R</th><th>Grade at 0.93</th><th>vs. group</th></tr></thead>
+      <tbody>
+        <tr><td>N1</td><td>New</td><td class="num">81.2</td><td class="num">40.6</td><td class="num">0.932</td><td><strong>PLAY</strong></td><td>agrees</td></tr>
+        <tr><td>N2</td><td>New</td><td class="num">79.9</td><td class="num">40.0</td><td class="num">0.917</td><td><strong>RETIRE</strong></td><td><strong>disagrees</strong></td></tr>
+        <tr><td>N3</td><td>New</td><td class="num">86.5</td><td class="num">43.2</td><td class="num">0.992</td><td><strong>PLAY</strong></td><td>agrees</td></tr>
+        <tr><td>N4</td><td>New</td><td class="num">95.0</td><td class="num">47.5</td><td class="num">1.089</td><td><strong>PLAY</strong></td><td>agrees</td></tr>
+        <tr><td>N5</td><td>New</td><td class="num">93.3</td><td class="num">46.6</td><td class="num">1.070</td><td><strong>PLAY</strong></td><td>agrees</td></tr>
+        <tr><td>U1</td><td>Used</td><td class="num">86.5</td><td class="num">43.2</td><td class="num">0.992</td><td><strong>PLAY</strong></td><td><strong>disagrees</strong></td></tr>
+        <tr><td>U2</td><td>Used</td><td class="num">76.0</td><td class="num">38.0</td><td class="num">0.872</td><td><strong>RETIRE</strong></td><td>agrees</td></tr>
+        <tr><td>U3</td><td>Used</td><td class="num">78.6</td><td class="num">39.3</td><td class="num">0.902</td><td><strong>RETIRE</strong></td><td>agrees</td></tr>
+        <tr><td>U4</td><td>Used</td><td class="num">68.4</td><td class="num">34.2</td><td class="num">0.785</td><td><strong>RETIRE</strong></td><td>agrees</td></tr>
+        <tr><td>U5</td><td>Used</td><td class="num">76.4</td><td class="num">38.2</td><td class="num">0.877</td><td><strong>RETIRE</strong></td><td>agrees</td></tr>
+      </tbody></table></div>
+    <p><b>Table V4.</b> Four of five new balls grade PLAY and four of five used balls grade RETIRE. We did not record the used balls' play
+    history, so &ldquo;used&rdquo; does not mean &ldquo;should be retired&rdquo;; the blind bounce test sets the final cut-off.</p>
+    <p><strong>Where the formula is used:</strong> the firmware grade and screen (<a href="product-description.html#how">Product Description</a>);
+    press depth and load-cell range (<a href="parameter-analysis.html#press">Parameter Analysis &sect;3, &sect;6</a>); the frame material decision
+    (&sect;9); validation criterion 2a; and the poster's calculation panel.</p>
+  </section>
+
+  <section class="section" id="poc-results">
+    <h2>Proof-of-concept grading test: results</h2>
+    <p><strong>Goal.</strong> Can one press on the POC separate good balls from worn ones (Driver 1, S1)? <strong>Setup.</strong> Full POC
+    (<a href="poc.html">POC page</a>), firmware v3.7; NEMA 17 stepper (0.55 N&middot;m, 1.7 A) with a Tr8&times;8 screw and spring-loaded POM
+    anti-backlash nut, cut to length; TMC2209 driver at 1/8 step with current at maximum. The press is closed-loop: a QRE1113 reflective
+    sensor reads the carriage, calibrated every 0.25 mm against step count with no ball, and the press stops when the <em>sensor</em> shows
+    2 mm past contact. <strong>Samples.</strong> 6 good and 6 worn balls.</p>
+    <p><strong>Result: inconclusive.</strong> Peak forces were <strong>30&ndash;42 N</strong> across all twelve balls, with good and worn balls mixed
+    through the range. The motor did not stall. <span class="badge badge-assumption">Criterion not met</span></p>
+
+    <h3>Measurement validation: the POC reads real ball stiffness</h3>
+    <div class="eq">\[ k_{\text{POC}} = \frac{F}{\delta} = \frac{30\text{–}42\ \text{N}}{2\ \text{mm}} = 15\text{–}21\ \text{N/mm}
+      \qquad\text{vs. new Franklin X-40: } 16.4\ \text{N/mm} \;(\approx 33\ \text{N at 2 mm}) \]</div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Ball</th><th>Published stiffness</th><th>Force at 2 mm</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td>Franklin X-40, new</td><td class="num">16.4 N/mm (93.5 lb/in)</td><td class="num">33 N</td><td rowspan="3"><a href="https://pickleballscience.org/how-many-games-will-a-pickleball-last/">Pickleball Science, &ldquo;How Many Games Will a Pickleball Last?&rdquo; (2023)</a></td></tr>
+        <tr><td>Franklin X-40, &asymp; 4 games</td><td class="num">14.7 N/mm</td><td class="num">29 N</td></tr>
+        <tr><td>Franklin X-40, &asymp; 8 games</td><td class="num">13.2 N/mm</td><td class="num">26 N</td></tr>
+        <tr><td>Stiffest legal ball (USAP limit)</td><td class="num">30.1 N/mm</td><td class="num">60 N</td><td><a href="https://usapickleball.org/docs/rules/USAP-Equipment-Standards-Manual.pdf">USA Pickleball Equipment Standards Manual</a></td></tr>
+        <tr><td><strong>CuPickle POC, 12 balls (6 good Franklin X-40s, 6 used)</strong></td><td class="num"><strong>15&ndash;21 N/mm</strong></td><td class="num"><strong>30&ndash;42 N</strong></td><td>This test</td></tr>
+      </tbody></table></div>
+    <p><b>Table V5.</b> The POC's absolute stiffness falls inside the published range for legal balls and close to a new X-40, so the force path,
+    load cell and closed-loop 2 mm travel measure the ball correctly. (Our Instron fixture, a grooved block, read about 2.3&times; higher.) This
+    validates the <em>measurement</em>; it does not yet show that one press separates good balls from worn ones. The six good balls were Franklin X-40s, the model in the published data; the six used balls came from Wolverine Pickleball and their
+    model was not recorded. All twelve readings fall within the published range for X-40s and legal balls. <span class="badge badge-survey">Met</span></p>
+
+    <h3>Diagnosis</h3>
+    <ol>
+      <li><strong>Press point not over the top centre of the ball.</strong> The peg holds the ball, but the plate did not consistently meet the
+      surface directly above the ball's centre; off-centre or over a hole the ball reads softer and less repeatably (&plusmn;4.9% spot-to-spot on the Instron).</li>
+      <li><strong>Small signal against the spread.</strong> The 30&ndash;42 N forces are about what a 2 mm flat-plate press should give (published new-ball
+      stiffness 16.4 N/mm &asymp; 33 N), so wear changes the force by only about 4 N, while readings spread about &plusmn;6 N. New balls alone differ
+      &plusmn;7% at 2 mm in our Instron data.</li>
+      <li><strong>Travel measurement.</strong> The sensor confirmed 2 mm of travel and the motor did not stall, but each 0.1 mm of sensor error is about
+      1.8 N (5%).</li>
+    </ol>
+    <h3>Changes before the next test</h3>
+    <ul>
+      <li><strong>Spherical seat:</strong> a fitted spherical seat that covers about the lower eighth of the ball, limiting movement so the plate always compresses the surface directly above the ball's centre.
+      Size it for the largest legal ball (75.4 mm) and locate on three points or a hole feature so smaller balls do not rock.</li>
+      <li><strong>Lower the driver current.</strong> At maximum current the motor can push &asymp; 285 N, above the load cell's 235 N safe overload;
+      about 1.0 A still gives &asymp; 165 N, four times what the 2 mm press needs.</li>
+      <li><strong>Steadier reading:</strong> a short fixed hold before reading and about 10 HX711 samples instead of 3.</li>
+      <li><strong>Check the travel sensor</strong> against a 0.01 mm dial indicator and shield it from room light.</li>
+    </ul>
+    <p><strong>Next test:</strong> &ge; 10 good and &ge; 10 worn balls at 2 mm, three presses each, before the blind bounce test. A deeper press
+    (Table V3) may be tested later.</p>
+  </section>
+
   <section class="section" id="activity-2">
-    <h2>Activity 2: POC engineering tests (planned)</h2>
-    <p><strong>Why no results yet.</strong> The POC parts are awaiting shop approval of the revised drawings, and powered tests wait
-    for the safety review. <strong>Risk of the missing evidence:</strong> the grading principle may not transfer to one press at one
-    fixed spot, and noise or flex in the real frame may hide the 10 N signal. <strong>When:</strong> Nov. 30&ndash;Dec. 4, ahead of
-    Design Expo on Dec. 10.</p>
+    <h2>Activity 2: POC engineering tests (full plan)</h2>
+    <p><strong>Status.</strong> The POC was built and a first grading run (6 good + 6 worn balls) was inconclusive
+    (<a href="#poc-results">POC results</a>). The full program below runs on the redesigned seat and drive. <strong>Risk of the missing
+    evidence:</strong> grading is the product's core claim, so no production funding until it passes.</p>
     <p><strong>Configuration:</strong> full POC (<a href="poc.html">POC page</a>), firmware logging raw force and step count at 80
     samples/s, press 2 mm from a 0.5 N contact. <strong>Connection to MVP:</strong> identical force path, so results stand for the MVP
     except for electronics noise (upper bound). <strong>Variables:</strong> independent: ball, operator, repetition, speed; dependent:
@@ -291,8 +461,10 @@
     <ul>
       <li><strong>Supported by test evidence:</strong> worn balls are measurably softer under plate compression (preliminary, 10 balls, laboratory fixture).</li>
       <li><strong>Shown only by analysis:</strong> resolution, frame compliance and ratio error, stall thrust, structural margins, cycle time.</li>
-      <li><strong>Not yet demonstrated:</strong> bounce agreement, single-press accuracy at the peg, %GRR, ball damage, confidence, the interlock, portability and cost targets.</li>
-      <li><strong>Inadequate or at risk:</strong> one random spot graded only 75% correctly in-sample; unit cost ($112) is above the ~$100 price. Size, mass and actions meet their revised targets on CAD and by design (Product Definition, Table 15a), pending the bag fit test, weighing and the user study.</li>
+      <li><strong>Tested and met:</strong> POC stiffness (15&ndash;21 N/mm) matches published Franklin X-40 data (16.4 N/mm new; <a href="https://pickleballscience.org/how-many-games-will-a-pickleball-last/">Pickleball Science</a>), so the measurement chain reads real ball stiffness.</li>
+      <li><strong>Tested and not met:</strong> single-press separation of good and worn balls on the POC (inconclusive).</li>
+      <li><strong>Not yet demonstrated:</strong> bounce agreement, %GRR, ball damage, confidence, the interlock, portability and cost targets.</li>
+      <li><strong>Inadequate or at risk:</strong> one random spot graded only 75% correctly in-sample; single-press grading on the POC (6 good + 6 worn balls) was inconclusive (see POC results below). Size, mass and actions meet their revised targets on CAD and by design (Product Definition, Table 15a), pending the bag fit test, weighing and the user study.</li>
       <li><strong>Changes required:</strong> none to the force path; drawing revisions and the safety review before POC testing.</li>
       <li><strong>Effect of changes on earlier work:</strong> moving from rollers to a peg does not invalidate the compression data but means its position-averaging accuracy does not transfer; single-press tests must be repeated on the POC.</li>
       <li><strong>Limits from POC differences:</strong> battery, touchscreen, interlock and molded case results come from the first MVP build, not the POC.</li>
@@ -320,8 +492,7 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Team CuPickle (Team 1) &middot;
-    Gate Review 3: Detailed Design and Validation &middot; University of Michigan</p>
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
   </div>
 </footer>
 

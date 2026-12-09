@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Description · CuPickle · Team 1 Design Portfolio</title>
+<meta name="description" content="The production-intent CuPickle tester: what it is, how it operates and what has been validated.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+        <rect x="3" y="2" width="16" height="18" rx="6" fill="#6d7387" stroke="#d5d8e2" stroke-width="1.6"/>
+        <rect x="8.5" y="18" width="5" height="6" rx="2.2" fill="#d5d8e2"/>
+        <circle cx="20" cy="19" r="5" fill="url(#mg)"/>
+        <defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#e8ffae"/><stop offset="100%" stop-color="#c9e67a"/></linearGradient></defs>
+      </svg><span>CuPickle</span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Show site menu">
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span>Menu</label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-menu">
+        <a href="customers.html" class="menu-label" aria-haspopup="true">Customer &amp; Market Research</a>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
+          <li><a href="customers.html">Customers &amp; Benefits</a></li>
+          <li><a href="research.html">Market Research</a></li>
+          <li><a href="product-definition.html">Product Definition</a></li>
+          <li><a href="competition.html">Competition Analysis</a></li>
+          <li><a href="value-proposition.html">Market Value Proposition</a></li>
+        </ul>
+      </li>
+      <li class="has-menu">
+        <a href="concept.html" class="menu-label" aria-haspopup="true">Concept &amp; Prototyping</a>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html">Product Concept Overview</a></li>
+          <li><a href="conceptualization.html">Conceptualization Methods</a></li>
+          <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
+          <li><a href="concept-tree.html">Concept Tree</a></li>
+          <li><a href="top-concepts.html">Top Concepts</a></li>
+          <li><a href="downselection.html">Downselection</a></li>
+          <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
+        </ul>
+      </li>
+      <li class="has-menu">
+        <a href="detailed-design.html" class="menu-label" aria-haspopup="true">Development &amp; Validation</a>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
+          <li><a href="detailed-design.html">Detailed Design Overview</a></li>
+          <li><a href="technical-development.html">Technical Development Methods</a></li>
+          <li><a href="fmea.html">FMEA</a></li>
+          <li><a href="parameter-analysis.html">Parameter Analysis</a></li>
+          <li><a href="mvp.html">Minimum Viable Product Design</a></li>
+          <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
+          <li><a href="validation.html">Validation &amp; Verification</a></li>
+          <li><a href="appendix.html">Appendix: Supporting Files</a></li>
+        </ul>
+      </li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label is-active" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html" aria-current="page">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html">Cost Model</a></li>
+          <li><a href="financial-forecast.html">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
+      <li><a href="team.html">Team</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <p class="eyebrow">Business Plan &middot; Product Description</p>
+    <h1>CuPickle: seat, start, <span class="gradient-text">PLAY or RETIRE</span></h1>
+    <p class="lead">A portable, battery-powered tester. The player sets the ball in its seat, closes the door and taps Start; a motor
+    presses the ball exactly 2 mm while a load cell measures the force. The ball's stiffness is compared with a new ball of the same
+    model, and the screen shows PLAY or RETIRE, the ball's remaining health and an estimate of games left, in about 10 seconds.</p>
+  </section>
+
+  <div class="grid grid-2">
+    <figure style="margin:0"><img src="assets/img/final/render-play.png" alt="Rendering of the production CuPickle: dark rounded case with a lime carry handle, a ball visible through the door window, and a screen showing PLAY, 58% ball health and about 3 games left" loading="lazy">
+      <figcaption><b>Figure 1.</b> Production-intent CuPickle (rendering; screen readout is illustrative). Molded ABS case, carry handle, polycarbonate door window, 2.8 in. touchscreen.</figcaption></figure>
+    <figure style="margin:0"><img src="assets/img/final/render-xray.png" alt="See-through rendering showing the motor on the top plate, four posts, the press plate above the ball and the load cell plate below" loading="lazy">
+      <figcaption><b>Figure 2.</b> Inside: stepper and lead screw on the Top Plate (P02), Carriage (P06) and Press Plate (P12), ball seated on the Load Cell Plate (P15) above the load cell.</figcaption></figure>
+  </div>
+
+  <section class="section" id="uniqueness">
+    <h2>1. Product uniqueness</h2>
+    <p>CuPickle is the only courtside product that measures what actually changes as a ball wears, its <strong>stiffness</strong>,
+    with a controlled press instead of a player's hand. Players would choose it over a squeeze-and-bounce check because it gives
+    the same answer every time, and over a bounce test or lab press because it fits in a pickleball bag and takes about 10 s.
+    Grading uses a ratio to a new ball of the same model, so it does not depend on absolute calibration (<a href="#how">how the grade is calculated</a>).</p>
+  </section>
+
+  <section class="section" id="design">
+    <h2>2. Product design and features</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Subsystem</th><th>Production design</th><th>Customer benefit</th></tr></thead>
+      <tbody>
+        <tr><td>Structural frame</td><td>6061-T6 Top Plate (P02) and Baseplate (P10), &frac14; in., on four &frac12; in. posts (P13); clear anodized</td><td>Frame takes only 3.3% of the press, so readings track the ball</td></tr>
+        <tr><td>Compression</td><td>NEMA 17 stepper (0.55 N&middot;m) with Tr8&times;8 lead screw and spring-loaded anti-backlash nut; Carriage (P06) on a bronze bushing and Anti-Rotation Rod (P07); flange hard stop</td><td>Same 2 mm of ball compression every time</td></tr>
+        <tr><td>Force, travel and ball location</td><td>20 kg bar load cell + HX711; reflective displacement sensor (QRE1113) reading the carriage, so the press stops at a measured 2 mm; spherical seat machined into the Load Cell Plate (P15), replacing the POC's locating peg (in design)</td><td>Ball cannot move; plate meets the top centre every test</td></tr>
+        <tr><td>Electronics and power</td><td>Custom PCB (MCU, motor driver, amplifier, power button, charge circuit); rechargeable 12 V Li-ion pack (3S1P 18650, 11.1 V, built-in protection); USB-C charging (cable included, no wall adapter)</td><td>Works on courts with no outlet; &asymp; 1,000 tests per charge (est.)</td></tr>
+        <tr><td>Interface and housing</td><td>Injection-molded flame-retardant PC/ABS (UL94 V-0) case and door with polycarbonate window; 2.8 in. touchscreen; buzzer</td><td>Large icon + word + sound; no reading of numbers needed</td></tr>
+        <tr><td>Safety</td><td>Door reed-switch interlock, ball presence from load-cell contact, home switch, motor current limit, mechanical hard stop</td><td>Motor cannot run with the door open or the plate over-travel</td></tr>
+      </tbody></table></div>
+    <p><strong>Form:</strong> 135 &times; 116 &times; 210 mm, &asymp; 2.4 kg with battery (target &le; 2.6 kg). <strong>Controls:</strong> power switch,
+    door, Start, ball-model selection. Full architecture, CAD and drawings: <a href="mvp.html">Minimum Viable Product Design</a> and
+    <a href="manufacturing.html">Mass Manufacturing Plan</a>.</p>
+  </section>
+
+  <section class="section" id="operation">
+    <h2>3. Product operation</h2>
+    <div class="grid grid-2">
+      <figure style="margin:0"><img src="assets/img/final/step1-ready.png" alt="CuPickle with the door open and the screen reading READY" loading="lazy"><figcaption><b>1 &middot; Seat the ball.</b> Open the door and set the ball in the spherical seat.</figcaption></figure>
+      <figure style="margin:0"><img src="assets/img/final/step2-start.png" alt="CuPickle with the door closed and a START button on the screen" loading="lazy"><figcaption><b>2 &middot; Close and tap Start.</b> Pick the ball model once; the reed switch confirms the door is shut.</figcaption></figure>
+      <figure style="margin:0"><img src="assets/img/final/step3-press.png" alt="See-through view with the press plate and load cell highlighted in lime" loading="lazy"><figcaption><b>3 &middot; Automatic press.</b> The plate finds contact (no contact = no ball = CHECK BALL), compresses the ball 2 mm and logs force; door opening stops the motor.</figcaption></figure>
+      <figure style="margin:0"><img src="assets/img/final/render-play.png" alt="Screen showing PLAY, 58% ball health and about 3 games left" loading="lazy"><figcaption><b>4 &middot; Read the result.</b> PLAY &#10003; or RETIRE &#10005; with a sound, and a ball-health bar; CHECK BALL if a test is invalid.</figcaption></figure>
+    </div>
+    <div class="table-wrap" style="margin-top:1rem"><table>
+      <thead><tr><th>Stage</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><td>Setup</td><td>Charge over USB-C; select the ball model; store a reference by testing one new ball of that model.</td></tr>
+        <tr><td>Primary use</td><td>Seat, close, Start; about 10 s per ball (cycle-time model, &le; 30 s required).</td></tr>
+        <tr><td>Feedback and control</td><td>Self-check and homing at power-on; force cap 150 N and current limit; CHECK BALL on any invalid press.</td></tr>
+        <tr><td>Completion</td><td>Plate returns home; lift the ball off the peg; ready for the next ball.</td></tr>
+        <tr><td>Cleaning and maintenance</td><td>Wipe the plates and peg; recalibrate with the reference ball after a drop or when drift is flagged.</td></tr>
+        <tr><td>Storage and transport</td><td>Power off; carry by the handle in a pickleball bag; case protects the mechanism.</td></tr>
+        <tr><td>End of life</td><td>Standard screws: separate the ABS case, aluminium frame, PCB and battery for recycling (<a href="social-impact.html#eol">Social Impact</a>).</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="section" id="how">
+    <h2>How CuPickle turns a 2 mm press into a grade</h2>
+    <p>This is CuPickle's core calculation. The derivation, the data behind each constant and the threshold analysis are in
+    <a href="validation.html#ratio">Validation &sect; stiffness ratio</a>.</p>
+    <div class="eq">\[ \text{stop when } x_{\text{travel}} - C_m F = 2\ \text{mm}, \qquad k = \frac{F}{2\ \text{mm}}, \qquad R = \frac{k_{\text{ball}}}{k_{\text{ref}}}, \qquad
+      \text{PLAY if } R \ge R_{\text{cut}} \approx 0.93 \]</div>
+    <p>\(F\) is the load-cell force; \(C_m = 0.00204\) mm/N is the frame's compliance, calculated from the compliance stack (to be checked on each unit with a steel ball), so the
+    <em>ball</em> is compressed exactly 2 mm however much the frame flexes. \(k_{\text{ref}}\) is stored by testing a new ball of the same model.
+    \(R_{\text{cut}} \approx 0.93\) is the best single-press cut in our Instron data (78% correct in-sample); the blind bounce test sets the final value.</p>
+  </section>
+
+  <section class="section" id="development">
+    <h2>4. Development and validation summary</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Design driver</th><th>Engineering work</th><th>Result</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Accurate grading</td><td>Instron study, 5 new + 5 used balls &times; 6 positions</td><td>Used balls 11.5% softer at 2 mm (p = 0.045); force linear to 5 mm (R&sup2; &ge; 0.998)</td><td>Verified by test (lab)</td></tr>
+        <tr><td>Repeatable force path</td><td>Compliance stack; plate FEA</td><td>Frame 3.3% of ball compliance; ratio error 0.005 vs. 0.05 allowed; SF 34</td><td>Verified by analysis</td></tr>
+        <tr><td>Consistent ball position</td><td>FMEA (rollers RPN 392) &rarr; peg &rarr; spherical seat</td><td>Spot-to-spot scatter &plusmn;4.9% at 2 mm</td><td>Spherical seat in design</td></tr>
+        <tr><td>Measurement accuracy</td><td>POC stiffness vs. published Franklin X-40 data (<a href="https://pickleballscience.org/how-many-games-will-a-pickleball-last/">Pickleball Science</a>)</td><td>15&ndash;21 N/mm across 12 balls (good balls: X-40s) vs. 16.4 N/mm published for a new X-40</td><td><strong>Validated</strong></td></tr>
+        <tr><td>Single-press grading</td><td>POC test, 6 good + 6 worn balls</td><td>Readings overlapped within measurement error</td><td><strong>Inconclusive</strong>; redesign and retest</td></tr>
+        <tr><td>Test time &le; 30 s</td><td>Stage time budget</td><td>&asymp; 10 s</td><td>Verified by analysis</td></tr>
+        <tr><td>Safe operation</td><td>Power-screw model, current limit, interlock</td><td>Stall &le; 177 N &lt; 235 N load-cell overload</td><td>Analysis; bench check pending</td></tr>
+        <tr><td>Player confidence</td><td>Confidence study (&ge; 21 players)</td><td>&mdash;</td><td>Planned</td></tr>
+      </tbody></table></div>
+    <p><strong>Changes from testing:</strong> the Gate Review 2 rolling cradle and 4&ndash;6 presses became one 2 mm press at a peg;
+    the frame stayed aluminium after FEA showed ABS would lose a third of the press to flex. The POC grading test was inconclusive, so the peg
+    is being replaced by a spherical seat, and the press keeps its closed loop on a displacement sensor (<a href="validation.html#poc-results">POC results</a>). <strong>Proof of concept:</strong> a full-scale
+    working tester with the same frame, motor, load cell and peg as the production design, but an Arduino with breakout boards, a bench
+    supply, a small display and a 3D-printed housing, and no interlock or touchscreen (<a href="poc.html">POC</a>). <strong>Remaining before
+    production:</strong> a conclusive repeat POC test, single-press agreement with the bounce test (&ge; 90%), stall-force and repeatability bench tests, battery and
+    interlock validation, durability (1,000 cycles) and supplier quotes. Evidence: <a href="detailed-design.html">Detailed Design &amp;
+    Validation</a>.</p>
+  </section>
+
+  <nav class="pager" aria-label="Section navigation">
+    <a href="business-opportunity.html">&larr; Business Opportunity</a>
+    <a href="investment.html">Business Investment Analysis &rarr;</a>
+  </nav>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
+  </div>
+</footer>
+
+</body>
+</html>

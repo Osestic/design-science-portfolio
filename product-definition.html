@@ -9,6 +9,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
 </head>
 <body>
 
@@ -27,49 +31,56 @@
       <li><a href="index.html">Home</a></li>
       <li class="has-menu">
         <a href="customers.html" class="menu-label is-active" aria-haspopup="true">Customer &amp; Market Research</a>
-        <ul class="submenu" aria-label="Gate Review 1: Product Definition and Market Analysis">
-          <li class="submenu-caption">Gate Review 1</li>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
           <li><a href="customers.html">Customers &amp; Benefits</a></li>
           <li><a href="research.html">Market Research</a></li>
           <li><a href="product-definition.html" aria-current="page">Product Definition</a></li>
           <li><a href="competition.html">Competition Analysis</a></li>
           <li><a href="value-proposition.html">Market Value Proposition</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr1-before-feedback/index.html">Gate Review 1 version (Oct. 1)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="concept.html" class="menu-label" aria-haspopup="true">Concept &amp; Prototyping</a>
-        <ul class="submenu" aria-label="Gate Review 2: Product Concept">
-          <li class="submenu-caption">Gate Review 2</li>
-          <li><a href="concept.html">Proposed Concept Description</a></li>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html">Product Concept Overview</a></li>
           <li><a href="conceptualization.html">Conceptualization Methods</a></li>
           <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
           <li><a href="concept-tree.html">Concept Tree</a></li>
           <li><a href="top-concepts.html">Top Concepts</a></li>
           <li><a href="downselection.html">Downselection</a></li>
           <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
-          <li><a href="social-impact.html">Social Impact Statement</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr2-before-feedback/concept.html">Gate Review 2 version (Oct. 28)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="detailed-design.html" class="menu-label" aria-haspopup="true">Development &amp; Validation</a>
-        <ul class="submenu" aria-label="Gate Review 3: Detailed Design and Validation">
-          <li class="submenu-caption">Gate Review 3</li>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
           <li><a href="detailed-design.html">Detailed Design Overview</a></li>
           <li><a href="technical-development.html">Technical Development Methods</a></li>
           <li><a href="fmea.html">FMEA</a></li>
           <li><a href="parameter-analysis.html">Parameter Analysis</a></li>
-          <li><a href="mvp.html">Minimum Viable Product</a></li>
+          <li><a href="mvp.html">Minimum Viable Product Design</a></li>
           <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
           <li><a href="validation.html">Validation &amp; Verification</a></li>
-          <li><a href="impact.html">Social Impact Evaluation</a></li>
           <li><a href="appendix.html">Appendix: Supporting Files</a></li>
         </ul>
       </li>
-      <li><span class="nav-soon" title="Business Plan (later gate review)">Business Plan</span></li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html">Cost Model</a></li>
+          <li><a href="financial-forecast.html">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
       <li><a href="team.html">Team</a></li>
     </ul>
   </div>
@@ -77,7 +88,7 @@
 
 <main class="container">
 
-  <p class="eyebrow">Gate Review 1 &middot; Customer &amp; Market Research</p>
+  <p class="eyebrow">Product Definition &amp; Market Analysis</p>
   <h1>Product Definition</h1>
   <p class="lead">What the product must do for the competitive player, and the measurable targets that will show it
   does, without committing to how it works.</p>
@@ -197,7 +208,7 @@
       <h3 style="margin-top:0">Objectives</h3>
       <ul style="margin-bottom:0">
         <li><strong>User:</strong> raise player confidence by at least 2 points on the 7-point scale (S5)</li>
-        <li><strong>Business:</strong> retail at $100 or less (S6)</li>
+        <li><strong>Business:</strong> priced at $249 with a positive NPV (S6; revised from &le; $100 after the cost model)</li>
         <li>Resolve deformation changes of 0.025 mm (S2); four user actions or fewer (S8)</li>
         <li>Last at least 1,000 test cycles (S12); 75% appearance approval (S14)</li>
       </ul>
@@ -218,9 +229,9 @@
     confidence gain of at least 2 points on the 7-point scale, delivered by grades that agree with the USA Pickleball
     bounce test on at least 90% of balls, within 30 s and courtside. No current option offers that combination: the
     manual check is fast but untrusted, and the bounce test and laboratory instruments are trusted but cannot be done
-    at the court. The business-oriented objective, a retail price of $100 or less, keeps it priced as a player accessory against instruments that sell for $2,900–$4,995 or rent for
+    at the court. The business-oriented objective, a $249 price, keeps it priced as a player accessory against instruments that sell for $2,900–$4,995 or rent for
     $299 a month <a class="cite" href="https://pickleball.com/blogs/go-no-go-machine-brings-pro-paddle-testing-to-amateurs" target="_blank" rel="noopener" title="[12] Pickleball.com, “Go/No-Go Machine brings pro paddle testing to amateurs,” accessed Sep. 30, 2026. pickleball.com">[12]</a><a class="cite" href="https://pickleballinstruments.com/" target="_blank" rel="noopener" title="[13] Pickleball Instruments, “Paddle Press” (price $4,995), accessed Oct. 1, 2026. pickleballinstruments.com">[13]</a><a class="cite" href="https://www.tennis.com/news/articles/fine-tune-your-equipment-with-head-s-new-4-in-1-diagnostic-center" target="_blank" rel="noopener" title="[14] Tennis.com, “Fine-tune your equipment with HEAD’s new 4-in-1 diagnostic center” ($2,900), Mar. 25, 2024. tennis.com">[14]</a>.
-    Willingness to pay $100 has not yet been measured.</p>
+    Willingness to pay $249 has not yet been measured.</p>
   </div>
 
   <h3 id="standards">USA Pickleball requirements and how they enter the design</h3>
@@ -927,7 +938,7 @@
         <tr><td>S3</td><td><strong>Test-time spread across operators</strong> (%)</td><td>Tests quickly; fits existing routine</td><td>Difference in time per test between first-time and practiced users, as a percentage of the mean time. Measured by timing both groups on the same balls</td><td>Objective</td><td>▼</td><td>&lt; 10</td><td><strong>Interviews</strong>: players and court owners are sensitive to any delay <a class="cite" href="research.html#interviews" title="[2] Team 1, “Activity 10b: Consumer Interviews,” DESCI 501/ME 455, 2026 (P1–P4).">[2]</a>; the 10% value is a team estimate</td><td>Strong + with S7 and S8; strong − with S1</td><td>A test that relies on user skill is slow for new users; removing skill may add steps or cost</td></tr>
         <tr><td>S4</td><td><strong>Rebound change after 50 tests</strong> (in.)</td><td>Doesn&#x27;t damage the ball</td><td>Change in bounce-test rebound of control balls after 50 consecutive tests, drop-tested before and after at 70 ± 5 °F</td><td>Requirement</td><td>▼</td><td>&lt; 0.5</td><td><strong>Standard and engineering analysis</strong>: one-eighth of the 4 in. bounce window <a class="cite" href="https://usapickleball.org/docs/rules/USAP-Equipment-Standards-Manual.pdf" target="_blank" rel="noopener" title="[4] USA Pickleball, Equipment Standards Manual, Rev. 3.0, Jan. 2025, rules 2.D.3–2.D.7. usapickleball.org">[4]</a>, so testing cannot move a conforming ball across the limit</td><td>Moderate + with S2; weak − with S7</td><td>A gentler test protects the ball but gathers less information; 50 cycles is a team-chosen test length</td></tr>
         <tr><td>S5</td><td><strong>Confidence gain</strong> (points on a 7-point scale)</td><td>Increases confidence in quality</td><td>Mean increase in a player's rating of confidence that a ball is fit for play, using the survey's 7-point question, after using the tester compared with after their usual manual check. Measured with more than 20 target players</td><td>Objective (user)</td><td>▲</td><td>≥ 2</td><td><strong>Survey</strong>: 52.8% rate their confidence 3 or lower of 7 <a class="cite" href="research.html#survey" title="[1] Team 1, “Activity 10a: Consumer Survey,” DESCI 501/ME 455, 2026 (n=36 responses).">[1]</a>; two points moves a typical respondent from the bottom of the scale to the midpoint</td><td>Strong + with S1; moderate + with S7 and S8</td><td><span class="badge badge-assumption">Assumption</span> Confidence follows accuracy and early detection; this must be tested with users, not assumed</td></tr>
-        <tr><td>S6</td><td><strong>Retail price</strong> ($)</td><td>Affordable</td><td>Price to the player at launch</td><td>Objective (business)</td><td>▼</td><td>≤ 100</td><td><strong>Benchmarking and business analysis</strong>: instruments sell for $2,900–$4,995 <a class="cite" href="https://pickleballinstruments.com/" target="_blank" rel="noopener" title="[13] Pickleball Instruments, “Paddle Press” (price $4,995), accessed Oct. 1, 2026. pickleballinstruments.com">[13]</a><a class="cite" href="https://www.tennis.com/news/articles/fine-tune-your-equipment-with-head-s-new-4-in-1-diagnostic-center" target="_blank" rel="noopener" title="[14] Tennis.com, “Fine-tune your equipment with HEAD’s new 4-in-1 diagnostic center” ($2,900), Mar. 25, 2024. tennis.com">[14]</a> or rent for $299 a month <a class="cite" href="https://pickleball.com/blogs/go-no-go-machine-brings-pro-paddle-testing-to-amateurs" target="_blank" rel="noopener" title="[12] Pickleball.com, “Go/No-Go Machine brings pro paddle testing to amateurs,” accessed Sep. 30, 2026. pickleball.com">[12]</a>; $100 places CuPickle with player accessories</td><td>Strong + with S13; moderate − with S1, S2 and S11</td><td>Willingness to pay has not been measured; more capability raises cost</td></tr>
+        <tr><td>S6</td><td><strong>Retail price</strong> ($)</td><td>Affordable</td><td>Price to the player at launch</td><td>Objective (business)</td><td>▼</td><td>249 (was ≤ 100; revised to the <a href="cost-model.html">cost model</a>)</td><td><strong>Benchmarking and business analysis</strong>: instruments sell for $2,900–$4,995 <a class="cite" href="https://pickleballinstruments.com/" target="_blank" rel="noopener" title="[13] Pickleball Instruments, “Paddle Press” (price $4,995), accessed Oct. 1, 2026. pickleballinstruments.com">[13]</a><a class="cite" href="https://www.tennis.com/news/articles/fine-tune-your-equipment-with-head-s-new-4-in-1-diagnostic-center" target="_blank" rel="noopener" title="[14] Tennis.com, “Fine-tune your equipment with HEAD’s new 4-in-1 diagnostic center” ($2,900), Mar. 25, 2024. tennis.com">[14]</a> or rent for $299 a month <a class="cite" href="https://pickleball.com/blogs/go-no-go-machine-brings-pro-paddle-testing-to-amateurs" target="_blank" rel="noopener" title="[12] Pickleball.com, “Go/No-Go Machine brings pro paddle testing to amateurs,” accessed Sep. 30, 2026. pickleball.com">[12]</a>; $249 places CuPickle with premium player accessories</td><td>Strong + with S13; moderate − with S1, S2 and S11</td><td>Willingness to pay has not been measured; more capability raises cost</td></tr>
         <tr><td>S7</td><td><strong>Time to test one ball</strong> (s)</td><td>Tests quickly</td><td>Elapsed time from picking up the tester with a ball to reading the grade, timed with first-time users</td><td>Requirement</td><td>▼</td><td>≤ 30</td><td><strong>Interviews and journey</strong>: the manual check takes about 3 s (P3) <a class="cite" href="research.html#interviews" title="[2] Team 1, “Activity 10b: Consumer Interviews,” DESCI 501/ME 455, 2026 (P1–P4).">[2]</a>, but 52.8% rate their confidence 3 or lower of 7 <a class="cite" href="research.html#survey" title="[1] Team 1, “Activity 10a: Consumer Survey,” DESCI 501/ME 455, 2026 (n=36 responses).">[1]</a>. Because the check happens before play or between games, players can trade a little time for a result they trust; 30 s fits that window (team estimate)</td><td>Strong − with S1 (central tension); strong + with S3 and S8</td><td>The time players will actually accept is not yet measured</td></tr>
         <tr><td>S8</td><td><strong>User actions per test</strong> (#)</td><td>Fits existing routine</td><td>Number of distinct steps the user performs from picking up the tester to reading the grade, counted in first-use trials</td><td>Objective</td><td>▼</td><td>≤ 4</td><td><strong>Revised at Gate Review 3</strong> (was ≤ 2, estimated from the single-action manual check <a class="cite" href="research.html#interviews" title="[2] Team 1, “Activity 10b: Consumer Interviews,” DESCI 501/ME 455, 2026 (P1–P4).">[2]</a>). <strong>Benchmarks</strong>: a Shore D durometer takes 3 actions (place, press, read) <a class="cite" href="https://www.wevolver.com/article/shore-hardness-for-plastics-and-rubbers-shore-a-and-shore-d" target="_blank" rel="noopener" title="[21] Wevolver, “Shore Hardness for Plastics and Rubbers: Shore A and Shore D,” accessed Nov. 15, 2026. wevolver.com">[21]</a>, the bounce test 5 or more, and a capsule coffee machine with a closed chamber 4 (open, insert, close, press) <a class="cite" href="https://www.trustedreviews.com/how-to/use-a-nespresso-vertuo-or-vertuoline-machine-4043318" target="_blank" rel="noopener" title="[20] Trusted Reviews, “How to use a Nespresso Vertuo or VertuoLine machine,” accessed Nov. 15, 2026. trustedreviews.com">[20]</a>. Any device that guards a moving part behind a closed chamber needs open, load, close and start, so 4 is the practical floor for a safe enclosed tester; the durometer reaches 3 only because the user holds and presses it by hand, which makes the reading depend on the operator (S16), and the bounce test needs 5 or more</td><td>Strong + with S3 and S7; moderate − with S1 and S11</td><td>Unassisted completion of the four steps is measured in the user study</td></tr>
         <tr><td>S9</td><td><strong>Packed volume</strong> (% of bag capacity)</td><td>Portable to court</td><td>Bounding-box volume of the tester as carried, including its power source, as a share of the capacity of leading pickleball backpacks; the tester must also fit upright in the main compartment</td><td>Constraint</td><td>▼</td><td>≤ 15</td><td><strong>Revised at Gate Review 3</strong> (was ≤ 2.5 L, a team estimate of “fits in a pickleball bag”). <strong>Benchmark</strong>: leading pickleball backpacks hold 22–30 L: Selkirk Pro Line Tour 30 L <a class="cite" href="https://racketcentral.com/products/selkirk-pickleball-pro-line-tour-backpack" target="_blank" rel="noopener" title="[15] Selkirk, “Pro Line Tour Backpack” (14 × 11 × 20.5 in., 30 L), via Racket Central, accessed Nov. 15, 2026. racketcentral.com">[15]</a>, OGIO 28 L <a class="cite" href="https://prodpwa.ogio.com/pickleball-collection/pickleball-bags/ogio-backpack-2025-pickleball-paddle.html" target="_blank" rel="noopener" title="[16] OGIO, “Pickleball Backpack 2025” (18.25 × 11.38 × 8.75 in., 28 L), accessed Nov. 15, 2026. ogio.com">[16]</a>, FORWRD Court Caddy 30 L <a class="cite" href="https://forwrd.co/blogs/pickleball-bags/court-caddy-pickleball-backpack-specifications" target="_blank" rel="noopener" title="[17] FORWRD, “Court Caddy Pickleball Backpack Specifications” (20 × 12 × 8 in., 30 L), accessed Nov. 15, 2026. forwrd.co">[17]</a>, HEAD Tour 22 L <a class="cite" href="https://www.dickssportinggoods.com/p/head-tour-pickleball-backpack-24hedatrpcklbllbctnn/24hedatrpcklbllbctnn" target="_blank" rel="noopener" title="[18] HEAD, “Tour Pickleball Backpack” (22 L), via Dick’s Sporting Goods, accessed Nov. 15, 2026. dickssportinggoods.com">[18]</a>. A tester under 15% of the smallest bag leaves room for paddles, balls and a water bottle</td><td>Strong + with S10; moderate − with S2 and S11</td><td>Retailers list outer bag sizes, not the main compartment; a physical fit test with two paddles is planned</td></tr>
@@ -950,7 +961,7 @@
       <tbody>
         <tr><td>S8 User actions</td><td>≤ 2</td><td>≤ 4</td><td>Closed-chamber capsule machine 4 (open, insert, close, press); hand durometer 3 but operator-dependent; bounce test 5+. A guarded press cannot safely take fewer than 4</td><td>4 (open, load, close, Start); meets by design, user study to confirm</td></tr>
         <tr><td>S9 Packed volume</td><td>≤ 2.5 L</td><td>Fits upright in a leading pickleball backpack; ≤ 15% of its capacity</td><td>Leading backpacks hold 22–30 L</td><td>3.3 L (135 × 116 × 210 mm): 11–15% of capacity; meets on dimensions, fit test planned</td></tr>
-        <tr><td>S10 Mass</td><td>≤ 2 kg</td><td>≤ 2.6 kg</td><td>Mass of a full 64 oz insulated water bottle</td><td>2.15 kg in CAD plus battery, board and screen (about 2.3 kg estimated); weigh the first MVP</td></tr>
+        <tr><td>S10 Mass</td><td>≤ 2 kg</td><td>≤ 2.6 kg</td><td>Mass of a full 64 oz insulated water bottle</td><td>2.15 kg in CAD plus battery, board and screen (about 2.4 kg estimated); weigh the first MVP</td></tr>
       </tbody></table></div>
   <p><b>Table 15a.</b> Targets revised at Gate Review 3, with the original value kept for traceability.</p>
 
@@ -1013,11 +1024,11 @@
   <p>Four groups of characteristics decide whether CuPickle is worth building. <strong>Customer value</strong> comes
   from agreement with the bounce test (S1) and the confidence gain it produces (S5): together they are the reason to
   pick CuPickle over a compression by feel. <strong>Differentiation</strong> comes from delivering that accuracy in 30 s or less
-  (S7) in a tester that fits a pickleball backpack (S9, S10) at $100 or less (S6); every existing trusted method fails at least
+  (S7) in a tester that fits a pickleball backpack (S9, S10) at $249 (S6); every existing trusted method fails at least
   one of these. <strong>Technical feasibility</strong> turns on whether the test can resolve wear (S2) repeatably
   (S16) without changing the ball (S4), despite temperature effects, within the cost targets (S13).
   <strong>Product success</strong> will be judged by S1 and S5 in user evaluation and by a design that supports
-  the $100 price. These are the targets the Gate Review 2 concept is evaluated against in the
+  the $249 price. These are the targets the concept is evaluated against in the
   <a href="downselection.html">downselection</a>.</p>
 
   <h2>References</h2>
@@ -1054,8 +1065,7 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Team CuPickle (Team 1) &middot;
-    Gate Review 1: Product Definition and Market Analysis &middot; University of Michigan</p>
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
   </div>
 </footer>
 

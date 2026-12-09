@@ -4,11 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Social Impact Evaluation · CuPickle · Team 1 Design Portfolio</title>
-<meta name="description" content="Gate Review 3 social impact analysis, design decisions, Design for Environment and GRANTA eco-audit, and Design for X for the CuPickle MVP.">
+<meta name="description" content="social impact analysis, design decisions, Design for Environment and GRANTA eco-audit, and Design for X for the CuPickle MVP.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
 </head>
 <body>
 
@@ -27,49 +31,56 @@
       <li><a href="index.html">Home</a></li>
       <li class="has-menu">
         <a href="customers.html" class="menu-label" aria-haspopup="true">Customer &amp; Market Research</a>
-        <ul class="submenu" aria-label="Gate Review 1: Product Definition and Market Analysis">
-          <li class="submenu-caption">Gate Review 1</li>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
           <li><a href="customers.html">Customers &amp; Benefits</a></li>
           <li><a href="research.html">Market Research</a></li>
           <li><a href="product-definition.html">Product Definition</a></li>
           <li><a href="competition.html">Competition Analysis</a></li>
           <li><a href="value-proposition.html">Market Value Proposition</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr1-before-feedback/index.html">Gate Review 1 version (Oct. 1)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="concept.html" class="menu-label" aria-haspopup="true">Concept &amp; Prototyping</a>
-        <ul class="submenu" aria-label="Gate Review 2: Product Concept">
-          <li class="submenu-caption">Gate Review 2</li>
-          <li><a href="concept.html">Proposed Concept Description</a></li>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html">Product Concept Overview</a></li>
           <li><a href="conceptualization.html">Conceptualization Methods</a></li>
           <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
           <li><a href="concept-tree.html">Concept Tree</a></li>
           <li><a href="top-concepts.html">Top Concepts</a></li>
           <li><a href="downselection.html">Downselection</a></li>
           <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
-          <li><a href="social-impact.html">Social Impact Statement</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr2-before-feedback/concept.html">Gate Review 2 version (Oct. 28)</a></li>
         </ul>
       </li>
       <li class="has-menu">
-        <a href="detailed-design.html" class="menu-label is-active" aria-haspopup="true">Development &amp; Validation</a>
-        <ul class="submenu" aria-label="Gate Review 3: Detailed Design and Validation">
-          <li class="submenu-caption">Gate Review 3</li>
+        <a href="detailed-design.html" class="menu-label" aria-haspopup="true">Development &amp; Validation</a>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
           <li><a href="detailed-design.html">Detailed Design Overview</a></li>
           <li><a href="technical-development.html">Technical Development Methods</a></li>
           <li><a href="fmea.html">FMEA</a></li>
           <li><a href="parameter-analysis.html">Parameter Analysis</a></li>
-          <li><a href="mvp.html">Minimum Viable Product</a></li>
+          <li><a href="mvp.html">Minimum Viable Product Design</a></li>
           <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
           <li><a href="validation.html">Validation &amp; Verification</a></li>
-          <li><a href="impact.html" aria-current="page">Social Impact Evaluation</a></li>
           <li><a href="appendix.html">Appendix: Supporting Files</a></li>
         </ul>
       </li>
-      <li><span class="nav-soon" title="Business Plan (later gate review)">Business Plan</span></li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label is-active" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html">Cost Model</a></li>
+          <li><a href="financial-forecast.html">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html" aria-current="page">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
       <li><a href="team.html">Team</a></li>
     </ul>
   </div>
@@ -77,13 +88,13 @@
 
 <main class="container">
   <section class="section" style="padding-top:2.4rem">
-    <p class="eyebrow">Gate Review 3 &middot; Social Impact Statement</p>
+    <p class="eyebrow">Business Plan &middot; Impact Evidence</p>
     <h1>Social, ethical and environmental impact of the MVP</h1>
     <p class="lead">CuPickle's largest possible benefit is fewer good balls thrown away and fewer bad ones kept; its largest possible
     harm is a wrong grade presented with false authority, followed by a finger pinch at the press. Those two concerns shaped the
     GR3 design more than any other social or environmental factor: they led to the three-state result, the door interlock and the limits placed on product claims. Environmentally, 91.5% of CuPickle's life-cycle energy is in its materials, most of it in the
     circuit board and display, so a longer product life and a simpler display matter more than operating energy.</p>
-    <p>This updates the <a href="social-impact.html">Gate Review 2 statement</a> for the detailed MVP: its peg and single press, its
+    <p>This is the supporting evidence for the final <a href="social-impact.html">Social Impact Statement</a>. It updated the concept-stage analysis for the detailed MVP: its peg and single press, its
     materials, its manufacturing plan, its battery and its end-of-life plan.</p>
   </section>
 
@@ -96,7 +107,7 @@
       <tbody>
         <tr><td>Health and safety</td><td>Can the press hurt someone, or the battery fail?</td><td>Finger pinch: stall thrust 177 N exceeds the 140 N hand limit (P, M). Ball fragments if over-pressed (P, M). Battery heating while charging (P, MF).</td><td>Users, children nearby</td><td>Door reed-switch interlock; 2 mm press; current limit; flange hard stop; NiMH cell with charge termination</td></tr>
         <tr><td>Paid work and working conditions</td><td>Who makes the parts, and under what conditions?</td><td>Machining, molding and board jobs (L, MF); hazards in aluminium refining, electronics and battery supply chains we do not control (P, MF)</td><td>Supplier workers</td><td>Screen suppliers for safety and labour compliance; ordinary processes with no special hazards; simple top-down assembly</td></tr>
-        <tr><td>Social or economic stratification</td><td>Who can afford a $100-plus tester?</td><td>Owners get a better tool than non-owners (L, M); the unit cost of $112 makes a lower price harder (L)</td><td>Casual and lower-income players</td><td>Shared units for clubs and facilities as a second channel; replaceable modules lower ownership cost</td></tr>
+        <tr><td>Social or economic stratification</td><td>Who can afford a $249 tester?</td><td>Owners get a better tool than non-owners (L, M); a fully loaded cost of $185.58 makes a lower price harder (L)</td><td>Casual and lower-income players</td><td>Shared units for clubs and facilities as a second channel; replaceable modules lower ownership cost</td></tr>
         <tr><td>Human rights and accessibility</td><td>Can people with low vision, color blindness, dyslexia, limited English or weak grip use it?</td><td>The GR2 text-only "Playable / Non-playable" readout excluded some users (L, N)</td><td>Older players, users with disabilities</td><td>Check or X, PLAY or RETIRE, distinct sounds with volume control; high-contrast screen; one-hand operation &le; 22.2 N (Act 26)</td></tr>
         <tr><td>Education</td><td>Does it teach or mislead?</td><td>Players learn that balls soften before they look damaged (P, N); a grade may be over-trusted as the whole truth about a ball (P, N)</td><td>Players, coaches</td><td>Quick-start card explains what stiffness does and does not say</td></tr>
         <tr><td>Family</td><td>Does it fit mixed-age, social play?</td><td>Fewer disputes about a ball (P, N); a slow test interrupts play (P, N)</td><td>Family and social groups</td><td>About 10 s per test; no setup; result understood without reading</td></tr>
@@ -169,7 +180,7 @@
       </tbody></table></div>
     <p><strong>Not the lowest-impact option.</strong> A case-less bench unit or a cheaper display would lower impact, but the case is the
     safety enclosure and the readable display is an accessibility requirement; we kept both and target the display for cost-down.
-    The modeled mass (2.15 kg in CAD plus electronics, about 2.3 kg) is within the revised 2.6 kg portability target but should be weighed on the first MVP.</p>
+    The modeled mass (2.15 kg in CAD plus electronics, about 2.4 kg) is within the revised 2.6 kg portability target but should be weighed on the first MVP.</p>
   </section>
 
   <section class="section" id="dfx">
@@ -215,8 +226,7 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Team CuPickle (Team 1) &middot;
-    Gate Review 3: Detailed Design and Validation &middot; University of Michigan</p>
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
   </div>
 </footer>
 

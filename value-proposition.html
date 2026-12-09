@@ -9,6 +9,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
 </head>
 <body>
 
@@ -27,49 +31,56 @@
       <li><a href="index.html">Home</a></li>
       <li class="has-menu">
         <a href="customers.html" class="menu-label is-active" aria-haspopup="true">Customer &amp; Market Research</a>
-        <ul class="submenu" aria-label="Gate Review 1: Product Definition and Market Analysis">
-          <li class="submenu-caption">Gate Review 1</li>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
           <li><a href="customers.html">Customers &amp; Benefits</a></li>
           <li><a href="research.html">Market Research</a></li>
           <li><a href="product-definition.html">Product Definition</a></li>
           <li><a href="competition.html">Competition Analysis</a></li>
           <li><a href="value-proposition.html" aria-current="page">Market Value Proposition</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr1-before-feedback/index.html">Gate Review 1 version (Oct. 1)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="concept.html" class="menu-label" aria-haspopup="true">Concept &amp; Prototyping</a>
-        <ul class="submenu" aria-label="Gate Review 2: Product Concept">
-          <li class="submenu-caption">Gate Review 2</li>
-          <li><a href="concept.html">Proposed Concept Description</a></li>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html">Product Concept Overview</a></li>
           <li><a href="conceptualization.html">Conceptualization Methods</a></li>
           <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
           <li><a href="concept-tree.html">Concept Tree</a></li>
           <li><a href="top-concepts.html">Top Concepts</a></li>
           <li><a href="downselection.html">Downselection</a></li>
           <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
-          <li><a href="social-impact.html">Social Impact Statement</a></li>
-          <li class="submenu-caption">Archive</li>
-          <li><a href="archive/gr2-before-feedback/concept.html">Gate Review 2 version (Oct. 28)</a></li>
         </ul>
       </li>
       <li class="has-menu">
         <a href="detailed-design.html" class="menu-label" aria-haspopup="true">Development &amp; Validation</a>
-        <ul class="submenu" aria-label="Gate Review 3: Detailed Design and Validation">
-          <li class="submenu-caption">Gate Review 3</li>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
           <li><a href="detailed-design.html">Detailed Design Overview</a></li>
           <li><a href="technical-development.html">Technical Development Methods</a></li>
           <li><a href="fmea.html">FMEA</a></li>
           <li><a href="parameter-analysis.html">Parameter Analysis</a></li>
-          <li><a href="mvp.html">Minimum Viable Product</a></li>
+          <li><a href="mvp.html">Minimum Viable Product Design</a></li>
           <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
           <li><a href="validation.html">Validation &amp; Verification</a></li>
-          <li><a href="impact.html">Social Impact Evaluation</a></li>
           <li><a href="appendix.html">Appendix: Supporting Files</a></li>
         </ul>
       </li>
-      <li><span class="nav-soon" title="Business Plan (later gate review)">Business Plan</span></li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html">Cost Model</a></li>
+          <li><a href="financial-forecast.html">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
       <li><a href="team.html">Team</a></li>
     </ul>
   </div>
@@ -77,13 +88,13 @@
 
 <main class="container">
 
-  <p class="eyebrow">Gate Review 1 &middot; Customer &amp; Market Research</p>
+  <p class="eyebrow">Product Definition &amp; Market Analysis</p>
   <h1>Market Value Proposition</h1>
   <p class="lead">Frequent, competitive players lose points to balls that have gone soft before anyone can tell.
   CuPickle is a portable ball-condition tester that a player uses courtside, before play or between games, to find
   that hidden softening earlier and with more confidence than a manual check. Success means agreeing with the USA
   Pickleball bounce test, raising players' confidence in their balls, and doing it in 30 seconds or less per ball at a
-  price of $100 or less.</p>
+  $249 price.</p>
 
   <div class="badge-row">
     <span class="badge badge-survey">Survey n=36</span>
@@ -149,7 +160,7 @@
 
   <p><strong>Why customers would choose it.</strong> Against the manual check, CuPickle offers a result the player
   can trust and catches softening the player cannot feel. Against laboratory and manufacturer instruments, it is
-  portable to the court and priced as a player accessory (target $100 or less) rather than an instrument. A possible
+  portable to the court and priced as a player accessory (price $249) rather than an instrument. A possible
   secondary benefit is that a shared reading could help players agree on swapping a ball under Rule 10.G
   <a class="cite" href="https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf" target="_blank" rel="noopener" title="[3] USA Pickleball, 2026 Official Rulebook, Rules 3.C, 10.G and 16.G. usapickleball.org">[3]</a>; this is <span class="badge badge-assumption">Unvalidated</span> and is not treated as a purchase driver.</p>
 
@@ -166,21 +177,21 @@
 
   <div class="table-wrap">
     <table>
-      <thead><tr><th>Level</th><th>Calculation</th><th>Players</th><th>Value at $100</th><th>Source and status</th></tr></thead>
+      <thead><tr><th>Level</th><th>Calculation</th><th>Players</th><th>Value at $249</th><th>Source and status</th></tr></thead>
       <tbody>
-        <tr><td><strong>Total addressable market (TAM)</strong></td><td>All U.S. players</td><td>24.3M</td><td>$2.43B</td>
+        <tr><td><strong>Total addressable market (TAM)</strong></td><td>All U.S. players</td><td>24.3M</td><td>$6.05B</td>
           <td><a href="https://sfia.org/resources/sfia-releases-2026-pickleball-single-sport-report-team-sports-reports-to-follow/">SFIA 2026 Pickleball Single Sport Report</a> <a class="cite" href="https://sfia.org/resources/sfia-releases-2026-pickleball-single-sport-report-team-sports-reports-to-follow/" target="_blank" rel="noopener" title="[6] Sports &amp; Fitness Industry Association, “SFIA Releases 2026 Pickleball Single Sport Report,” 2026. sfia.org">[6]</a>. Ceiling only: assumes every player buys one unit</td></tr>
-        <tr><td><strong>Serviceable available market (SAM)</strong></td><td>7.5M CORE players × 50% who bring their own balls</td><td>3.75M</td><td>$375M</td>
+        <tr><td><strong>Serviceable available market (SAM)</strong></td><td>7.5M CORE players × 50% who bring their own balls</td><td>3.75M</td><td>$934M</td>
           <td>CORE count from SFIA <a class="cite" href="https://sfia.org/resources/sfia-releases-2026-pickleball-single-sport-report-team-sports-reports-to-follow/" target="_blank" rel="noopener" title="[6] Sports &amp; Fitness Industry Association, “SFIA Releases 2026 Pickleball Single Sport Report,” 2026. sfia.org">[6]</a>; ball-ownership share from the team survey <a class="cite" href="research.html#survey" title="[1] Team 1, “Activity 10a: Consumer Survey,” DESCI 501/ME 455, University of Michigan, 2026 (n=36 final responses plus 4 pilot). See Market Research: survey.">[1]</a>.
           <span class="badge badge-assumption">Assumption</span> that the survey share applies to CORE players nationally</td></tr>
-        <tr><td><strong>Serviceable obtainable market (SOM)</strong></td><td>3.75M × 1% early adoption</td><td>37,500</td><td>$3.75M</td>
+        <tr><td><strong>Serviceable obtainable market (SOM)</strong></td><td>3.75M × 1% early adoption</td><td>37,500</td><td>$9.3M</td>
           <td><span class="badge badge-assumption">Assumption</span> 1% adoption is a planning figure, not a measured rate; no willingness-to-pay data exist yet</td></tr>
       </tbody>
     </table>
   </div>
   <p><b>Table 22.</b> Player-basis market estimate from national player population to obtainable first market
-  (team calculation). The $100 price is the QFD target <a class="cite" href="product-definition.html#qfd" title="[5] Team 1, QFD workbook and product targets, DESCI 501/ME 455, 2026. See House of Quality.">[5]</a>; each percentage point of adoption in the
-  serviceable segment is worth about $3.75M in one-time unit sales.</p>
+  (team calculation). The $249 price is the base case of the revised financial forecast <a class="cite" href="product-definition.html#qfd" title="[5] Team 1, QFD workbook and product targets, DESCI 501/ME 455, 2026. See House of Quality.">[5]</a>; each percentage point of adoption in the
+  serviceable segment is worth about $9.3M in one-time unit sales.</p>
 
   <p>The estimate is large enough to justify development, but its two narrowing steps are the weakest links. The 50%
   ball-ownership share comes from a young, university-dominated sample (80.6% aged 18–24) <a class="cite" href="research.html#survey" title="[1] Team 1, “Activity 10a: Consumer Survey,” DESCI 501/ME 455, University of Michigan, 2026 (n=36 final responses plus 4 pilot). See Market Research: survey.">[1]</a>, so it may
@@ -240,7 +251,7 @@
   already sells accessories to players through retail and online channels
   <span class="badge badge-assumption">Interpretation</span>. Four considerations support this choice.</p>
   <p><strong>Strategic.</strong> An established accessory brand already reaches frequent players where they buy
-  equipment, so CuPickle would not need to build a channel to reach a player buying a $100 accessory. If the facility
+  equipment, so CuPickle would not need to build a channel to reach a player buying a $249 accessory. If the facility
   hypothesis is later validated, the same company could sell to clubs directly.
   <strong>Competitive.</strong> No commercial in-service ball tester exists, so the line can enter first. The host
   should not be a ball maker: players carry a mix of brands (P1 keeps an unlabeled “hodgepodge” of balls), and even a
@@ -250,7 +261,7 @@
   <a href="https://equipment.usapickleball.org/ball-list/">USA Pickleball approved-ball list</a> <a class="cite" href="https://equipment.usapickleball.org/ball-list/" target="_blank" rel="noopener" title="[8] USA Pickleball, “Approved Balls,” accessed Sep. 28, 2026. equipment.usapickleball.org">[8]</a>.
   <strong>Organizational.</strong> A host company brings contract manufacturing, quality control, distribution and
   customer support that a new venture would have to build, which matters for a low-price consumer product priced at
-  $100 or less <a class="cite" href="product-definition.html#qfd" title="[5] Team 1, QFD workbook and product targets, DESCI 501/ME 455, 2026. See House of Quality.">[5]</a>.
+  $249 <a class="cite" href="product-definition.html#qfd" title="[5] Team 1, QFD workbook and product targets, DESCI 501/ME 455, 2026. See House of Quality.">[5]</a>.
   <strong>Intellectual property.</strong> The patent search found no patents assigned to Automated Design Corp. or
   Pickleball Instruments <a class="cite" href="https://patents.google.com/" target="_blank" rel="noopener" title="[16] Google Patents, assignee searches for “Automated Design Corp”, “Pickleball Instruments”, “GNG”, “Pickle Pro Labs” and “USA Paddle Testing”, Sep. 30, 2026. patents.google.com">[16]</a>, but did find a U.S. application for an
   <a href="https://patents.google.com/patent/US20250332489A1/en">airflow-suspension ball tester</a>
@@ -281,7 +292,7 @@
         <tr><td><strong>Regulatory and standards</strong></td><td>Ball approval belongs to USA Pickleball (Rules 3.C, 16.G) <a class="cite" href="https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf" target="_blank" rel="noopener" title="[3] USA Pickleball, 2026 Official Rulebook, Rules 3.C, 10.G and 16.G. usapickleball.org">[3]</a><a class="cite" href="https://usapickleball.org/docs/rules/USAP-Equipment-Standards-Manual.pdf" target="_blank" rel="noopener" title="[4] USA Pickleball, Equipment Standards Manual, Jan. 2025. usapickleball.org">[4]</a>;
           courtside testing cannot reproduce the standard's 70 ± 5 °F conditions <a class="cite" href="https://usapickleball.org/docs/rules/USAP-Equipment-Standards-Manual.pdf" target="_blank" rel="noopener" title="[4] USA Pickleball, Equipment Standards Manual, Jan. 2025. usapickleball.org">[4]</a></td>
           <td>Position CuPickle as a condition screen, never certification; state the temperature limitation in use instructions</td><td>Validated constraint</td></tr>
-        <tr><td><strong>Manufacturing and cost</strong></td><td>The $100 price target is a QFD objective, not a costed design
+        <tr><td><strong>Manufacturing and cost</strong></td><td>The $249 price comes from the cost model and forecast; willingness to pay is unmeasured
           <a class="cite" href="product-definition.html#qfd" title="[5] Team 1, QFD workbook and product targets, DESCI 501/ME 455, 2026. See House of Quality.">[5]</a>; the prototype is capped at $400 and must be buildable in class this semester</td>
           <td>Cost the selected concept against both targets; identify the cost drivers before committing to a sensing method</td>
           <td><span class="badge badge-assumption">Assumption</span></td></tr>
@@ -317,7 +328,7 @@
     more confidence in a ball than a manual check, courtside before play or between games in open play, leagues and
     tournaments. The product must agree with the USA Pickleball 30–34 in. bounce test on at least 90% of balls, give a
     result in 30 seconds or less per ball in two user actions or fewer, change a ball's rebound by no more than 0.5 in.
-    after 50 tests, grade the five most-used ball models, run on its own rechargeable battery, retail for $100 or less, and make no claim of official certification; the prototype must cost under $400 and be built with course
+    after 50 tests, grade the five most-used ball models, run on its own rechargeable battery, sell at $249, and make no claim of official certification; the prototype must cost under $400 and be built with course
     resources this semester. Official ball approval, unattended facility screening and paddles are out of scope. Its
     success will be evaluated by agreement with the USA Pickleball bounce test, time per ball, at least a 2-point
     increase in players' confidence on a 7-point scale, and the share of frequent, competitive players willing to buy
@@ -328,7 +339,8 @@
   <a href="https://usapickleball.org/docs/rules/USAP-Equipment-Standards-Manual.pdf">USA Pickleball Equipment
   Standards Manual</a> <a class="cite" href="https://usapickleball.org/docs/rules/USAP-Equipment-Standards-Manual.pdf" target="_blank" rel="noopener" title="[4] USA Pickleball, Equipment Standards Manual, Jan. 2025. usapickleball.org">[4]</a><a class="cite" href="product-definition.html#qfd" title="[5] Team 1, QFD workbook and product targets, DESCI 501/ME 455, 2026. See House of Quality.">[5]</a>.</p>
 
-  <h2 id="recommendation">Gate Review 1 recommendation</h2>
+  <h2 id="recommendation">Market-analysis recommendation</h2>
+  <p><em>The final, conditional investment recommendation is on <a href="investment.html#recommendation">Business Investment Analysis</a>.</em></p>
   <div class="callout">
     <span class="callout-title">Proceed with revisions</span>
     <p><strong>Strongest evidence.</strong> The problem is real and common: 36.1% of respondents have played with a
@@ -344,7 +356,7 @@
     interviews with league, rated and tournament players across age groups, to replace the adoption assumption;
     (2) drop tests of new and used balls to set the keep-or-retire threshold and check agreement; (3) a user evaluation
     of confidence in the result against the manual check, which also validates the positioning chart; (4) a cost
-    estimate of the selected concept against the $100 price.</p>
+    model and five-year forecast at the $249 price, now complete (<a href="investment.html">Business Investment Analysis</a>).</p>
   </div>
 
   <h2>References</h2>
@@ -394,8 +406,7 @@
 </main>
 <footer class="site-footer">
   <div class="container">
-    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Team CuPickle (Team 1) &middot;
-    Gate Review 1: Product Definition and Market Analysis &middot; University of Michigan</p>
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
   </div>
 </footer>
 

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Financial Forecast · CuPickle · Team 1 Design Portfolio</title>
+<meta name="description" content="Five-year CuPickle forecast: DCF, NPV, IRR, break-even, cash balance and scenarios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+        <rect x="3" y="2" width="16" height="18" rx="6" fill="#6d7387" stroke="#d5d8e2" stroke-width="1.6"/>
+        <rect x="8.5" y="18" width="5" height="6" rx="2.2" fill="#d5d8e2"/>
+        <circle cx="20" cy="19" r="5" fill="url(#mg)"/>
+        <defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#e8ffae"/><stop offset="100%" stop-color="#c9e67a"/></linearGradient></defs>
+      </svg><span>CuPickle</span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Show site menu">
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span>Menu</label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-menu">
+        <a href="customers.html" class="menu-label" aria-haspopup="true">Customer &amp; Market Research</a>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
+          <li><a href="customers.html">Customers &amp; Benefits</a></li>
+          <li><a href="research.html">Market Research</a></li>
+          <li><a href="product-definition.html">Product Definition</a></li>
+          <li><a href="competition.html">Competition Analysis</a></li>
+          <li><a href="value-proposition.html">Market Value Proposition</a></li>
+        </ul>
+      </li>
+      <li class="has-menu">
+        <a href="concept.html" class="menu-label" aria-haspopup="true">Concept &amp; Prototyping</a>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html">Product Concept Overview</a></li>
+          <li><a href="conceptualization.html">Conceptualization Methods</a></li>
+          <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
+          <li><a href="concept-tree.html">Concept Tree</a></li>
+          <li><a href="top-concepts.html">Top Concepts</a></li>
+          <li><a href="downselection.html">Downselection</a></li>
+          <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
+        </ul>
+      </li>
+      <li class="has-menu">
+        <a href="detailed-design.html" class="menu-label" aria-haspopup="true">Development &amp; Validation</a>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
+          <li><a href="detailed-design.html">Detailed Design Overview</a></li>
+          <li><a href="technical-development.html">Technical Development Methods</a></li>
+          <li><a href="fmea.html">FMEA</a></li>
+          <li><a href="parameter-analysis.html">Parameter Analysis</a></li>
+          <li><a href="mvp.html">Minimum Viable Product Design</a></li>
+          <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
+          <li><a href="validation.html">Validation &amp; Verification</a></li>
+          <li><a href="appendix.html">Appendix: Supporting Files</a></li>
+        </ul>
+      </li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label is-active" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html">Cost Model</a></li>
+          <li><a href="financial-forecast.html" aria-current="page">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
+      <li><a href="team.html">Team</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <p class="eyebrow">Business Plan &middot; Financial Forecast</p>
+    <h1>Five years: <span class="gradient-text">$3.93M revenue</span>, break-even in Year 4</h1>
+    <p class="lead">At a fixed $249 with contract manufacturing and the original sales ramp (1,200 to 5,000 units), CuPickle is EBITDA-positive
+    from Year 1, recovers its $185K start-up investment in Year 4 and returns an NPV of +$174K at 12% (IRR 31%).</p>
+  </section>
+
+  <section class="section" id="assumptions">
+    <h2>Assumptions</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Input</th><th>Value</th><th>Basis and status</th></tr></thead>
+      <tbody>
+        <tr><td>Sales</td><td>1,200 / 2,200 / 3,200 / 4,200 / 5,000</td><td>Unchanged team ramp; 0.42% of SAM; <span class="badge badge-assumption">untested</span></td></tr>
+        <tr><td>Price</td><td>$249, fixed</td><td>Was $200 &rarr; $280; NPV-zero price $224</td></tr>
+        <tr><td>Unit cash cost</td><td>$88.52 materials + $34.07 bought-in parts and assembly + $12.80 logistics/QC + 18% of price</td><td>Revised cost model</td></tr>
+        <tr><td>Fixed costs</td><td>$60K staff + $18K compliance/insurance/licensing per year</td><td>Unchanged</td></tr>
+        <tr><td>Stations; tooling; launch</td><td>$20K; $42K; $100K</td><td>Contract manufacturing</td></tr>
+        <tr><td>Inventory</td><td>Two months of materials and bought-in parts, released Year 5</td><td>Was flat $15K</td></tr>
+        <tr><td>Depreciation; tax; discount rate</td><td>7 yr straight line; 21% on positive EBIT; 12%</td><td>Unchanged; 12% fits a product line inside an established accessory company</td></tr>
+        <tr><td>Funding</td><td>$251K equity in Year 0 (in two tranches); $50K minimum cash</td><td>No debt</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="section" id="dcf">
+    <h2>Pro forma and discounted cash flow</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>$K</th><th>Y0</th><th>Y1</th><th>Y2</th><th>Y3</th><th>Y4</th><th>Y5</th></tr></thead>
+      <tbody>
+        <tr><td>Units</td><td class="num">&mdash;</td><td class="num">1,200</td><td class="num">2,200</td><td class="num">3,200</td><td class="num">4,200</td><td class="num">5,000</td></tr>
+        <tr><td>Revenue</td><td class="num">0.0</td><td class="num">298.8</td><td class="num">547.8</td><td class="num">796.8</td><td class="num">1,045.8</td><td class="num">1,245.0</td></tr>
+        <tr><td>Cost of goods (materials, bought-in parts, assembly, logistics)</td><td class="num">0.0</td><td class="num">162.5</td><td class="num">297.9</td><td class="num">433.3</td><td class="num">568.6</td><td class="num">677.0</td></tr>
+        <tr><td>Gross profit</td><td class="num">0.0</td><td class="num">136.3</td><td class="num">249.9</td><td class="num">363.5</td><td class="num">477.2</td><td class="num">568.0</td></tr>
+        <tr><td>Operating expenses (18% of price + $78K fixed)</td><td class="num">0.0</td><td class="num">131.8</td><td class="num">176.6</td><td class="num">221.4</td><td class="num">266.2</td><td class="num">302.1</td></tr>
+        <tr><td>EBITDA</td><td class="num">0.0</td><td class="num">4.5</td><td class="num">73.3</td><td class="num">142.1</td><td class="num">210.9</td><td class="num">265.9</td></tr>
+        <tr><td>Depreciation</td><td class="num">0</td><td class="num">8.9</td><td class="num">8.9</td><td class="num">8.9</td><td class="num">8.9</td><td class="num">8.9</td></tr>
+        <tr><td>Operating profit (EBIT)</td><td class="num">0.0</td><td class="num">&minus;4.3</td><td class="num">64.5</td><td class="num">133.3</td><td class="num">202.1</td><td class="num">257.1</td></tr>
+        <tr><td>Taxes</td><td class="num">0.0</td><td class="num">0.0</td><td class="num">13.5</td><td class="num">28.0</td><td class="num">42.4</td><td class="num">54.0</td></tr>
+        <tr><td>Tooling, stations, launch</td><td class="num">&minus;162.0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Inventory (working capital)</td><td class="num">&minus;22.71</td><td class="num">&minus;18.93</td><td class="num">&minus;18.93</td><td class="num">&minus;18.93</td><td class="num">&minus;15.14</td><td class="num">94.63</td></tr>
+        <tr><td><strong>Free cash flow</strong></td><td class="num">&minus;185.3</td><td class="num">&minus;14.9</td><td class="num">40.4</td><td class="num">94.7</td><td class="num">153.0</td><td class="num">309.0</td></tr>
+        <tr><td>Cumulative cash flow</td><td class="num">&minus;185.3</td><td class="num">&minus;200.2</td><td class="num">&minus;159.8</td><td class="num">&minus;65.0</td><td class="num">87.9</td><td class="num">396.9</td></tr>
+        <tr><td>Ending cash ($251K raised)</td><td class="num">65.7</td><td class="num">50.8</td><td class="num">91.2</td><td class="num">186.0</td><td class="num">338.9</td><td class="num">647.9</td></tr>
+      </tbody></table></div>
+    <p><b>Table 1.</b> Revised plan. Source: <a href="assets/docs/cupickle-financial-forecast-revised.xlsx">revised financial model (XLSX)</a>, sheet &ldquo;Pro Forma &amp; DCF&rdquo; (all formulas; change any yellow input).</p>
+    <div class="eq">\[ \text{NPV} = \sum_{t=0}^{5} \frac{\text{FCF}_t}{1.12^{t}} = -185.3 - \frac{14.9}{1.12} + \frac{40.4}{1.12^2} + \frac{94.7}{1.12^3} + \frac{153.0}{1.12^4} + \frac{309.0}{1.12^5} = +173.6\ \text{K} \]</div>
+    <p>IRR, the rate that makes this sum zero, is 31.2%.</p>
+  </section>
+
+  <section class="section" id="breakeven">
+    <h2>Break-even</h2>
+    <figure><svg viewBox="0 0 760 400" style="width:100%;height:auto;font-family:inherit" role="img" aria-labelledby="cf-fc-t">
+<title id="cf-fc-t">Cumulative project cash flow, Years 0 to 5. Revised plan (fixed $249, contract manufacturing) bottoms out at −$200K and breaks even in Year 4, ending at +$397K. Original plan ($200 rising to $280, owned machines) bottoms out at −$772K and breaks even in Year 5 at +$140K.</title>
+<line x1="92" x2="610" y1="321.1" y2="321.1" stroke="#c4c8d3" stroke-width="1"/>
+<text x="82" y="326.1" text-anchor="end" font-size="13" fill="#575d70">−$800K</text>
+<line x1="92" x2="610" y1="275.4" y2="275.4" stroke="#c4c8d3" stroke-width="1"/>
+<text x="82" y="280.4" text-anchor="end" font-size="13" fill="#575d70">−$600K</text>
+<line x1="92" x2="610" y1="229.7" y2="229.7" stroke="#c4c8d3" stroke-width="1"/>
+<text x="82" y="234.7" text-anchor="end" font-size="13" fill="#575d70">−$400K</text>
+<line x1="92" x2="610" y1="184.0" y2="184.0" stroke="#c4c8d3" stroke-width="1"/>
+<text x="82" y="189.0" text-anchor="end" font-size="13" fill="#575d70">−$200K</text>
+<line x1="92" x2="610" y1="138.3" y2="138.3" stroke="#c4c8d3" stroke-width="1"/>
+<text x="82" y="143.3" text-anchor="end" font-size="13" fill="#575d70">$0</text>
+<line x1="92" x2="610" y1="92.6" y2="92.6" stroke="#c4c8d3" stroke-width="1"/>
+<text x="82" y="97.6" text-anchor="end" font-size="13" fill="#575d70">+$200K</text>
+<line x1="92" x2="610" y1="46.9" y2="46.9" stroke="#c4c8d3" stroke-width="1"/>
+<text x="82" y="51.9" text-anchor="end" font-size="13" fill="#575d70">+$400K</text>
+<line x1="92" x2="610" y1="138.3" y2="138.3" stroke="#20232e" stroke-width="2"/>
+<text x="100" y="130.3" font-size="13" font-weight="700" fill="#20232e">Break-even ($0)</text>
+<text x="92.0" y="368" text-anchor="middle" font-size="13" fill="#575d70">Y0</text>
+<text x="195.6" y="368" text-anchor="middle" font-size="13" fill="#575d70">Y1</text>
+<text x="299.2" y="368" text-anchor="middle" font-size="13" fill="#575d70">Y2</text>
+<text x="402.8" y="368" text-anchor="middle" font-size="13" fill="#575d70">Y3</text>
+<text x="506.4" y="368" text-anchor="middle" font-size="13" fill="#575d70">Y4</text>
+<text x="610.0" y="368" text-anchor="middle" font-size="13" fill="#575d70">Y5</text>
+<text x="351.0" y="392" text-anchor="middle" font-size="13" fill="#575d70">Year (0 = launch investment)</text>
+<polyline points="92.0,309.7 195.6,314.7 299.2,300.8 402.8,264.5 506.4,201.4 610.0,106.3" fill="none" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="92.0" cy="309.7" r="5.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>Original plan, Year 0: −$750K</title></circle>
+<circle cx="195.6" cy="314.7" r="5.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>Original plan, Year 1: −$772K</title></circle>
+<circle cx="299.2" cy="300.8" r="5.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>Original plan, Year 2: −$711K</title></circle>
+<circle cx="402.8" cy="264.5" r="5.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>Original plan, Year 3: −$552K</title></circle>
+<circle cx="506.4" cy="201.4" r="5.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>Original plan, Year 4: −$276K</title></circle>
+<circle cx="610.0" cy="106.3" r="5.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>Original plan, Year 5: +$140K</title></circle>
+<polyline points="92.0,180.6 195.6,184.0 299.2,174.8 402.8,153.2 506.4,118.2 610.0,47.6" fill="none" stroke="#1baf7a" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="92.0" cy="180.6" r="5.0" fill="#1baf7a" stroke="#e9ebf0" stroke-width="2"><title>Revised plan, Year 0: −$185K</title></circle>
+<circle cx="195.6" cy="184.0" r="5.0" fill="#1baf7a" stroke="#e9ebf0" stroke-width="2"><title>Revised plan, Year 1: −$200K</title></circle>
+<circle cx="299.2" cy="174.8" r="5.0" fill="#1baf7a" stroke="#e9ebf0" stroke-width="2"><title>Revised plan, Year 2: −$160K</title></circle>
+<circle cx="402.8" cy="153.2" r="5.0" fill="#1baf7a" stroke="#e9ebf0" stroke-width="2"><title>Revised plan, Year 3: −$65K</title></circle>
+<circle cx="506.4" cy="118.2" r="5.0" fill="#1baf7a" stroke="#e9ebf0" stroke-width="2"><title>Revised plan, Year 4: +$88K</title></circle>
+<circle cx="610.0" cy="47.6" r="5.0" fill="#1baf7a" stroke="#e9ebf0" stroke-width="2"><title>Revised plan, Year 5: +$397K</title></circle>
+<text x="622.0" y="61.6" font-size="12" fill="#575d70">revised, $249</text>
+<text x="622.0" y="43.6" font-size="14" font-weight="700" fill="#20232e">+$397K</text>
+<text x="622.0" y="124.3" font-size="14" font-weight="700" fill="#20232e">+$140K</text>
+<text x="622.0" y="140.3" font-size="12" fill="#575d70">original</text>
+</svg>
+      <figcaption><b>Figure 1.</b> Cumulative cash flow: revised vs. original plan.</figcaption></figure>
+    <p>Operating break-even is about 1,130 units a year (\(78{,}000 / 68.79\)), reached in Year 1. Investment break-even (cumulative cash &ge; 0)
+    is during Year 4.</p>
+  </section>
+
+  <section class="section" id="cash">
+    <h2>Cash balance and funding</h2>
+    <p>The largest cash demand is Year 0: $162K of tooling, stations and launch plus $23K of first inventory. Inventory then grows about $19K a year.
+    With $251K raised the cash low is <strong>$51K at the end of Year 1</strong>, the most vulnerable point; peak deficit is $200K, so the minimum
+    funding to keep a $50K reserve is <strong>$250.2K</strong>. Mitigation: raise in two tranches ($100K now, $150K at the production gate), take
+    pre-orders, and order inventory against them.</p>
+  </section>
+
+  <section class="section" id="scenarios">
+    <h2>Scenarios and sensitivity</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Scenario</th><th>NPV @12%</th><th>IRR</th><th>Break-even</th><th>Funding need</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Revised base: $249, contract manufacturing</strong></td><td class="num"><strong>+$174K</strong></td><td class="num">31.2%</td><td>Y4</td><td class="num">$250K</td></tr>
+        <tr><td>Price $229 (validation gate)</td><td class="num">+$32K</td><td class="num">15.8%</td><td>Y5</td><td class="num">$270K</td></tr>
+        <tr><td>Price $224 (NPV zero)</td><td class="num">$0</td><td class="num">12.0%</td><td>Y5</td><td class="num">$273K</td></tr>
+        <tr><td>Price $199</td><td class="num">&minus;$184K</td><td class="num">&minus;12.7%</td><td>After Y5</td><td class="num">$345K</td></tr>
+        <tr><td>Sales &minus;30% at $249</td><td class="num">+$3K</td><td class="num">12.4%</td><td>Y5</td><td class="num">$262K</td></tr>
+        <tr><td>Shop rate $100/h at $249</td><td class="num">+$68K</td><td class="num">19.7%</td><td>Y5</td><td class="num">$269K</td></tr>
+        <tr><td>Discount rate 30% (startup investor)</td><td class="num">+$7K</td><td class="num">31.2%</td><td>Y4</td><td class="num">$250K</td></tr>
+        <tr><td>Original plan: $200 &rarr; $280, owned machines</td><td class="num">&minus;$196K</td><td class="num">4.2%</td><td>Y5</td><td class="num">$822K</td></tr>
+        <tr><td>Original plan, fixed $200</td><td class="num">&minus;$538K</td><td class="num">&minus;16.4%</td><td>After Y5</td><td class="num">$822K</td></tr>
+      </tbody></table></div>
+    <p>The result is most sensitive to <strong>price</strong> (each $10 is worth about $70K of NPV), then <strong>sales volume</strong>, then the
+    <strong>shop rate</strong>. Source: <a href="assets/docs/cupickle-financial-forecast-revised.xlsx">revised financial model (XLSX)</a>, sheet &ldquo;Scenarios&rdquo;.</p>
+  </section>
+
+  <section class="section" id="answers">
+    <h2>Conclusions</h2>
+    <div class="table-wrap"><table>
+      <tbody>
+        <tr><th>Start-up funding</th><td>$185K investment; $251K with a $50K reserve</td></tr>
+        <tr><th>Break-even</th><td>Operating in Year 1; investment in Year 4</td></tr>
+        <tr><th>Expected return</th><td>NPV +$174K at 12%; IRR 31%</td></tr>
+        <tr><th>Acceptable profit?</th><td>Yes at $249 on these assumptions; not below $224</td></tr>
+        <tr><th>Most influential assumptions</th><td>Price acceptance, sales volume, contract shop rate</td></tr>
+        <tr><th>When at risk</th><td>Year 0&ndash;1, and at any price below $224</td></tr>
+        <tr><th>How to reduce risk</th><td>Validate price and grading first; stage funding; quote two shops per part</td></tr>
+        <tr><th>Recommend investment?</th><td>$100K now for engineering and validation; production tranche only after the gates on <a href="investment.html#recommendation">Investment Analysis</a></td></tr>
+      </tbody></table></div>
+  </section>
+
+  <nav class="pager" aria-label="Section navigation">
+    <a href="cost-model.html">&larr; Cost Model</a>
+    <a href="social-impact.html">Social Impact Statement &rarr;</a>
+  </nav>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
+  </div>
+</footer>
+
+</body>
+</html>

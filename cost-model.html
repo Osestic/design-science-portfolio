@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cost Model · CuPickle · Team 1 Design Portfolio</title>
+<meta name="description" content="CuPickle unit cost: materials, bought-in fabrication, assembly and non-manufacturing costs at 5,000 units a year.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+        <rect x="3" y="2" width="16" height="18" rx="6" fill="#6d7387" stroke="#d5d8e2" stroke-width="1.6"/>
+        <rect x="8.5" y="18" width="5" height="6" rx="2.2" fill="#d5d8e2"/>
+        <circle cx="20" cy="19" r="5" fill="url(#mg)"/>
+        <defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#e8ffae"/><stop offset="100%" stop-color="#c9e67a"/></linearGradient></defs>
+      </svg><span>CuPickle</span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Show site menu">
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span>Menu</label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-menu">
+        <a href="customers.html" class="menu-label" aria-haspopup="true">Customer &amp; Market Research</a>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
+          <li><a href="customers.html">Customers &amp; Benefits</a></li>
+          <li><a href="research.html">Market Research</a></li>
+          <li><a href="product-definition.html">Product Definition</a></li>
+          <li><a href="competition.html">Competition Analysis</a></li>
+          <li><a href="value-proposition.html">Market Value Proposition</a></li>
+        </ul>
+      </li>
+      <li class="has-menu">
+        <a href="concept.html" class="menu-label" aria-haspopup="true">Concept &amp; Prototyping</a>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html">Product Concept Overview</a></li>
+          <li><a href="conceptualization.html">Conceptualization Methods</a></li>
+          <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
+          <li><a href="concept-tree.html">Concept Tree</a></li>
+          <li><a href="top-concepts.html">Top Concepts</a></li>
+          <li><a href="downselection.html">Downselection</a></li>
+          <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
+        </ul>
+      </li>
+      <li class="has-menu">
+        <a href="detailed-design.html" class="menu-label" aria-haspopup="true">Development &amp; Validation</a>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
+          <li><a href="detailed-design.html">Detailed Design Overview</a></li>
+          <li><a href="technical-development.html">Technical Development Methods</a></li>
+          <li><a href="fmea.html">FMEA</a></li>
+          <li><a href="parameter-analysis.html">Parameter Analysis</a></li>
+          <li><a href="mvp.html">Minimum Viable Product Design</a></li>
+          <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
+          <li><a href="validation.html">Validation &amp; Verification</a></li>
+          <li><a href="appendix.html">Appendix: Supporting Files</a></li>
+        </ul>
+      </li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label is-active" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html" aria-current="page">Cost Model</a></li>
+          <li><a href="financial-forecast.html">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
+      <li><a href="team.html">Team</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <p class="eyebrow">Business Plan &middot; Cost Model</p>
+    <h1>$122.59 to make, <span class="gradient-text">$185.58 fully loaded</span></h1>
+    <p class="lead">At 5,000 units a year CuPickle costs $122.59 to make ($88.52 materials and parts, $27.94 bought-in fabrication, $6.13
+    assembly and test) and $185.58 once selling, overhead, warranty, logistics and tooling are included, leaving $63.42 a unit at $249.</p>
+  </section>
+
+  <figure><svg viewBox="0 0 760 170" style="width:100%;height:auto;font-family:inherit" role="img" aria-labelledby="cost-pg-t">
+<title id="cost-pg-t">Fully loaded unit cost $185.58 at 5,000 units a year against the $249 price: materials $88.52, bought-in fabrication and assembly $34.07, tooling $1.77, selling, overhead and logistics $61.22, margin $63.42.</title>
+<rect x="10.0" y="40" width="262.1" height="46" rx="4" fill="#2a78d6"><title>Materials &amp; purchased parts: $88.52</title></rect>
+<text x="141.0" y="69.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">$88.52</text>
+<rect x="274.1" y="40" width="99.3" height="46" rx="4" fill="#1baf7a"><title>Bought-in fabrication, assembly, test: $34.07</title></rect>
+<text x="323.7" y="69.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">$34.07</text>
+<rect x="375.3" y="40" width="3.3" height="46" rx="4" fill="#4a3aa7"><title>Tooling &amp; stations: $1.77</title></rect>
+<text x="377.0" y="69.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">$1.77</text>
+<rect x="380.6" y="40" width="179.9" height="46" rx="4" fill="#eda100"><title>Selling, admin, warranty, logistics: $61.22</title></rect>
+<text x="470.6" y="69.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">$61.22</text>
+<rect x="562.5" y="40" width="187.5" height="46" rx="4" fill="none" stroke="#20232e" stroke-width="2" stroke-dasharray="5 4"><title>Margin at $249: $63.42</title></rect>
+<text x="655.8" y="69.0" text-anchor="middle" font-size="14" font-weight="700" fill="#20232e">$63</text>
+<text x="561.5" y="30" text-anchor="end" font-size="14" font-weight="700" fill="#20232e">Cost $185.58</text>
+<text x="750.0" y="30" text-anchor="end" font-size="14" font-weight="700" fill="#20232e">Price $249</text>
+<rect x="10" y="108" width="12" height="12" rx="3" fill="#2a78d6"/>
+<text x="27" y="119" font-size="12" fill="#575d70">Materials &amp; purchased parts</text>
+<rect x="218.2" y="108" width="12" height="12" rx="3" fill="#1baf7a"/>
+<text x="235.2" y="119" font-size="12" fill="#575d70">Bought-in fabrication, assembly, test</text>
+<rect x="492.4" y="108" width="12" height="12" rx="3" fill="#4a3aa7"/>
+<text x="509.4" y="119" font-size="12" fill="#575d70">Tooling &amp; stations</text>
+<rect x="641.2" y="108" width="12" height="12" rx="3" fill="#eda100"/>
+<text x="658.2" y="119" font-size="12" fill="#575d70">Selling, admin, warranty, logistics</text>
+</svg>
+    <figcaption><b>Figure 1.</b> Fully loaded unit cost against the $249 price, 5,000 units/yr. Source: <a href="assets/docs/cupickle-financial-forecast-revised.xlsx">revised financial model (XLSX)</a>, sheet &ldquo;Inputs&rdquo;.</figcaption></figure>
+
+  <section class="section" id="materials">
+    <h2>1. Material and component costs</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Part ID</th><th>Component</th><th>Material</th><th>Make/buy</th><th>Supplier, part no.</th><th>Extended cost</th><th>Revision</th></tr></thead>
+      <tbody>
+        <tr><td>P02, P10, P06, P12, P15</td><td>Aluminium plates (5)</td><td>6061 &frac14; in. plate</td><td>Custom</td><td>Stock distributor</td><td class="num">$5.42</td><td></td></tr>
+        <tr><td>P13, P07</td><td>Posts (4); anti-rotation rod</td><td>6061 rod; 4140 rod</td><td>Custom</td><td>Stock distributor</td><td class="num">$2.78</td><td>P07 still priced as 6061 + collar</td></tr>
+        <tr><td>CASE, WINDOW</td><td>Flame-retardant case + door; PC window</td><td>PC/ABS UL94 V-0 resin; PC sheet</td><td>Custom</td><td>Resin / sheet supplier</td><td class="num">$2.80</td><td>+$1.00 for V-0 resin (lithium pack inside)</td></tr>
+        <tr><td>MOTOR</td><td>NEMA 17, 0.55 N&middot;m, 1.7 A, Tr8&times;8 screw, spring-loaded POM anti-backlash nut</td><td>Purchased</td><td>Buy</td><td>POC motor (Amazon B0FHHTWTG4); volume source TBD</td><td class="num">$18.00</td><td>Was $15.40; +$2.60 for 48 mm body and anti-backlash nut (est.)</td></tr>
+        <tr><td>LOAD</td><td>20 kg bar load cell</td><td>Purchased</td><td>Buy</td><td>Uxcell</td><td class="num">$3.20</td><td></td></tr>
+        <tr><td>PCB</td><td>MCU + motor driver + HX711 + power button</td><td>Purchased</td><td>Buy</td><td>Contract assembler (TBD)</td><td class="num">$12.37</td><td></td></tr>
+        <tr><td>BAT, CABLE, PROTECT</td><td>12 V Li-ion pack (3S1P 18650, 11.1 V, 2,200 mAh, built-in protection board), USB-C cable, charge circuit on PCB</td><td>Purchased</td><td>Buy</td><td>Pack assembler (Global Sources: $4.70&ndash;5.20 FOB at 100+); Amphenol</td><td class="num">$11.32</td><td>Pack $5.00 replaces 9 V NiMH $6.49; wall charger removed</td></tr>
+        <tr><td>SCREEN</td><td>2.8 in. SPI touchscreen</td><td>Purchased</td><td>Buy</td><td>Adafruit 2770</td><td class="num">$19.95</td><td>Corrected from 1.8 in. (+$16.84)</td></tr>
+        <tr><td>REED, HOME</td><td>Door and home switches</td><td>Purchased</td><td>Buy</td><td>Standex ORD 324; TBD</td><td class="num">$1.88</td><td>IR sensor and toggle removed (&minus;$4.45)</td></tr>
+        <tr><td>SENSE</td><td>Reflective displacement sensor + carriage target</td><td>Purchased</td><td>Buy</td><td>onsemi QRE1113GR (POC: SparkFun ROB-09453 breakout, $4.08)</td><td class="num">$0.80</td><td>Added after POC: closed-loop 2 mm press</td></tr>
+        <tr><td>HARDWARE, HARNESS</td><td>Fasteners, bushing, nut, magnet; wiring</td><td>Purchased</td><td>Buy</td><td>Multiple (TBD)</td><td class="num">$10.00</td><td></td></tr>
+        <tr><td colspan="5"><strong>Total materials and purchased parts</strong></td><td class="num"><strong>$88.52</strong></td><td>was $86.03</td></tr>
+      </tbody></table></div>
+    <p>Masses come from CAD at $9/kg aluminium, $4/kg ABS and $12/kg PC with 1&ndash;3% scrap (<a href="assets/docs/cupickle-cost-model.xlsx">original cost model (XLSX)</a>). Purchased prices are published
+    volume tiers where available; motor, load cell, PCB and harness are <span class="badge badge-assumption">placeholders</span> until quoted.</p>
+  </section>
+
+  <section class="section" id="manufacturing">
+    <h2>2. Manufacturing costs</h2>
+    <p>Bought-in fabrication: 23.95 machine-minutes at $70/h = <strong>$27.94</strong> (<a href="manufacturing.html#process">process plans</a>).
+    In-house assembly and test: 14 min at $26/h plus 1% rework = <strong>$6.13</strong>. Owned tooling and stations ($62K over 7 years) add
+    $1.77 at 5,000 units.</p>
+  </section>
+
+  <section class="section" id="quotes">
+    <h2>Checking bought-in costs against published supplier prices</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Part family</th><th>Model (fabrication + material)</th><th>Published benchmark</th><th>Reading</th></tr></thead>
+      <tbody>
+        <tr><td>Five &frac14; in. 6061 plates (P02, P06, P10, P12, P15)</td><td class="num">$18.49</td><td>&frac14; in. laser-cut part, 4 &times; 2 in., deburred and countersunk: $5.16 each at 100 pieces, with bulk discounts of up to 80% (<a href="https://sendcutsend.com/how-do-you-calculate-pricing-for-laser-cutting/">SendCutSend</a>)</td><td>Model is plausible at 5,000 sets; milled bores add cost</td></tr>
+        <tr><td>Four posts + anti-rotation rod (turned)</td><td class="num">$15.61</td><td>Simple small aluminium part at 1,000 pieces: $1&ndash;3 (<a href="https://yijinsolution.com/news-blog/aluminum-machining-cost/">Yijin</a>) to $15&ndash;35 (<a href="https://seller.alibaba.com/blogs/2026/southeast-asia/machinery/aluminum-cnc-machining-buyer-guide-alibaba-b2b">Alibaba guide</a>); most saving comes by 100 pieces (<a href="https://get-it-made.co.uk/resources/how-much-does-cnc-machining-cost">Get It Made</a>)</td><td>Within the range; wide uncertainty</td></tr>
+        <tr><td>Molded case and door</td><td class="num">$2.12</td><td>Small ABS enclosure: about $1.50&ndash;3.50 per part at 5,000&ndash;10,000 including a $4&ndash;10K mold (<a href="https://formlabs.com/blog/injection-molding-cost/">Formlabs</a>, <a href="https://get-it-made.co.uk/resources/how-much-injection-moulding-costs">Get It Made</a>)</td><td>Our case is larger: expect $3&ndash;7; model may be $1&ndash;5 low</td></tr>
+        <tr><td>Machine-shop rate</td><td class="num">$70/h</td><td>U.S. CNC mill, lathe and router: average $70/h, range $45&ndash;120 (<a href="https://swivl.tech/cost-guide/cnc-and-manual-machining">Swivl</a>); 3-axis milling $35&ndash;60/h (<a href="https://fabcon.com/articles/?p=302">Fabcon</a>)</td><td>Mid-range</td></tr>
+      </tbody></table></div>
+    <p><strong>Headroom.</strong> All custom parts together are modelled at about $38 per unit. NPV stays positive until they cost about <strong>$20 more
+    (&asymp; $58 per set)</strong>, so a case at the top of its benchmark range does not change the recommendation. <strong>Firm quotes:</strong> the
+    published figures are vendor estimates, not quotes. Instant quotes need the STEP files and drawings uploaded by the team to Xometry or Protolabs
+    (machined and turned parts), SendCutSend (laser-cut plates) and Hubs or Protolabs (molding), at 100, 1,000 and 5,000 pieces.</p>
+  </section>
+
+  <section class="section" id="nonmfg">
+    <h2>3. Non-manufacturing costs</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Category</th><th>Driver</th><th>Per unit at $249</th></tr></thead>
+      <tbody>
+        <tr><td>Sales commission / marketing / G&amp;A / warranty</td><td>4% / 5% / 6% / 3% of price</td><td class="num">$44.82</td></tr>
+        <tr><td>Packaging; outbound; inbound freight; QC consumables</td><td>$3.50; $6.00; $2.50; $0.80 per unit</td><td class="num">$12.80</td></tr>
+        <tr><td>Regulatory, insurance, licensing</td><td>$18,000/yr over 5,000 units</td><td class="num">$3.60</td></tr>
+        <tr><td><strong>Total</strong></td><td></td><td class="num"><strong>$61.22</strong></td></tr>
+      </tbody></table></div>
+    <p>Fixed support staff ($60K/yr) is carried in the forecast as a fixed cost. Selling through Amazon would add its 15% referral fee
+    (<a href="https://sellercentral.amazon.com/gp/help/external/200735910">Amazon</a>), so launch is direct and through clubs.</p>
+  </section>
+
+  <section class="section" id="volume">
+    <h2>Why owning the machines did not work</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Units/yr (original in-house plan, $200)</th><th>1,000</th><th>2,500</th><th>5,000</th><th>10,000</th></tr></thead>
+      <tbody>
+        <tr><td>Equipment + tooling per unit</td><td class="num">$90.58</td><td class="num">$36.23</td><td class="num">$18.12</td><td class="num">$9.06</td></tr>
+        <tr><td>Fully loaded cost</td><td class="num">$260.67</td><td class="num">$195.52</td><td class="num">$173.81</td><td class="num">$162.95</td></tr>
+        <tr><td>Profit at $200</td><td class="num">&minus;$60.67</td><td class="num">$4.48</td><td class="num">$26.19</td><td class="num">$37.05</td></tr>
+      </tbody></table></div>
+    <p>With owned machines the product lost money below about 2,400 units a year, where Years 1&ndash;2 sit. Bought-in parts cost more per unit
+    ($27.94 vs. $12.25 variable in-house) but remove the $17/unit equipment charge and $595K of up-front cash.</p>
+  </section>
+
+  <section class="section" id="reduction">
+    <h2>Cost drivers, uncertainty and further reduction</h2>
+    <ul>
+      <li><strong>Largest drivers:</strong> purchased electronics and power ($44 of the $89), price-linked selling and overhead ($45), bought-in fabrication ($28).</li>
+      <li><strong>Most uncertain:</strong> shop rate (at $100/h NPV is +$68K), PCB cost, and the molded case (benchmarks suggest $3&ndash;7, model $2.12).</li>
+      <li><strong>Already taken:</strong> wall charger, IR sensor and toggle switch removed; anodizing dropped; display corrected upward.</li>
+      <li><strong>Next options:</strong> combine plates; one PCB with integrated charging; quote electronics at 5,000 pieces.</li>
+      <li><strong>Implication for price:</strong> NPV is zero at $224, so $229 is the minimum price to validate and $249 the base.</li>
+    </ul>
+  </section>
+
+  <nav class="pager" aria-label="Section navigation">
+    <a href="manufacturing.html">&larr; Mass Manufacturing Plan</a>
+    <a href="financial-forecast.html">Financial Forecast &rarr;</a>
+  </nav>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
+  </div>
+</footer>
+
+</body>
+</html>

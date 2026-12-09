@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mass Manufacturing Plan · CuPickle · Team 1 Design Portfolio</title>
+<meta name="description" content="How the production CuPickle is made and assembled at 5,000 units a year with contract-manufactured parts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+        <rect x="3" y="2" width="16" height="18" rx="6" fill="#6d7387" stroke="#d5d8e2" stroke-width="1.6"/>
+        <rect x="8.5" y="18" width="5" height="6" rx="2.2" fill="#d5d8e2"/>
+        <circle cx="20" cy="19" r="5" fill="url(#mg)"/>
+        <defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#e8ffae"/><stop offset="100%" stop-color="#c9e67a"/></linearGradient></defs>
+      </svg><span>CuPickle</span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Show site menu">
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span>Menu</label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-menu">
+        <a href="customers.html" class="menu-label" aria-haspopup="true">Customer &amp; Market Research</a>
+        <ul class="submenu" aria-label="Product Definition &amp; Market Analysis">
+          <li class="submenu-caption">Product Definition &amp; Market Analysis</li>
+          <li><a href="customers.html">Customers &amp; Benefits</a></li>
+          <li><a href="research.html">Market Research</a></li>
+          <li><a href="product-definition.html">Product Definition</a></li>
+          <li><a href="competition.html">Competition Analysis</a></li>
+          <li><a href="value-proposition.html">Market Value Proposition</a></li>
+        </ul>
+      </li>
+      <li class="has-menu">
+        <a href="concept.html" class="menu-label" aria-haspopup="true">Concept &amp; Prototyping</a>
+        <ul class="submenu" aria-label="Product Concept">
+          <li class="submenu-caption">Product Concept</li>
+          <li><a href="concept.html">Product Concept Overview</a></li>
+          <li><a href="conceptualization.html">Conceptualization Methods</a></li>
+          <li><a href="functional-decomposition.html">Functional Decomposition</a></li>
+          <li><a href="concept-tree.html">Concept Tree</a></li>
+          <li><a href="top-concepts.html">Top Concepts</a></li>
+          <li><a href="downselection.html">Downselection</a></li>
+          <li><a href="alpha-prototype.html">Proposed Concept &amp; Alpha Prototype</a></li>
+        </ul>
+      </li>
+      <li class="has-menu">
+        <a href="detailed-design.html" class="menu-label" aria-haspopup="true">Development &amp; Validation</a>
+        <ul class="submenu" aria-label="Detailed Design &amp; Validation">
+          <li class="submenu-caption">Detailed Design &amp; Validation</li>
+          <li><a href="detailed-design.html">Detailed Design Overview</a></li>
+          <li><a href="technical-development.html">Technical Development Methods</a></li>
+          <li><a href="fmea.html">FMEA</a></li>
+          <li><a href="parameter-analysis.html">Parameter Analysis</a></li>
+          <li><a href="mvp.html">Minimum Viable Product Design</a></li>
+          <li><a href="poc.html">Proof-of-Concept Prototype</a></li>
+          <li><a href="validation.html">Validation &amp; Verification</a></li>
+          <li><a href="appendix.html">Appendix: Supporting Files</a></li>
+        </ul>
+      </li>
+      <li class="has-menu">
+        <a href="business-opportunity.html" class="menu-label is-active" aria-haspopup="true">Business Plan</a>
+        <ul class="submenu" aria-label="Business Plan">
+          <li class="submenu-caption">Business Plan</li>
+          <li><a href="business-opportunity.html">Business Opportunity</a></li>
+          <li><a href="product-description.html">Product Description</a></li>
+          <li><a href="investment.html">Business Investment Analysis</a></li>
+          <li><a href="manufacturing.html" aria-current="page">Mass Manufacturing Plan</a></li>
+          <li><a href="cost-model.html">Cost Model</a></li>
+          <li><a href="financial-forecast.html">Financial Forecast</a></li>
+          <li><a href="social-impact.html">Social Impact Statement</a></li>
+          <li><a href="impact.html">Impact Evidence: Eco-Audit &amp; Design for X</a></li>
+        </ul>
+      </li>
+      <li><a href="team.html">Team</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <p class="eyebrow">Business Plan &middot; Mass Manufacturing Plan</p>
+    <h1>Buy the parts, <span class="gradient-text">build and calibrate in-house</span></h1>
+    <p class="lead">At 1,200&ndash;5,000 units a year, owned machines would sit mostly idle, so custom parts are bought from contract machine
+    shops and a contract molder using our own mold and fixtures. CuPickle's own small cell does what decides product quality: assembly,
+    load-cell calibration and final test, 20 units a day on one shift.</p>
+  </section>
+
+  <nav class="toc" aria-label="On this page">
+    <span class="toc-title">On this page</span>
+    <a href="#design">Production design</a><a href="#drawings">Drawings</a><a href="#process">Process plans</a>
+    <a href="#assembly">Assembly</a><a href="#bom">Production BOM</a><a href="#flow">Flow, equipment, floor plan</a><a href="#feasibility">Feasibility and risks</a>
+  </nav>
+
+  <section class="section" id="design">
+    <h2>Production-intent design</h2>
+    <div class="grid grid-2">
+      <figure style="margin:0"><img src="assets/img/gr3/mvp-exploded.png" alt="Exploded CAD view of the CuPickle production assembly" loading="lazy"><figcaption><b>Figure 1.</b> Production assembly, exploded (SolidWorks). Part numbers match the drawings and BOM. The spherical seat replaces the flat Load Cell Plate face (in design).</figcaption></figure>
+      <div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Item</th><th>Production design</th></tr></thead>
+          <tbody>
+            <tr><td>Overall size, mass</td><td>135 &times; 116 &times; 210 mm; &asymp; 2.4 kg</td></tr>
+            <tr><td>Force path</td><td>6061-T6 plates and posts; general tolerance &plusmn;0.005 in.</td></tr>
+            <tr><td>Critical fits</td><td>P06 bushing bore press fit; P13 posts in matched-length sets; seat centred under the press axis</td></tr>
+            <tr><td>Enclosure</td><td>Molded flame-retardant PC/ABS (UL94 V-0) case with bosses and draft; PC window held without adhesive</td></tr>
+            <tr><td>Safety and accessibility</td><td>Door interlock, current limit, hard stop; icon + word + sound result; controls &le; 22.2 N</td></tr>
+            <tr><td>Key interfaces</td><td>Motor to P02 bore; lead nut to P06; load cell between P10 and P15; frame to case on four bosses</td></tr>
+          </tbody></table></div>
+      </div>
+    </div>
+    <p><strong>What the proof of concept changed:</strong> the POC built and assembled top-down from our drawings, but its grading test was
+    inconclusive (<a href="validation.html#poc-results">results</a>). Production therefore adds a spherical seat on P15 and keeps the POC's closed-loop press, measured by a displacement sensor on the carriage; it also adds the custom PCB, battery, touchscreen, interlock and molded case that the POC omitted
+    (<a href="poc.html#relationship">POC vs. MVP</a>).</p>
+  </section>
+
+  <section class="section" id="drawings">
+    <h2>Part and engineering drawings</h2>
+    <p>Each custom part has a dimensioned drawing with material, finish, tolerances, hole and thread callouts and part number:
+    <a href="assets/docs/drawings/top-plate-p2.pdf">P02 Top Plate</a> &middot; <a href="assets/docs/drawings/carriage-p6.pdf">P06 Carriage</a> &middot;
+    <a href="assets/docs/drawings/anti-rotation-rod-p7.pdf">P07 Anti-Rotation Rod</a> &middot; <a href="assets/docs/drawings/baseplate-p10.pdf">P10 Baseplate</a> &middot;
+    <a href="assets/docs/drawings/press-plate-p12.pdf">P12 Press Plate</a> &middot; <a href="assets/docs/drawings/frame-post-p13.pdf">P13 Frame Post</a> &middot;
+    <a href="assets/docs/drawings/load-cell-plate-p15.pdf">P15 Load Cell Plate</a> (to be revised for the seat). Case (P16): <a href="mvp.html#cad">MVP Design</a>.</p>
+  </section>
+
+  <section class="section" id="process">
+    <h2>Manufacturing process plans</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Part</th><th>Material, starting form</th><th>Process (at supplier)</th><th>Cycle (min)</th><th>Bought-in cost/unit</th></tr></thead>
+      <tbody>
+        <tr><td>P02 Top Plate</td><td>6061-T6, &frac14; in. plate</td><td>Laser profile + CNC mill motor bore</td><td class="num">3.5</td><td class="num">$4.08</td></tr>
+        <tr><td>P10 Baseplate</td><td>6061-T6, &frac14; in. plate</td><td>Laser + tumble deburr</td><td class="num">1.5</td><td class="num">$1.75</td></tr>
+        <tr><td>P06 Carriage</td><td>6061-T6, &frac14; in. plate</td><td>Laser + CNC ream bushing bore</td><td class="num">2.5</td><td class="num">$2.92</td></tr>
+        <tr><td>P12 Press Plate</td><td>6061-T6, &frac14; in. plate</td><td>Laser + form tap</td><td class="num">1.5</td><td class="num">$1.75</td></tr>
+        <tr><td>P15 Load Cell Plate with spherical seat</td><td>6061-T6, &frac14; in. plate</td><td>Laser + CNC mill spherical seat + tap</td><td class="num">2.2</td><td class="num">$2.57</td></tr>
+        <tr><td>P13 Frame Post (&times;4)</td><td>6061-T6, &frac12; in. rod</td><td>Bar-fed CNC lathe</td><td class="num">2.0 each</td><td class="num">$9.33</td></tr>
+        <tr><td>P07 Anti-Rotation Rod (flange = hard stop)</td><td>4140 pre-hardened steel, 1 in. rod</td><td>Bar-fed CNC lathe + black oxide</td><td class="num">3.0</td><td class="num">$3.50</td></tr>
+        <tr><td>P16 Case and door</td><td>PC/ABS UL94 V-0 pellets (lithium pack inside)</td><td>Contract injection molding in our $35K mold</td><td class="num">0.75</td><td class="num">$0.88</td></tr>
+        <tr><td>Door window</td><td>Polycarbonate sheet</td><td>CNC router</td><td class="num">1.0</td><td class="num">$1.17</td></tr>
+        <tr><td colspan="4"><strong>Total bought-in fabrication</strong> (23.95 machine-min at $70/h)</td><td class="num"><strong>$27.94</strong></td></tr>
+      </tbody></table></div>
+    <p><b>Table 1.</b> Process plans at 5,000 units a year. Cycle times are the team's process estimates; costs are cycle time at a fully loaded
+    $70 per machine-hour, the U.S. average for CNC mill, lathe and router work (<a href="https://swivl.tech/cost-guide/cnc-and-manual-machining">Swivl cost guide</a>;
+    3-axis milling $35&ndash;60/h, <a href="https://fabcon.com/articles/?p=302">Fabcon 2026</a>), to be replaced by quotes. Material is costed separately in the BOM.
+    Anodizing is dropped because every aluminium part is enclosed. <strong>Inspection:</strong> supplier first-article reports; incoming 1-in-20
+    checks of bores, post length and seat position; 100% visual on cases. <strong>Why contract:</strong> the original in-house plan needed $595K of
+    machines that would be used for under half their hours (<a href="cost-model.html#volume">volume analysis</a>).</p>
+  </section>
+
+  <section class="section" id="assembly">
+    <h2>Assembly plan (in-house)</h2>
+    <ol>
+      <li><strong>Base:</strong> load cell to P10 (M4); P15 with spherical seat to the free end. <em>Check: seat centred under the press axis.</em></li>
+      <li><strong>Posts:</strong> four matched P13 posts to P10 (M5, torque to spec).</li>
+      <li><strong>Carriage:</strong> press bronze bushing into P06; attach lead nut; fix P12 Press Plate.</li>
+      <li><strong>Top:</strong> motor, P07 rod and home switch to P02.</li>
+      <li><strong>Join:</strong> carriage onto the screw, rod through the bushing, P02 onto the posts. <em>Check: smooth travel; P12 parallel to P15 within 0.1 mm.</em></li>
+      <li><strong>Electronics:</strong> PCB (with power button), battery, display and door sensor into the case on molded bosses; keyed connectors only.</li>
+      <li><strong>Close:</strong> frame into the case; door, PC window, reed magnet.</li>
+      <li><strong>End of line:</strong> reference-mass load-cell check, displacement-sensor calibration against step count, steel-ball measurement of frame compliance \(C_m\), travel and interlock test (3 min).</li>
+    </ol>
+    <p>Tools: hex drivers, torque driver, arbor press, calibration fixture. 14 min including calibration (to confirm in the pilot); 1% rework. All
+    joints are screws for repair and recycling.</p>
+  </section>
+
+  <section class="section" id="bom">
+    <h2>Production bill of materials</h2>
+    <p>The costed BOM is on <a href="cost-model.html#materials">Cost Model</a> ($88.52 per unit after revisions), with supplier, part number,
+    mass, scrap and operation reference for each line in the <a href="assets/docs/cupickle-cost-model.xlsx">original cost model (XLSX)</a> (sheet &ldquo;Production BOM&rdquo;) and the line changes in the <a href="assets/docs/cupickle-financial-forecast-revised.xlsx">revised financial model (XLSX)</a>.
+    It includes everything the POC omits: 12 V Li-ion pack and USB-C cable, touchscreen, door sensor, harness and molded case.</p>
+  </section>
+
+  <section class="section" id="flow">
+    <h2>Process flow, capital equipment and floor plan</h2>
+    <div class="grid grid-2">
+      <figure style="margin:0"><img src="assets/img/gr3/mvp-process-flow.png" alt="Process flow from receiving through fabrication, finishing, kitting, assembly, calibration and packing" loading="lazy"><figcaption><b>Figure 2.</b> Process flow. Under the revised plan the fabrication steps happen at suppliers; receiving inspection, kitting, assembly, calibration, test and packing stay in-house.</figcaption></figure>
+      <figure style="margin:0"><img src="assets/img/gr3/mvp-floor-plan.png" alt="Preliminary floor plan with machining, finishing, inspection, assembly, test and packing areas" loading="lazy"><figcaption><b>Figure 3.</b> Original floor plan. The revised plan keeps only the inspection, assembly, test and packing areas.</figcaption></figure>
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Owned equipment and tooling</th><th>Cost</th><th>Use</th></tr></thead>
+      <tbody>
+        <tr><td>Injection mold (owned, run by the molder)</td><td class="num">$35,000</td><td>P16 case and door</td></tr>
+        <tr><td>Machining fixtures and reamers (supplied to shops)</td><td class="num">$4,500</td><td>Repeatable bores and seat</td></tr>
+        <tr><td>Inspection gauges</td><td class="num">$2,500</td><td>Incoming and end-of-line checks</td></tr>
+        <tr><td>Assembly benches, ESD, calibration and test stations</td><td class="num">$20,000</td><td>In-house cell</td></tr>
+        <tr><td><strong>Total</strong></td><td class="num"><strong>$62,000</strong></td><td>Replaces $635K of machines and tooling</td></tr>
+      </tbody></table></div>
+    <p><strong>Capacity:</strong> 14 min per unit &asymp; 1,170 assembly hours a year at 5,000 units, under one full-time assembler; growth needs people, not machines.
+    <strong>Safety:</strong> ESD control, guarded press-fit station, lithium-pack handling and UN38.3 shipping.</p>
+  </section>
+
+  <section class="section" id="feasibility">
+    <h2>Feasibility, risks and next steps</h2>
+    <ul>
+      <li><strong>Feasible:</strong> every process is standard and widely available from job shops; every purchased part is catalogue stock.</li>
+      <li><strong>Quality risk:</strong> post length, motor-bore position and seat position set measurement accuracy, so they are specified as critical characteristics and checked on receipt.</li>
+      <li><strong>Supplier risk:</strong> single-source load cell and display; qualify a second source; two shops per part family.</li>
+      <li><strong>Cost risk:</strong> part quotes; the POC motor (0.55 N&middot;m with an anti-backlash nut) is costed at an estimated $18 at volume.</li>
+      <li><strong>Simplification:</strong> combine P12 and P06; one fastener size; snap-fit door hinge.</li>
+      <li><strong>Before launch:</strong> seat redesign and press-depth decision, revised drawings, supplier quotes, a 10-unit pilot to time assembly.</li>
+    </ul>
+  </section>
+
+  <nav class="pager" aria-label="Section navigation">
+    <a href="investment.html">&larr; Business Investment Analysis</a>
+    <a href="cost-model.html">Cost Model &rarr;</a>
+  </nav>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p style="margin:0">DESCI 501/ME 455 Analytical Product Design &middot; Fall 2026 &middot; Team 1, CuPickle &middot; Final Design Portfolio &middot; University of Michigan</p>
+  </div>
+</footer>
+
+</body>
+</html>
