@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mass Manufacturing Plan · CuPickle · Team 1 Design Portfolio</title>
-<meta name="description" content="How the production CuPickle is made and assembled at 5,000 units a year with contract-manufactured parts.">
+<meta name="description" content="CuPickle mass manufacturing plan: stamped aluminium frame, in-house assembly and calibration, process flow, capacity, equipment and floor plan.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -90,16 +90,17 @@
 
   <section class="hero">
     <p class="eyebrow">Business Plan &middot; Mass Manufacturing Plan</p>
-    <h1>Buy the parts, <span class="gradient-text">build and calibrate in-house</span></h1>
-    <p class="lead">At 1,200&ndash;5,000 units a year, owned machines would sit mostly idle, so custom parts are bought from contract machine
-    shops and a contract molder using our own mold and fixtures. CuPickle's own small cell does what decides product quality: assembly,
-    load-cell calibration and final test, 20 units a day on one shift.</p>
+    <h1>Stamp the frame, <span class="gradient-text">build and calibrate in-house</span></h1>
+    <p class="lead">At 5,000 units in Year 1 rising to 75,000 in Year 5, machining each plate is the wrong process. The five &frac14; in. aluminium
+    plates are blanked and pierced in compound dies on one owned 200-ton press, one hit per plate; the ball seat is coined and the window die-cut on
+    the same press. Posts are sawn and tapped, the rod is a bought ground shaft, and the case is molded by a contract molder in our mold. No CNC
+    machining remains. Fabrication drops from $27.94 to <strong>$2.81</strong> a unit, and the plant runs on one shift through Year 5.</p>
   </section>
 
   <nav class="toc" aria-label="On this page">
     <span class="toc-title">On this page</span>
-    <a href="#design">Production design</a><a href="#drawings">Drawings</a><a href="#process">Process plans</a>
-    <a href="#assembly">Assembly</a><a href="#bom">Production BOM</a><a href="#flow">Flow, equipment, floor plan</a><a href="#feasibility">Feasibility and risks</a>
+    <a href="#design">Production design</a><a href="#drawings">Drawings</a><a href="#selection">Process selection</a><a href="#process">Process plans</a>
+    <a href="#assembly">Assembly</a><a href="#bom">Production BOM</a><a href="#flow">Flow, capacity, floor plan</a><a href="#feasibility">Feasibility and risks</a>
   </nav>
 
   <section class="section" id="design">
@@ -111,10 +112,10 @@
           <thead><tr><th>Item</th><th>Production design</th></tr></thead>
           <tbody>
             <tr><td>Overall size, mass</td><td>135 &times; 116 &times; 210 mm; &asymp; 2.4 kg</td></tr>
-            <tr><td>Force path</td><td>6061-T6 plates and posts; general tolerance &plusmn;0.005 in.</td></tr>
-            <tr><td>Critical fits</td><td>P06 bushing bore press fit; P13 posts in matched-length sets; seat centred under the press axis</td></tr>
-            <tr><td>Enclosure</td><td>Molded flame-retardant PC/ABS (UL94 V-0) case with bosses and draft; PC window held without adhesive</td></tr>
-            <tr><td>Safety and accessibility</td><td>Door interlock, current limit, hard stop; icon + word + sound result; controls &le; 22.2 N</td></tr>
+            <tr><td>Force path</td><td>Stamped 6061-T6 &frac14; in. plates on four &frac12; in. 6061 posts; flat parts only (blank, pierce, coin), no bends</td></tr>
+            <tr><td>Critical fits</td><td>P06 bushing bore reamed after piercing; P13 posts sawn to matched length; seat coined on the press axis</td></tr>
+            <tr><td>Enclosure</td><td>Molded flame-retardant PC/ABS (UL94 V-0) case with bosses and draft; die-cut PC window held without adhesive</td></tr>
+            <tr><td>Safety and accessibility</td><td>Door interlock, current limit, hard-stop collar; icon + word + sound result; controls &le; 22.2 N</td></tr>
             <tr><td>Key interfaces</td><td>Motor to P02 bore; lead nut to P06; load cell between P10 and P15; frame to case on four bosses</td></tr>
           </tbody></table></div>
       </div>
@@ -126,88 +127,226 @@
 
   <section class="section" id="drawings">
     <h2>Part and engineering drawings</h2>
-    <p>Each custom part has a dimensioned drawing with material, finish, tolerances, hole and thread callouts and part number:
+    <p>Each custom part has a dimensioned drawing with material, tolerances, hole and thread callouts and part number:
     <a href="assets/docs/drawings/top-plate-p2.pdf">P02 Top Plate</a> &middot; <a href="assets/docs/drawings/carriage-p6.pdf">P06 Carriage</a> &middot;
     <a href="assets/docs/drawings/anti-rotation-rod-p7.pdf">P07 Anti-Rotation Rod</a> &middot; <a href="assets/docs/drawings/baseplate-p10.pdf">P10 Baseplate</a> &middot;
     <a href="assets/docs/drawings/press-plate-p12.pdf">P12 Press Plate</a> &middot; <a href="assets/docs/drawings/frame-post-p13.pdf">P13 Frame Post</a> &middot;
-    <a href="assets/docs/drawings/load-cell-plate-p15.pdf">P15 Load Cell Plate</a> (to be revised for the seat). Case (P16): <a href="mvp.html#cad">MVP Design</a>.</p>
+    <a href="assets/docs/drawings/load-cell-plate-p15.pdf">P15 Load Cell Plate</a>. Case (P16): <a href="mvp.html#cad">MVP Design</a>.
+    The Gate Review 3 drawings call out laser cutting and turning; for stamping they need a die-side note (burr side, minimum hole
+    diameter &ge; stock thickness), a coined seat on P15 and P07 redrawn as a cut-to-length ground shaft with a clamp collar.</p>
+  </section>
+
+  <section class="section" id="selection">
+    <h2>Why stamping replaces CNC machining</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Criterion</th><th>CNC / laser at job shops (previous plan)</th><th>Stamping in-house (this plan)</th></tr></thead>
+      <tbody>
+        <tr><td>Fabrication cost per unit</td><td class="num">$27.94 (23.95 machine-min at $70/h)</td><td class="num"><strong>$2.81</strong> in-house + $0.94 molding</td></tr>
+        <tr><td>Time per plate</td><td>1.5&ndash;3.5 min</td><td>&asymp; 6 s per hit, hand-fed from pre-sheared strip</td></tr>
+        <tr><td>Up-front tooling</td><td>$4.5K fixtures</td><td>$85K dies (5 compound, 1 coining, 1 steel-rule) + $120K press</td></tr>
+        <tr><td>Volume where it makes sense</td><td>Prototype to a few thousand a year</td><td>Tens of thousands a year: our 5,000 &rarr; 75,000 ramp</td></tr>
+        <tr><td>Part-to-part consistency</td><td>Depends on each shop's setup</td><td>Set by the die: every plate and hole pattern identical</td></tr>
+        <tr><td>Fit for our parts</td><td>Any shape</td><td>Our plates are flat, &frac14; in. 6061: blank and pierce only; no forming, so the T6 temper is not a cracking risk</td></tr>
+      </tbody></table></div>
+    <p><strong>Press size:</strong> blanking force &asymp; perimeter &times; thickness &times; shear strength. For the largest plate (P02),
+    &asymp; 700 mm of cut edge &times; 6.35 mm &times; 207 MPa (6061-T6) &asymp; 0.92 MN, about 100 tons, so a 200-ton press gives margin
+    for the coining hit. Used 200-ton gap-frame presses list at $69.5K&ndash;$119.5K (<a href="https://surplusrecord.com/listing/200-ton-niagara-se2-200-72-42-uh-mechanical-metal-stamping-press-4-stroke-29-shut-height-9-adjustment-72-x-42-bed-ram-50-100-spm-1990-1086914/">Surplus Record</a>);
+    we carry $100K plus $20K for installation and light-curtain guarding. Compound dies are quoted by vendors at $3K&ndash;$50K depending on size and
+    volume (<a href="https://www.abismould.com/info/how-much-does-a-metal-stamping-die-cost-103327805.html">die-cost guide</a>); we carry $15K each.
+    All are <span class="badge badge-assumption">estimates to be quoted</span>.</p>
   </section>
 
   <section class="section" id="process">
     <h2>Manufacturing process plans</h2>
     <div class="table-wrap"><table>
-      <thead><tr><th>Part</th><th>Material, starting form</th><th>Process (at supplier)</th><th>Cycle (min)</th><th>Bought-in cost/unit</th></tr></thead>
+      <thead><tr><th>#</th><th>Operation</th><th>Part(s)</th><th>Equipment and tooling</th><th>Cycle (s/unit)</th><th>Cost/unit</th></tr></thead>
       <tbody>
-        <tr><td>P02 Top Plate</td><td>6061-T6, &frac14; in. plate</td><td>Laser profile + CNC mill motor bore</td><td class="num">3.5</td><td class="num">$4.08</td></tr>
-        <tr><td>P10 Baseplate</td><td>6061-T6, &frac14; in. plate</td><td>Laser + tumble deburr</td><td class="num">1.5</td><td class="num">$1.75</td></tr>
-        <tr><td>P06 Carriage</td><td>6061-T6, &frac14; in. plate</td><td>Laser + CNC ream bushing bore</td><td class="num">2.5</td><td class="num">$2.92</td></tr>
-        <tr><td>P12 Press Plate</td><td>6061-T6, &frac14; in. plate</td><td>Laser + form tap</td><td class="num">1.5</td><td class="num">$1.75</td></tr>
-        <tr><td>P15 Load Cell Plate with spherical seat</td><td>6061-T6, &frac14; in. plate</td><td>Laser + CNC mill spherical seat + tap</td><td class="num">2.2</td><td class="num">$2.57</td></tr>
-        <tr><td>P13 Frame Post (&times;4)</td><td>6061-T6, &frac12; in. rod</td><td>Bar-fed CNC lathe</td><td class="num">2.0 each</td><td class="num">$9.33</td></tr>
-        <tr><td>P07 Anti-Rotation Rod (flange = hard stop)</td><td>4140 pre-hardened steel, 1 in. rod</td><td>Bar-fed CNC lathe + black oxide</td><td class="num">3.0</td><td class="num">$3.50</td></tr>
-        <tr><td>P16 Case and door</td><td>PC/ABS UL94 V-0 pellets (lithium pack inside)</td><td>Contract injection molding in our $35K mold</td><td class="num">0.75</td><td class="num">$0.88</td></tr>
-        <tr><td>Door window</td><td>Polycarbonate sheet</td><td>CNC router</td><td class="num">1.0</td><td class="num">$1.17</td></tr>
-        <tr><td colspan="4"><strong>Total bought-in fabrication</strong> (23.95 machine-min at $70/h)</td><td class="num"><strong>$27.94</strong></td></tr>
+        <tr><td>1</td><td>Blank + pierce (1 hit each)</td><td>P02, P06, P10, P12, P15 from &frac14; in. 6061-T6 strip</td><td>200-ton press; 5 compound dies</td><td class="num">30</td><td class="num">$0.68</td></tr>
+        <tr><td>2</td><td>Coin spherical seat</td><td>P15</td><td>Same press; coining die</td><td class="num">6</td><td class="num">$0.14</td></tr>
+        <tr><td>3</td><td>Die-cut door window</td><td>Polycarbonate sheet</td><td>Same press; steel-rule die</td><td class="num">5</td><td class="num">$0.11</td></tr>
+        <tr><td>4</td><td>Deburr</td><td>5 plates</td><td>Vibratory tumbler (batch)</td><td class="num">10</td><td class="num">$0.14</td></tr>
+        <tr><td>5</td><td>Ream bushing bore, press bushing</td><td>P06</td><td>Drill press, reaming fixture, arbor press</td><td class="num">20</td><td class="num">$0.29</td></tr>
+        <tr><td>6</td><td>Form-tap threaded holes</td><td>P02, P10, P12, P15</td><td>2 pneumatic tapping arms</td><td class="num">40</td><td class="num">$0.58</td></tr>
+        <tr><td>7</td><td>Saw to matched length, double-end tap</td><td>P13 &times; 4 from &frac12; in. 6061 rod</td><td>Cold saw with stop; tapping fixture</td><td class="num">60</td><td class="num">$0.87</td></tr>
+        <tr><td>8</td><td>Injection mold case + door</td><td>P16, PC/ABS UL94 V-0</td><td>Contract molder's press; our $35K family mold</td><td class="num">45</td><td class="num">$0.94</td></tr>
+        <tr><td colspan="5"><strong>Fabrication total</strong> (in-house $2.81 + molding $0.94)</td><td class="num"><strong>$3.75</strong></td></tr>
       </tbody></table></div>
-    <p><b>Table 1.</b> Process plans at 5,000 units a year. Cycle times are the team's process estimates; costs are cycle time at a fully loaded
-    $70 per machine-hour, the U.S. average for CNC mill, lathe and router work (<a href="https://swivl.tech/cost-guide/cnc-and-manual-machining">Swivl cost guide</a>;
-    3-axis milling $35&ndash;60/h, <a href="https://fabcon.com/articles/?p=302">Fabcon 2026</a>), to be replaced by quotes. Material is costed separately in the BOM.
-    Anodizing is dropped because every aluminium part is enclosed. <strong>Inspection:</strong> supplier first-article reports; incoming 1-in-20
-    checks of bores, post length and seat position; 100% visual on cases. <strong>Why contract:</strong> the original in-house plan needed $595K of
-    machines that would be used for under half their hours (<a href="cost-model.html#volume">volume analysis</a>).</p>
+    <p><b>Table 1.</b> Process plans. Operation cost = (overhead + labour rate) &times; cycle time, as in the course template: press $60/h overhead
+    + $22/h labour; secondary operations $30 + $22/h; molder $75/h all-in. Rates and cycle times are <span class="badge badge-assumption">team estimates</span>.
+    Material is costed in the BOM, with 25% skeleton scrap on the plates. P07 (ground shaft) and its hard-stop collar are bought parts. Anodizing stays dropped: every aluminium part is inside the case.
+    <strong>Inspection:</strong> first-piece check of every die at each set-up; go/no-go pins on the reamed bore and tapped holes (1 in 20);
+    post-length gauge on every set; 100% visual on cases. Source: <a href="assets/docs/cupickle-financial-model.xlsx">financial model (XLSX)</a>, sheet &ldquo;Manufacturing Costs&rdquo;.</p>
   </section>
 
   <section class="section" id="assembly">
     <h2>Assembly plan (in-house)</h2>
     <ol>
-      <li><strong>Base:</strong> load cell to P10 (M4); P15 with spherical seat to the free end. <em>Check: seat centred under the press axis.</em></li>
+      <li><strong>Base:</strong> load cell to P10 (M4); P15 with coined seat to the free end. <em>Check: seat centred under the press axis.</em></li>
       <li><strong>Posts:</strong> four matched P13 posts to P10 (M5, torque to spec).</li>
-      <li><strong>Carriage:</strong> press bronze bushing into P06; attach lead nut; fix P12 Press Plate.</li>
-      <li><strong>Top:</strong> motor, P07 rod and home switch to P02.</li>
-      <li><strong>Join:</strong> carriage onto the screw, rod through the bushing, P02 onto the posts. <em>Check: smooth travel; P12 parallel to P15 within 0.1 mm.</em></li>
+      <li><strong>Carriage:</strong> bushing already pressed into P06; attach lead nut; fix P12 Press Plate.</li>
+      <li><strong>Top:</strong> motor, P07 shaft with clamp collar (hard stop) and home switch to P02.</li>
+      <li><strong>Join:</strong> carriage onto the screw, shaft through the bushing, P02 onto the posts. <em>Check: smooth travel; P12 parallel to P15 within 0.1 mm.</em></li>
       <li><strong>Electronics:</strong> PCB (with power button), battery, display and door sensor into the case on molded bosses; keyed connectors only.</li>
       <li><strong>Close:</strong> frame into the case; door, PC window, reed magnet.</li>
       <li><strong>End of line:</strong> reference-mass load-cell check, displacement-sensor calibration against step count, steel-ball measurement of frame compliance \(C_m\), travel and interlock test (3 min).</li>
     </ol>
-    <p>Tools: hex drivers, torque driver, arbor press, calibration fixture. 14 min including calibration (to confirm in the pilot); 1% rework. All
-    joints are screws for repair and recycling.</p>
+    <p>Tools: hex drivers, torque driver, assembly fixtures, calibration station. 12 min per unit (5 mechanical, 3 electronics, 3 calibration and test,
+    1 pack) at $22/h labour + $28/h overhead = $10.10 including 1% rework; to confirm in a pilot. All joints are screws for repair and recycling.</p>
   </section>
 
   <section class="section" id="bom">
     <h2>Production bill of materials</h2>
-    <p>The costed BOM is on <a href="cost-model.html#materials">Cost Model</a> ($88.52 per unit after revisions), with supplier, part number,
-    mass, scrap and operation reference for each line in the <a href="assets/docs/cupickle-cost-model.xlsx">original cost model (XLSX)</a> (sheet &ldquo;Production BOM&rdquo;) and the line changes in the <a href="assets/docs/cupickle-financial-forecast-revised.xlsx">revised financial model (XLSX)</a>.
+    <p>The costed BOM is on <a href="cost-model.html#materials">Cost Model</a> ($80.97 per unit), with quantity, material, mass, make/buy,
+    supplier and part number, manufacturing method, scrap and operation reference for every line in the <a href="assets/docs/cupickle-financial-model.xlsx">financial model (XLSX)</a> (sheet &ldquo;BoM&rdquo;).
     It includes everything the POC omits: 12 V Li-ion pack and USB-C cable, touchscreen, door sensor, harness and molded case.</p>
   </section>
 
   <section class="section" id="flow">
-    <h2>Process flow, capital equipment and floor plan</h2>
-    <div class="grid grid-2">
-      <figure style="margin:0"><img src="assets/img/gr3/mvp-process-flow.png" alt="Process flow from receiving through fabrication, finishing, kitting, assembly, calibration and packing" loading="lazy"><figcaption><b>Figure 2.</b> Process flow. Under the revised plan the fabrication steps happen at suppliers; receiving inspection, kitting, assembly, calibration, test and packing stay in-house.</figcaption></figure>
-      <figure style="margin:0"><img src="assets/img/gr3/mvp-floor-plan.png" alt="Preliminary floor plan with machining, finishing, inspection, assembly, test and packing areas" loading="lazy"><figcaption><b>Figure 3.</b> Original floor plan. The revised plan keeps only the inspection, assembly, test and packing areas.</figcaption></figure>
-    </div>
+    <h2>Process flow, capacity, equipment and floor plan</h2>
+    <figure><svg viewBox="0 0 760 250" style="width:100%;height:auto;font-family:inherit" role="img" aria-labelledby="pf-t">
+<title id="pf-t">Process flow: receive, press (blank and pierce five plates, coin the seat, cut the window), secondary operations (deburr, ream, tap), kit, assemble, calibrate and test, pack and ship. The post cell feeds the kit; the contract molder delivers cases to receiving. Quality checks at receiving, first piece on the press, go/no-go after secondary operations, during assembly and 100% at calibration.</title>
+<defs><marker id="pa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#575d70"/></marker></defs>
+<rect x="8" y="40" width="96" height="96" rx="8" fill="#dbe8f8" stroke="#575d70"/>
+<text x="56.0" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#20232e">Receive</text>
+<text x="56.0" y="80" text-anchor="middle" font-size="11" fill="#575d70">strip, rod,</text>
+<text x="56.0" y="94" text-anchor="middle" font-size="11" fill="#575d70">cases,</text>
+<text x="56.0" y="108" text-anchor="middle" font-size="11" fill="#575d70">purchased parts</text>
+<text x="56.0" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#1a7f5a">QC 1-in-20</text>
+<line x1="104" y1="88" x2="116" y2="88" stroke="#575d70" stroke-width="2" marker-end="url(#pa)"/>
+<rect x="116" y="40" width="96" height="96" rx="8" fill="#f6e2b3" stroke="#575d70"/>
+<text x="164.0" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#20232e">Press</text>
+<text x="164.0" y="80" text-anchor="middle" font-size="11" fill="#575d70">blank + pierce</text>
+<text x="164.0" y="94" text-anchor="middle" font-size="11" fill="#575d70">5 plates, coin</text>
+<text x="164.0" y="108" text-anchor="middle" font-size="11" fill="#575d70">seat, cut</text>
+<text x="164.0" y="122" text-anchor="middle" font-size="11" fill="#575d70">window</text>
+<text x="164.0" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#1a7f5a">QC first piece</text>
+<line x1="212" y1="88" x2="224" y2="88" stroke="#575d70" stroke-width="2" marker-end="url(#pa)"/>
+<rect x="224" y="40" width="96" height="96" rx="8" fill="#f6e2b3" stroke="#575d70"/>
+<text x="272.0" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#20232e">Secondary</text>
+<text x="272.0" y="80" text-anchor="middle" font-size="11" fill="#575d70">deburr, ream</text>
+<text x="272.0" y="94" text-anchor="middle" font-size="11" fill="#575d70">P06, tap plates</text>
+<text x="272.0" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#1a7f5a">QC go/no-go</text>
+<line x1="320" y1="88" x2="332" y2="88" stroke="#575d70" stroke-width="2" marker-end="url(#pa)"/>
+<rect x="332" y="40" width="96" height="96" rx="8" fill="#dbe8f8" stroke="#575d70"/>
+<text x="380.0" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#20232e">Kit</text>
+<text x="380.0" y="80" text-anchor="middle" font-size="11" fill="#575d70">plates, posts,</text>
+<text x="380.0" y="94" text-anchor="middle" font-size="11" fill="#575d70">rod, case,</text>
+<text x="380.0" y="108" text-anchor="middle" font-size="11" fill="#575d70">electronics</text>
+<line x1="428" y1="88" x2="440" y2="88" stroke="#575d70" stroke-width="2" marker-end="url(#pa)"/>
+<rect x="440" y="40" width="96" height="96" rx="8" fill="#d4f0e4" stroke="#575d70"/>
+<text x="488.0" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#20232e">Assemble</text>
+<text x="488.0" y="80" text-anchor="middle" font-size="11" fill="#575d70">frame,</text>
+<text x="488.0" y="94" text-anchor="middle" font-size="11" fill="#575d70">carriage,</text>
+<text x="488.0" y="108" text-anchor="middle" font-size="11" fill="#575d70">motor, then</text>
+<text x="488.0" y="122" text-anchor="middle" font-size="11" fill="#575d70">electronics</text>
+<text x="488.0" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#1a7f5a">QC in-process</text>
+<line x1="536" y1="88" x2="548" y2="88" stroke="#575d70" stroke-width="2" marker-end="url(#pa)"/>
+<rect x="548" y="40" width="96" height="96" rx="8" fill="#d4f0e4" stroke="#575d70"/>
+<text x="596.0" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#20232e">Calibrate/test</text>
+<text x="596.0" y="80" text-anchor="middle" font-size="11" fill="#575d70">load cell,</text>
+<text x="596.0" y="94" text-anchor="middle" font-size="11" fill="#575d70">sensor, Cm,</text>
+<text x="596.0" y="108" text-anchor="middle" font-size="11" fill="#575d70">interlock</text>
+<text x="596.0" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#1a7f5a">QC 100%</text>
+<line x1="644" y1="88" x2="656" y2="88" stroke="#575d70" stroke-width="2" marker-end="url(#pa)"/>
+<rect x="656" y="40" width="96" height="96" rx="8" fill="#dbe8f8" stroke="#575d70"/>
+<text x="704.0" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#20232e">Pack + ship</text>
+<text x="704.0" y="80" text-anchor="middle" font-size="11" fill="#575d70">UN38.3 lithium</text>
+<text x="704.0" y="94" text-anchor="middle" font-size="11" fill="#575d70">labelling</text>
+<rect x="332" y="185" width="96" height="44" rx="8" fill="#f6e2b3" stroke="#575d70"/><text x="380.0" y="203" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">Post cell</text><text x="380.0" y="219" text-anchor="middle" font-size="11" fill="#575d70">saw + tap P13</text>
+<line x1="380.0" y1="185" x2="380.0" y2="138" stroke="#575d70" stroke-width="2" marker-end="url(#pa)"/>
+<rect x="8" y="185" width="136" height="44" rx="8" fill="#eceef3" stroke="#575d70" stroke-dasharray="5 4"/><text x="76.0" y="203" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">Contract molder</text><text x="76.0" y="219" text-anchor="middle" font-size="11" fill="#575d70">case + door, our mold</text>
+<line x1="92" y1="185" x2="92" y2="138" stroke="#575d70" stroke-width="2" marker-end="url(#pa)"/>
+<text x="8" y="24" font-size="12" fill="#575d70">Fabrication (amber) → assembly and test (green); every step in-house except molding</text>
+</svg>
+      <figcaption><b>Figure 2.</b> Process flow with quality-control points. Only molding is outside the plant.</figcaption></figure>
     <div class="table-wrap"><table>
-      <thead><tr><th>Owned equipment and tooling</th><th>Cost</th><th>Use</th></tr></thead>
+      <thead><tr><th>Station</th><th>Cycle (s/unit)</th><th>Installed</th><th>Year-5 hours needed</th><th>Year-5 utilisation (one shift)</th></tr></thead>
       <tbody>
-        <tr><td>Injection mold (owned, run by the molder)</td><td class="num">$35,000</td><td>P16 case and door</td></tr>
-        <tr><td>Machining fixtures and reamers (supplied to shops)</td><td class="num">$4,500</td><td>Repeatable bores and seat</td></tr>
-        <tr><td>Inspection gauges</td><td class="num">$2,500</td><td>Incoming and end-of-line checks</td></tr>
-        <tr><td>Assembly benches, ESD, calibration and test stations</td><td class="num">$20,000</td><td>In-house cell</td></tr>
-        <tr><td><strong>Total</strong></td><td class="num"><strong>$62,000</strong></td><td>Replaces $635K of machines and tooling</td></tr>
+        <tr><td>200-ton press (ops 1&ndash;3)</td><td class="num">41</td><td>1</td><td class="num">854</td><td class="num">47%</td></tr>
+        <tr><td>Deburr / ream / tap cell (ops 4&ndash;6)</td><td class="num">70</td><td>1</td><td class="num">1,458</td><td class="num">80%</td></tr>
+        <tr><td>Post cell (op 7)</td><td class="num">60</td><td>1</td><td class="num">1,250</td><td class="num">69%</td></tr>
+        <tr><td>Mechanical assembly benches</td><td class="num">300</td><td>4</td><td class="num">6,250</td><td class="num"><strong>86% (bottleneck)</strong></td></tr>
+        <tr><td>Electronics benches (ESD)</td><td class="num">180</td><td>3</td><td class="num">3,750</td><td class="num">69%</td></tr>
+        <tr><td>Calibration / test stations</td><td class="num">180</td><td>3</td><td class="num">3,750</td><td class="num">69%</td></tr>
+        <tr><td>Pack and ship</td><td class="num">60</td><td>1</td><td class="num">1,250</td><td class="num">69%</td></tr>
       </tbody></table></div>
-    <p><strong>Capacity:</strong> 14 min per unit &asymp; 1,170 assembly hours a year at 5,000 units, under one full-time assembler; growth needs people, not machines.
-    <strong>Safety:</strong> ESD control, guarded press-fit station, lithium-pack handling and UN38.3 shipping.</p>
+    <p><b>Table 2.</b> Capacity at 75,000 units a year: 288 units a day on one 7-hour shift, 260 days (template convention), takt 1.46 min.
+    Every station is under 90%, so Year 5 needs no second shift; the second shift is the growth path beyond 75,000. Direct labour is
+    14.8 min a unit: about 1 assembler in Year 1 and 9 in Year 5. Source: <a href="assets/docs/cupickle-financial-model.xlsx">financial model (XLSX)</a>, sheet &ldquo;Process Flow&rdquo;.</p>
+    <div class="grid grid-2">
+      <figure style="margin:0"><svg viewBox="0 0 720 500" style="width:100%;height:auto;font-family:inherit" role="img" aria-labelledby="fp-t">
+<title id="fp-t">Floor plan of the leased 4,000 square-foot plant: receiving and raw stock on the left, then the guarded 200-ton press, the deburr, ream and tap cell and the post cell along the top, the assembly benches and calibration stations in the middle, pack and ship on the right, office along the bottom. Material flows left to right.</title>
+<rect x="20.0" y="20.0" width="255.0" height="357.0" fill="#dbe8f8" stroke="#575d70" stroke-width="1.5"/>
+<text x="147.5" y="186.5" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">Receiving, incoming inspection, raw</text>
+<text x="147.5" y="201.5" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">stock</text>
+<text x="147.5" y="220.5" text-anchor="middle" font-size="11" fill="#575d70">1,200 ft²</text>
+<rect x="275.0" y="20.0" width="127.5" height="170.0" fill="#f6e2b3" stroke="#575d70" stroke-width="1.5"/>
+<text x="338.8" y="101.0" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">200-ton press</text>
+<text x="338.8" y="119.0" text-anchor="middle" font-size="11" fill="#575d70">300 ft² (guarded)</text>
+<rect x="402.5" y="20.0" width="127.5" height="170.0" fill="#f6e2b3" stroke="#575d70" stroke-width="1.5"/>
+<text x="466.2" y="101.0" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">Deburr, ream, tap</text>
+<text x="466.2" y="119.0" text-anchor="middle" font-size="11" fill="#575d70">300 ft²</text>
+<rect x="530.0" y="20.0" width="85.0" height="127.5" fill="#f6e2b3" stroke="#575d70" stroke-width="1.5"/>
+<text x="572.5" y="79.8" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">Post cell</text>
+<text x="572.5" y="97.8" text-anchor="middle" font-size="11" fill="#575d70">150 ft²</text>
+<rect x="615.0" y="20.0" width="85.0" height="297.5" fill="#e3dcf5" stroke="#575d70" stroke-width="1.5"/>
+<text x="657.5" y="156.8" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">Pack and</text>
+<text x="657.5" y="171.8" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">ship</text>
+<text x="657.5" y="190.8" text-anchor="middle" font-size="11" fill="#575d70">350 ft²</text>
+<rect x="275.0" y="190.0" width="255.0" height="187.0" fill="#d4f0e4" stroke="#575d70" stroke-width="1.5"/>
+<text x="402.5" y="271.5" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">Assembly: 4 mechanical + 3 ESD</text>
+<text x="402.5" y="286.5" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">benches</text>
+<text x="402.5" y="305.5" text-anchor="middle" font-size="11" fill="#575d70">630 ft²</text>
+<rect x="530.0" y="147.5" width="85.0" height="229.5" fill="#d4f0e4" stroke="#575d70" stroke-width="1.5"/>
+<text x="572.5" y="250.2" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">Calibration,</text>
+<text x="572.5" y="265.2" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">test</text>
+<text x="572.5" y="284.2" text-anchor="middle" font-size="11" fill="#575d70">270 ft²</text>
+<rect x="615.0" y="317.5" width="85.0" height="59.5" fill="#e3dcf5" stroke="#575d70" stroke-width="1.5"/>
+<rect x="20.0" y="377.0" width="680.0" height="85.0" fill="#eceef3" stroke="#575d70" stroke-width="1.5"/>
+<text x="360.0" y="415.5" text-anchor="middle" font-size="12" font-weight="700" fill="#20232e">Office, QA lab, break room</text>
+<text x="360.0" y="433.5" text-anchor="middle" font-size="11" fill="#575d70">800 ft²</text>
+<defs><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker></defs>
+<line x1="232.5" y1="164.5" x2="317.5" y2="164.5" stroke="#2a78d6" stroke-width="3" marker-end="url(#fa)"/>
+<line x1="368.5" y1="164.5" x2="445.0" y2="164.5" stroke="#2a78d6" stroke-width="3" marker-end="url(#fa)"/>
+<line x1="487.5" y1="173.0" x2="445.0" y2="224.0" stroke="#2a78d6" stroke-width="3" marker-end="url(#fa)"/>
+<line x1="487.5" y1="343.0" x2="555.5" y2="343.0" stroke="#2a78d6" stroke-width="3" marker-end="url(#fa)"/>
+<line x1="589.5" y1="351.5" x2="666.0" y2="351.5" stroke="#2a78d6" stroke-width="3" marker-end="url(#fa)"/>
+<line x1="547.0" y1="122.0" x2="513.0" y2="215.5" stroke="#2a78d6" stroke-width="3" marker-end="url(#fa)"/>
+<line x1="224.0" y1="300.5" x2="300.5" y2="300.5" stroke="#2a78d6" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#fa)"/>
+<text x="20" y="484.0" font-size="12" fill="#575d70">80 × 52 ft (≈ 4,000 ft² leased). Solid arrows: part flow. Dashed: purchased parts and cases to assembly.</text>
+</svg>
+        <figcaption><b>Figure 3.</b> Floor plan of the leased plant (sheet &ldquo;Manufacturing Layout&rdquo;): 3,200 ft&sup2; of production plus 800 ft&sup2; office, one-way flow left to right.</figcaption></figure>
+      <div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Capital</th><th>Cost</th></tr></thead>
+          <tbody>
+            <tr><td>200-ton press, installed and guarded</td><td class="num">$120,000</td></tr>
+            <tr><td>Tumbler, drill press, tapping arms, cold saw</td><td class="num">$34,000</td></tr>
+            <tr><td>Assembly, ESD, calibration and pack stations</td><td class="num">$65,000</td></tr>
+            <tr><td>Racking, pallet jack, carts</td><td class="num">$15,000</td></tr>
+            <tr><td><strong>Equipment (7-yr MACRS)</strong></td><td class="num"><strong>$234,000</strong></td></tr>
+            <tr><td>Stamping dies (5 compound, coining, steel-rule)</td><td class="num">$85,000</td></tr>
+            <tr><td>Injection mold (owned, run by the molder)</td><td class="num">$35,000</td></tr>
+            <tr><td>Fixtures and gauges</td><td class="num">$11,000</td></tr>
+            <tr><td><strong>Tooling (3-yr MACRS)</strong></td><td class="num"><strong>$131,000</strong></td></tr>
+          </tbody></table></div>
+        <p><strong>Building:</strong> 4,000 ft&sup2; leased at about $17/ft&sup2; all-in ($68K a year; Ann Arbor flex/industrial asking rents
+        &asymp; $11/ft&sup2; NNN plus &asymp; $6 operating costs, <a href="https://www.commercialcafe.com/commercial-property/us/mi/ann-arbor/industrial-flex-space-for-lease-in-ann-arbor/">CommercialCafe</a>).
+        Leasing replaces the template's $500K building purchase.</p>
+        <p><strong>Safety:</strong> light curtain and two-hand control on the press, die-change procedure, ESD control, lithium-pack handling and UN38.3 shipping.</p>
+      </div>
+    </div>
   </section>
 
   <section class="section" id="feasibility">
     <h2>Feasibility, risks and next steps</h2>
     <ul>
-      <li><strong>Feasible:</strong> every process is standard and widely available from job shops; every purchased part is catalogue stock.</li>
-      <li><strong>Quality risk:</strong> post length, motor-bore position and seat position set measurement accuracy, so they are specified as critical characteristics and checked on receipt.</li>
-      <li><strong>Supplier risk:</strong> single-source load cell and display; qualify a second source; two shops per part family.</li>
-      <li><strong>Cost risk:</strong> part quotes; the POC motor (0.55 N&middot;m with an anti-backlash nut) is costed at an estimated $18 at volume.</li>
-      <li><strong>Simplification:</strong> combine P12 and P06; one fastener size; snap-fit door hinge.</li>
-      <li><strong>Before launch:</strong> seat redesign and press-depth decision, revised drawings, supplier quotes, a 10-unit pilot to time assembly.</li>
+      <li><strong>Feasible:</strong> blanking, piercing and coining flat aluminium plates, tapping and sawing are standard, low-skill operations; every purchased part is catalogue stock.</li>
+      <li><strong>Quality risk:</strong> stamped holes have a burr side and a slight taper, so the motor bore and the P06 bushing bore are reamed or shaved, and post length and seat position are specified as critical characteristics.</li>
+      <li><strong>Tooling risk:</strong> dies are the long-lead item (8&ndash;12 weeks); order after the seat design is frozen. Twice the estimated press, die and mold cost still leaves NPV at +$5.8M (<a href="financial-forecast.html#scenarios">scenarios</a>).</li>
+      <li><strong>Supplier risk:</strong> single-source load cell and display; qualify a second source; second molder quoted from the same mold drawings.</li>
+      <li><strong>Simplification:</strong> combine P12 and P06 into one die; one fastener size; snap-fit door hinge; progressive die once volume passes about 50,000 a year.</li>
+      <li><strong>Before launch:</strong> seat redesign and press-depth decision, drawings revised for stamping, die and press quotes, a 50-unit pilot from soft tooling to time assembly.</li>
     </ul>
   </section>
 

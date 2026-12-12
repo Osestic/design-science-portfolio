@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cost Model · CuPickle · Team 1 Design Portfolio</title>
-<meta name="description" content="CuPickle unit cost: materials, bought-in fabrication, assembly and non-manufacturing costs at 5,000 units a year.">
+<meta name="description" content="CuPickle cost model: stamped frame, bill of materials, manufacturing and non-manufacturing costs per unit, and the effect of volume.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -90,116 +90,119 @@
 
   <section class="hero">
     <p class="eyebrow">Business Plan &middot; Cost Model</p>
-    <h1>$122.59 to make, <span class="gradient-text">$185.58 fully loaded</span></h1>
-    <p class="lead">At 5,000 units a year CuPickle costs $122.59 to make ($88.52 materials and parts, $27.94 bought-in fabrication, $6.13
-    assembly and test) and $185.58 once selling, overhead, warranty, logistics and tooling are included, leaving $63.42 a unit at $249.</p>
+    <h1>$94.81 to make, <span class="gradient-text">$153.97 fully loaded</span></h1>
+    <p class="lead">Stamping the frame and building at volume cuts the manufactured cost from $122.59 to <strong>$94.81</strong>
+    ($80.97 materials and parts, $13.85 stamping, molding, assembly and test). Selling, admin, warranty and logistics add $50.15, so every unit
+    contributes <strong>$104.04</strong> (42%) at $249. With staff, lease and equipment spread over 75,000 units in Year 5 the fully loaded
+    cost is $153.97; even at 5,000 units in Year 1 it is $219.98, below the price.</p>
   </section>
 
   <figure><svg viewBox="0 0 760 170" style="width:100%;height:auto;font-family:inherit" role="img" aria-labelledby="cost-pg-t">
-<title id="cost-pg-t">Fully loaded unit cost $185.58 at 5,000 units a year against the $249 price: materials $88.52, bought-in fabrication and assembly $34.07, tooling $1.77, selling, overhead and logistics $61.22, margin $63.42.</title>
-<rect x="10.0" y="40" width="262.1" height="46" rx="4" fill="#2a78d6"><title>Materials &amp; purchased parts: $88.52</title></rect>
-<text x="141.0" y="69.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">$88.52</text>
-<rect x="274.1" y="40" width="99.3" height="46" rx="4" fill="#1baf7a"><title>Bought-in fabrication, assembly, test: $34.07</title></rect>
-<text x="323.7" y="69.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">$34.07</text>
-<rect x="375.3" y="40" width="3.3" height="46" rx="4" fill="#4a3aa7"><title>Tooling &amp; stations: $1.77</title></rect>
-<text x="377.0" y="69.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">$1.77</text>
-<rect x="380.6" y="40" width="179.9" height="46" rx="4" fill="#eda100"><title>Selling, admin, warranty, logistics: $61.22</title></rect>
-<text x="470.6" y="69.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">$61.22</text>
-<rect x="562.5" y="40" width="187.5" height="46" rx="4" fill="none" stroke="#20232e" stroke-width="2" stroke-dasharray="5 4"><title>Margin at $249: $63.42</title></rect>
-<text x="655.8" y="69.0" text-anchor="middle" font-size="14" font-weight="700" fill="#20232e">$63</text>
-<text x="561.5" y="30" text-anchor="end" font-size="14" font-weight="700" fill="#20232e">Cost $185.58</text>
-<text x="750.0" y="30" text-anchor="end" font-size="14" font-weight="700" fill="#20232e">Price $249</text>
-<rect x="10" y="108" width="12" height="12" rx="3" fill="#2a78d6"/>
-<text x="27" y="119" font-size="12" fill="#575d70">Materials &amp; purchased parts</text>
-<rect x="218.2" y="108" width="12" height="12" rx="3" fill="#1baf7a"/>
-<text x="235.2" y="119" font-size="12" fill="#575d70">Bought-in fabrication, assembly, test</text>
-<rect x="492.4" y="108" width="12" height="12" rx="3" fill="#4a3aa7"/>
-<text x="509.4" y="119" font-size="12" fill="#575d70">Tooling &amp; stations</text>
-<rect x="641.2" y="108" width="12" height="12" rx="3" fill="#eda100"/>
-<text x="658.2" y="119" font-size="12" fill="#575d70">Selling, admin, warranty, logistics</text>
+<title id="cost-pg-t">Fully loaded unit cost $153.97 at 75,000 units a year (Year 5) against the $249 price: materials $80.97, manufacturing $13.85, selling, admin, warranty and logistics $50.15, fixed costs $9.00, margin $95.03.</title>
+<rect x="10.0" y="40" width="238.6" height="46" rx="4" fill="#2a78d6"><title>Materials &amp; purchased parts: $80.97</title></rect>
+<text x="130.3" y="69" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">$80.97</text>
+<rect x="250.6" y="40" width="39.2" height="46" rx="4" fill="#1baf7a"><title>Stamping, molding, assembly, test: $13.85</title></rect>
+<rect x="291.8" y="40" width="147.0" height="46" rx="4" fill="#eda100"><title>Selling, admin, warranty, logistics: $50.15</title></rect>
+<text x="366.3" y="69" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">$50.15</text>
+<rect x="440.8" y="40" width="24.8" height="46" rx="4" fill="#4a3aa7"><title>Staff, lease, equipment (Y5): $9.00</title></rect>
+<rect x="467.6" y="40" width="282.4" height="46" rx="4" fill="none" stroke="#20232e" stroke-width="2" stroke-dasharray="5 4"><title>Margin at $249: $95.03</title></rect>
+<text x="608.8" y="69" text-anchor="middle" font-size="14" font-weight="700" fill="#20232e">$95</text>
+<text x="463.6" y="30" text-anchor="end" font-size="14" font-weight="700" fill="#20232e">Cost $153.97</text>
+<text x="750" y="30" text-anchor="end" font-size="14" font-weight="700" fill="#20232e">Price $249</text>
+<rect x="10" y="108" width="12" height="12" rx="3" fill="#2a78d6"/><text x="27" y="119" font-size="12" fill="#575d70">Materials &amp; purchased parts: $80.97</text>
+<rect x="330" y="108" width="12" height="12" rx="3" fill="#1baf7a"/><text x="347" y="119" font-size="12" fill="#575d70">Stamping, molding, assembly, test: $13.85</text>
+<rect x="10" y="132" width="12" height="12" rx="3" fill="#eda100"/><text x="27" y="143" font-size="12" fill="#575d70">Selling, admin, warranty, logistics: $50.15</text>
+<rect x="330" y="132" width="12" height="12" rx="3" fill="#4a3aa7"/><text x="347" y="143" font-size="12" fill="#575d70">Staff, lease, equipment (Y5): $9.00</text>
 </svg>
-    <figcaption><b>Figure 1.</b> Fully loaded unit cost against the $249 price, 5,000 units/yr. Source: <a href="assets/docs/cupickle-financial-forecast-revised.xlsx">revised financial model (XLSX)</a>, sheet &ldquo;Inputs&rdquo;.</figcaption></figure>
+    <figcaption><b>Figure 1.</b> Fully loaded unit cost against the $249 price at Year-5 volume (75,000 units). Source: <a href="assets/docs/cupickle-financial-model.xlsx">financial model (XLSX)</a>, sheet &ldquo;Product Cost Summary&rdquo;.</figcaption></figure>
 
   <section class="section" id="materials">
     <h2>1. Material and component costs</h2>
     <div class="table-wrap"><table>
-      <thead><tr><th>Part ID</th><th>Component</th><th>Material</th><th>Make/buy</th><th>Supplier, part no.</th><th>Extended cost</th><th>Revision</th></tr></thead>
+      <thead><tr><th>Part ID</th><th>Component</th><th>Material</th><th>Make/buy</th><th>Supplier, part no.</th><th>Extended cost</th><th>Change</th></tr></thead>
       <tbody>
-        <tr><td>P02, P10, P06, P12, P15</td><td>Aluminium plates (5)</td><td>6061 &frac14; in. plate</td><td>Custom</td><td>Stock distributor</td><td class="num">$5.42</td><td></td></tr>
-        <tr><td>P13, P07</td><td>Posts (4); anti-rotation rod</td><td>6061 rod; 4140 rod</td><td>Custom</td><td>Stock distributor</td><td class="num">$2.78</td><td>P07 still priced as 6061 + collar</td></tr>
-        <tr><td>CASE, WINDOW</td><td>Flame-retardant case + door; PC window</td><td>PC/ABS UL94 V-0 resin; PC sheet</td><td>Custom</td><td>Resin / sheet supplier</td><td class="num">$2.80</td><td>+$1.00 for V-0 resin (lithium pack inside)</td></tr>
-        <tr><td>MOTOR</td><td>NEMA 17, 0.55 N&middot;m, 1.7 A, Tr8&times;8 screw, spring-loaded POM anti-backlash nut</td><td>Purchased</td><td>Buy</td><td>POC motor (Amazon B0FHHTWTG4); volume source TBD</td><td class="num">$18.00</td><td>Was $15.40; +$2.60 for 48 mm body and anti-backlash nut (est.)</td></tr>
+        <tr><td>P02, P10, P06, P12, P15</td><td>Plates (5), stamped</td><td>6061-T6 &frac14; in. strip, 0.59 kg, 25% skeleton scrap</td><td>Make</td><td>Metal service center</td><td class="num">$7.08</td><td>Was $5.42 (2% laser scrap)</td></tr>
+        <tr><td>P13</td><td>Frame posts (4), sawn + tapped</td><td>6061-T6 &frac12; in. rod</td><td>Make</td><td>Metal service center</td><td class="num">$1.65</td><td></td></tr>
+        <tr><td>P07, P08</td><td>Anti-rotation shaft + hard-stop collar</td><td>Ground steel shaft; clamp collar</td><td>Buy</td><td>Linear-shaft supplier (TBD)</td><td class="num">$3.80</td><td>Replaces CNC-turned 4140 rod</td></tr>
+        <tr><td>P16, WIN</td><td>Flame-retardant case + door; window</td><td>PC/ABS UL94 V-0 (0.3 kg); PC sheet</td><td>Make</td><td>Contract molder; sheet supplier</td><td class="num">$2.87</td><td></td></tr>
+        <tr><td>MOTOR</td><td>NEMA 17, 0.55 N&middot;m, Tr8&times;8 screw, anti-backlash nut</td><td>Purchased</td><td>Buy</td><td>POC motor (Amazon B0FHHTWTG4); volume source TBD</td><td class="num">$18.00</td><td>Estimate; retail 100-pc tiers for comparable motors &asymp; $35</td></tr>
         <tr><td>LOAD</td><td>20 kg bar load cell</td><td>Purchased</td><td>Buy</td><td>Uxcell</td><td class="num">$3.20</td><td></td></tr>
         <tr><td>PCB</td><td>MCU + motor driver + HX711 + power button</td><td>Purchased</td><td>Buy</td><td>Contract assembler (TBD)</td><td class="num">$12.37</td><td></td></tr>
-        <tr><td>BAT, CABLE, PROTECT</td><td>12 V Li-ion pack (3S1P 18650, 11.1 V, 2,200 mAh, built-in protection board), USB-C cable, charge circuit on PCB</td><td>Purchased</td><td>Buy</td><td>Pack assembler (Global Sources: $4.70&ndash;5.20 FOB at 100+); Amphenol</td><td class="num">$11.32</td><td>Pack $5.00 replaces 9 V NiMH $6.49; wall charger removed</td></tr>
-        <tr><td>SCREEN</td><td>2.8 in. SPI touchscreen</td><td>Purchased</td><td>Buy</td><td>Adafruit 2770</td><td class="num">$19.95</td><td>Corrected from 1.8 in. (+$16.84)</td></tr>
-        <tr><td>REED, HOME</td><td>Door and home switches</td><td>Purchased</td><td>Buy</td><td>Standex ORD 324; TBD</td><td class="num">$1.88</td><td>IR sensor and toggle removed (&minus;$4.45)</td></tr>
-        <tr><td>SENSE</td><td>Reflective displacement sensor + carriage target</td><td>Purchased</td><td>Buy</td><td>onsemi QRE1113GR (POC: SparkFun ROB-09453 breakout, $4.08)</td><td class="num">$0.80</td><td>Added after POC: closed-loop 2 mm press</td></tr>
+        <tr><td>BAT, CABLE, PROTECT</td><td>12 V Li-ion pack (3S1P 18650), USB-C cable, charge circuit</td><td>Purchased</td><td>Buy</td><td>Pack assembler (Global Sources $4.70&ndash;5.20); Amphenol</td><td class="num">$11.32</td><td></td></tr>
+        <tr><td>SCREEN</td><td>2.8 in. SPI touchscreen</td><td>Purchased</td><td>Buy</td><td>Display-module maker (ILI9341 class)</td><td class="num">$8.00</td><td>Was $19.95 (Adafruit, single unit); volume listings $6.00&ndash;6.50</td></tr>
+        <tr><td>REED, HOME, SENSE</td><td>Door, home and displacement sensors</td><td>Purchased</td><td>Buy</td><td>Standex ORD 324; onsemi QRE1113GR; TBD</td><td class="num">$2.68</td><td></td></tr>
         <tr><td>HARDWARE, HARNESS</td><td>Fasteners, bushing, nut, magnet; wiring</td><td>Purchased</td><td>Buy</td><td>Multiple (TBD)</td><td class="num">$10.00</td><td></td></tr>
-        <tr><td colspan="5"><strong>Total materials and purchased parts</strong></td><td class="num"><strong>$88.52</strong></td><td>was $86.03</td></tr>
+        <tr><td colspan="5"><strong>Total materials and purchased parts</strong></td><td class="num"><strong>$80.97</strong></td><td>was $88.52</td></tr>
       </tbody></table></div>
-    <p>Masses come from CAD at $9/kg aluminium, $4/kg ABS and $12/kg PC with 1&ndash;3% scrap (<a href="assets/docs/cupickle-cost-model.xlsx">original cost model (XLSX)</a>). Purchased prices are published
-    volume tiers where available; motor, load cell, PCB and harness are <span class="badge badge-assumption">placeholders</span> until quoted.</p>
+    <p>Masses come from CAD at $9/kg aluminium, $7.20/kg V-0 PC/ABS and $12/kg PC. Purchased prices are published volume tiers where available;
+    motor, PCB, harness and the press-related scrap rate are <span class="badge badge-assumption">estimates</span> until quoted. Every line, with quantity, mass,
+    scrap, supplier and operation reference, is in the <a href="assets/docs/cupickle-financial-model.xlsx">financial model (XLSX)</a>, sheet &ldquo;BoM&rdquo;.</p>
   </section>
 
   <section class="section" id="manufacturing">
     <h2>2. Manufacturing costs</h2>
-    <p>Bought-in fabrication: 23.95 machine-minutes at $70/h = <strong>$27.94</strong> (<a href="manufacturing.html#process">process plans</a>).
-    In-house assembly and test: 14 min at $26/h plus 1% rework = <strong>$6.13</strong>. Owned tooling and stations ($62K over 7 years) add
-    $1.77 at 5,000 units.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Block</th><th>Basis</th><th>Per unit</th><th>Previous plan</th></tr></thead>
+      <tbody>
+        <tr><td>Fabrication in-house (ops 1&ndash;7)</td><td>Press $60 + $22/h; cells $30 + $22/h; 211 s</td><td class="num">$2.81</td><td class="num" rowspan="2">$27.94 bought-in CNC/laser</td></tr>
+        <tr><td>Contract molding (op 8)</td><td>45 s at $75/h</td><td class="num">$0.94</td></tr>
+        <tr><td>Assembly, test, pack, 1% rework (ops 9&ndash;12)</td><td>12 min at $22/h + $28/h overhead</td><td class="num">$10.10</td><td class="num">$6.13 (14 min, labour only)</td></tr>
+        <tr><td><strong>Total</strong></td><td></td><td class="num"><strong>$13.85</strong></td><td class="num">$34.07</td></tr>
+      </tbody></table></div>
+    <p>Overhead covers utilities (including press electricity), maintenance, supervision and consumables, so electricity is not counted twice.
+    Equipment ($234,000) and tooling ($131,000) are capital in the DCF, depreciated by MACRS, and are not added to the unit cost again
+    (<a href="manufacturing.html#process">process plans</a>).</p>
   </section>
 
   <section class="section" id="quotes">
-    <h2>Checking bought-in costs against published supplier prices</h2>
+    <h2>Checking the estimates against published prices</h2>
     <div class="table-wrap"><table>
-      <thead><tr><th>Part family</th><th>Model (fabrication + material)</th><th>Published benchmark</th><th>Reading</th></tr></thead>
+      <thead><tr><th>Item</th><th>Model</th><th>Published benchmark</th><th>Reading</th></tr></thead>
       <tbody>
-        <tr><td>Five &frac14; in. 6061 plates (P02, P06, P10, P12, P15)</td><td class="num">$18.49</td><td>&frac14; in. laser-cut part, 4 &times; 2 in., deburred and countersunk: $5.16 each at 100 pieces, with bulk discounts of up to 80% (<a href="https://sendcutsend.com/how-do-you-calculate-pricing-for-laser-cutting/">SendCutSend</a>)</td><td>Model is plausible at 5,000 sets; milled bores add cost</td></tr>
-        <tr><td>Four posts + anti-rotation rod (turned)</td><td class="num">$15.61</td><td>Simple small aluminium part at 1,000 pieces: $1&ndash;3 (<a href="https://yijinsolution.com/news-blog/aluminum-machining-cost/">Yijin</a>) to $15&ndash;35 (<a href="https://seller.alibaba.com/blogs/2026/southeast-asia/machinery/aluminum-cnc-machining-buyer-guide-alibaba-b2b">Alibaba guide</a>); most saving comes by 100 pieces (<a href="https://get-it-made.co.uk/resources/how-much-does-cnc-machining-cost">Get It Made</a>)</td><td>Within the range; wide uncertainty</td></tr>
-        <tr><td>Molded case and door</td><td class="num">$2.12</td><td>Small ABS enclosure: about $1.50&ndash;3.50 per part at 5,000&ndash;10,000 including a $4&ndash;10K mold (<a href="https://formlabs.com/blog/injection-molding-cost/">Formlabs</a>, <a href="https://get-it-made.co.uk/resources/how-much-injection-moulding-costs">Get It Made</a>)</td><td>Our case is larger: expect $3&ndash;7; model may be $1&ndash;5 low</td></tr>
-        <tr><td>Machine-shop rate</td><td class="num">$70/h</td><td>U.S. CNC mill, lathe and router: average $70/h, range $45&ndash;120 (<a href="https://swivl.tech/cost-guide/cnc-and-manual-machining">Swivl</a>); 3-axis milling $35&ndash;60/h (<a href="https://fabcon.com/articles/?p=302">Fabcon</a>)</td><td>Mid-range</td></tr>
+        <tr><td>Molded case and door (material + molding)</td><td class="num">$3.17</td><td>Small ABS enclosure about $1.50&ndash;3.50 per part at 5,000&ndash;10,000 (<a href="https://formlabs.com/blog/injection-molding-cost/">Formlabs</a>)</td><td>Now inside the range; our larger case may reach $5</td></tr>
+        <tr><td>Touchscreen</td><td class="num">$8.00</td><td>2.8 in. ILI9341 SPI module: $6.00 at 1,000+ (<a href="https://www.alibaba.com/product-introduction/capacitive-touch-240x320-spi-2-8_60844805677.html">Alibaba</a>), $6.50 (<a href="https://www.elecrow.com/2-8-inch-320x240-spi-serial-tft-lcd-module-display-with-driver-ic-ili9341.html">Elecrow</a>)</td><td>Conservative</td></tr>
+        <tr><td>Stepper + lead screw</td><td class="num">$18.00</td><td>Comparable NEMA 17 linear steppers $34.58 at 100 pieces (<a href="https://oyostepper.com/goods-1162-Nema-17-Non-captive-Linear-Stepper-Motor-Actuator-48mm-Stack-168A-Lead-8mm031496-Length-200mm.html">Oyostepper</a>); no 1,000+ tier published</td><td><strong>Most uncertain line</strong>; needs an OEM quote</td></tr>
+        <tr><td>200-ton press</td><td class="num">$120K installed</td><td>Used 200-ton presses $69.5K&ndash;$119.5K (<a href="https://surplusrecord.com/listing/200-ton-niagara-se2-200-72-42-uh-mechanical-metal-stamping-press-4-stroke-29-shut-height-9-adjustment-72-x-42-bed-ram-50-100-spm-1990-1086914/">Surplus Record</a>)</td><td>Mid-range</td></tr>
+        <tr><td>Compound dies</td><td class="num">$15K each</td><td>$3K&ndash;$50K depending on size and volume (<a href="https://www.abismould.com/info/how-much-does-a-metal-stamping-die-cost-103327805.html">die-cost guide</a>)</td><td>Mid-range; quote</td></tr>
       </tbody></table></div>
-    <p><strong>Headroom.</strong> All custom parts together are modelled at about $38 per unit. NPV stays positive until they cost about <strong>$20 more
-    (&asymp; $58 per set)</strong>, so a case at the top of its benchmark range does not change the recommendation. <strong>Firm quotes:</strong> the
-    published figures are vendor estimates, not quotes. Instant quotes need the STEP files and drawings uploaded by the team to Xometry or Protolabs
-    (machined and turned parts), SendCutSend (laser-cut plates) and Hubs or Protolabs (molding), at 100, 1,000 and 5,000 pieces.</p>
   </section>
 
   <section class="section" id="nonmfg">
     <h2>3. Non-manufacturing costs</h2>
     <div class="table-wrap"><table>
-      <thead><tr><th>Category</th><th>Driver</th><th>Per unit at $249</th></tr></thead>
+      <thead><tr><th>Category</th><th>Driver</th><th>Per unit at $249</th><th>Treatment</th></tr></thead>
       <tbody>
-        <tr><td>Sales commission / marketing / G&amp;A / warranty</td><td>4% / 5% / 6% / 3% of price</td><td class="num">$44.82</td></tr>
-        <tr><td>Packaging; outbound; inbound freight; QC consumables</td><td>$3.50; $6.00; $2.50; $0.80 per unit</td><td class="num">$12.80</td></tr>
-        <tr><td>Regulatory, insurance, licensing</td><td>$18,000/yr over 5,000 units</td><td class="num">$3.60</td></tr>
-        <tr><td><strong>Total</strong></td><td></td><td class="num"><strong>$61.22</strong></td></tr>
+        <tr><td>Sales commission / marketing / G&amp;A / warranty</td><td>4% / 5% / 3% / 3% of price (15%, the course-example rate; G&amp;A halved because salaried staff cover most administration)</td><td class="num">$37.35</td><td>Unit cost</td></tr>
+        <tr><td>Packaging; outbound; inbound freight; QC consumables</td><td>$3.50; $6.00; $2.50; $0.80 per unit</td><td class="num">$12.80</td><td>Unit cost</td></tr>
+        <tr><td><strong>Variable non-manufacturing</strong></td><td></td><td class="num"><strong>$50.15</strong></td><td></td></tr>
+        <tr><td>Salaried staff</td><td>$200K (Y1) rising to $500K (Y5)</td><td class="num">$40.00 (Y1) &rarr; $6.67 (Y5)</td><td>Fixed, in the DCF</td></tr>
+        <tr><td>Lease; compliance, insurance, licensing</td><td>$68K + $30K a year</td><td class="num">$19.60 (Y1) &rarr; $1.31 (Y5)</td><td>Fixed, in the DCF</td></tr>
       </tbody></table></div>
-    <p>Fixed support staff ($60K/yr) is carried in the forecast as a fixed cost. Selling through Amazon would add its 15% referral fee
-    (<a href="https://sellercentral.amazon.com/gp/help/external/200735910">Amazon</a>), so launch is direct and through clubs.</p>
+    <p>Selling through Amazon would add its 15% referral fee (<a href="https://sellercentral.amazon.com/gp/help/external/200735910">Amazon</a>), so launch is direct and through clubs.</p>
   </section>
 
   <section class="section" id="volume">
-    <h2>Why owning the machines did not work</h2>
+    <h2>Effect of volume on cost</h2>
     <div class="table-wrap"><table>
-      <thead><tr><th>Units/yr (original in-house plan, $200)</th><th>1,000</th><th>2,500</th><th>5,000</th><th>10,000</th></tr></thead>
+      <thead><tr><th>Units/yr (stamping plan, Year-2 fixed costs)</th><th>5,000</th><th>15,000</th><th>35,000</th><th>75,000</th></tr></thead>
       <tbody>
-        <tr><td>Equipment + tooling per unit</td><td class="num">$90.58</td><td class="num">$36.23</td><td class="num">$18.12</td><td class="num">$9.06</td></tr>
-        <tr><td>Fully loaded cost</td><td class="num">$260.67</td><td class="num">$195.52</td><td class="num">$173.81</td><td class="num">$162.95</td></tr>
-        <tr><td>Profit at $200</td><td class="num">&minus;$60.67</td><td class="num">$4.48</td><td class="num">$26.19</td><td class="num">$37.05</td></tr>
+        <tr><td>Fixed cost + depreciation per unit</td><td class="num">$95.02</td><td class="num">$31.67</td><td class="num">$13.57</td><td class="num">$6.33</td></tr>
+        <tr><td>Fully loaded cost</td><td class="num">$239.98</td><td class="num">$176.64</td><td class="num">$158.54</td><td class="num">$151.30</td></tr>
+        <tr><td>Profit per unit at $249</td><td class="num">$9.02</td><td class="num">$72.36</td><td class="num">$90.46</td><td class="num">$97.70</td></tr>
       </tbody></table></div>
-    <p>With owned machines the product lost money below about 2,400 units a year, where Years 1&ndash;2 sit. Bought-in parts cost more per unit
-    ($27.94 vs. $12.25 variable in-house) but remove the $17/unit equipment charge and $595K of up-front cash.</p>
+    <p>The variable cost ($144.96) is the same at every volume; only the fixed share changes. Stamping is the right process because the plan
+    starts at 5,000 and reaches 75,000: the press and dies cost about $1 a unit by Year 5. On the previous 1,200&ndash;5,000 ramp the same
+    plant would lose money (NPV &minus;$752K), which is why that plan bought machined parts instead.</p>
   </section>
 
   <section class="section" id="reduction">
     <h2>Cost drivers, uncertainty and further reduction</h2>
     <ul>
-      <li><strong>Largest drivers:</strong> purchased electronics and power ($44 of the $89), price-linked selling and overhead ($45), bought-in fabrication ($28).</li>
-      <li><strong>Most uncertain:</strong> shop rate (at $100/h NPV is +$68K), PCB cost, and the molded case (benchmarks suggest $3&ndash;7, model $2.12).</li>
-      <li><strong>Already taken:</strong> wall charger, IR sensor and toggle switch removed; anodizing dropped; display corrected upward.</li>
-      <li><strong>Next options:</strong> combine plates; one PCB with integrated charging; quote electronics at 5,000 pieces.</li>
-      <li><strong>Implication for price:</strong> NPV is zero at $224, so $229 is the minimum price to validate and $249 the base.</li>
+      <li><strong>Largest drivers:</strong> purchased electronics and power ($55 of the $80.97), price-linked selling and overhead ($37.35), assembly and test labour ($10.10).</li>
+      <li><strong>Most uncertain:</strong> motor and PCB at volume; die and press quotes; assembly time (to be timed in the pilot).</li>
+      <li><strong>Already taken:</strong> CNC machining replaced by stamping (&minus;$20.22 a unit); display re-priced at volume (&minus;$11.95); wall charger, IR sensor and toggle removed; anodizing dropped.</li>
+      <li><strong>Next options:</strong> progressive die for all five plates; combine P12 and P06; quote electronics at 50,000 pieces; one PCB with integrated charging.</li>
+      <li><strong>Implication for price:</strong> NPV is zero at $152, and every year stays cash-positive down to $212, so $249 leaves room to discount if the willingness-to-pay study requires it.</li>
     </ul>
   </section>
 

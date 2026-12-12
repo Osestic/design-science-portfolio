@@ -24,7 +24,7 @@ Navigation follows the course template: **Home** (the introduction), one dropdow
 gate review, and **Team**. Gate Review 1 sits under *Customer & Market Research*, Gate
 Review 2 under *Concept & Prototyping* and Gate Review 3 under *Development & Validation*; the Business Plan is a greyed
 placeholder until its pages exist. `archive/` holds the GR1 and GR2 portfolios as they stood before
-instructor feedback; each is linked from its dropdown.
+instructor feedback, and the GR3 portfolio as it stood before the final design portfolio (`archive/gr3-before-final-portfolio`, Nov. 15); all three are linked from the Appendix.
 
 | File | Section |
 |---|---|

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Business Investment Analysis · CuPickle · Team 1 Design Portfolio</title>
-<meta name="description" content="CuPickle investment case: price, cost, margin, NPV, IRR, break-even, risks and the $100,000 recommendation.">
+<meta name="description" content="CuPickle investment case: price, cost, margin, NPV, IRR, break-even, risks and the $600,000 two-tranche recommendation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -90,86 +90,80 @@
 
   <section class="hero">
     <p class="eyebrow">Business Plan &middot; Business Investment Analysis</p>
-    <h1>A viable business case, <span class="gradient-text">not yet a proven product</span></h1>
-    <p class="lead">Buying machining and molding from contract shops instead of owning $595K of machines, and launching at a fixed $249,
-    turns the five-year NPV from &minus;$200K to <strong>+$174K</strong> and cuts the start-up need from $822K to $251K. But the proof of
-    concept could not yet separate good balls from worn ones. We recommend $100K for focused engineering and validation before any
-    production money is committed.</p>
+    <h1>A sound investment at volume, <span class="gradient-text">once the grading is proven</span></h1>
+    <p class="lead">Stamping the frame instead of machining it, and planning for 5% of the serviceable market from a 5,000-unit start, turns
+    CuPickle into a business that is cash-positive every year: $104.04 contribution a unit at $249, a $548,735 start-up need, payback in
+    Year 2 and an NPV of <strong>+$5.96M</strong> at 15%. The proof of concept still has to show that one press separates good balls from worn
+    ones, so the $600K is released in two tranches.</p>
   </section>
 
   <div class="grid grid-3" style="margin:0 0 2rem">
-    <div class="stat"><span class="stat-value">$249</span><span class="stat-label">fixed launch price; NPV turns positive above $224</span><span class="stat-source">Revised model</span></div>
-    <div class="stat"><span class="stat-value">$68.79</span><span class="stat-label">cash contribution per unit (fully loaded cost $185.58)</span><span class="stat-source">Revised model</span></div>
-    <div class="stat"><span class="stat-value">+$174K</span><span class="stat-label">five-year NPV at 12%; IRR 31%; break-even Year 4</span><span class="stat-source">Revised model</span></div>
+    <div class="stat"><span class="stat-value">$249</span><span class="stat-label">fixed price; $94.81 to make; $104.04 contribution per unit</span><span class="stat-source">Product Cost Summary</span></div>
+    <div class="stat"><span class="stat-value">187,500</span><span class="stat-label">units in five years, 5,000 &rarr; 75,000 a year (5% of SAM)</span><span class="stat-source">Inputs</span></div>
+    <div class="stat"><span class="stat-value">+$5.96M</span><span class="stat-label">NPV at 15%; IRR 129%; payback 1.7 yr</span><span class="stat-source">DCF</span></div>
   </div>
 
   <section class="section" id="dashboard">
     <h2>Decision dashboard</h2>
     <div class="table-wrap"><table>
-      <thead><tr><th>Measure</th><th>Revised plan</th><th>Original plan</th><th>Why it changed</th></tr></thead>
+      <thead><tr><th>Measure</th><th>Final plan (stamping)</th><th>Previous plan (contract machining)</th><th>Why it changed</th></tr></thead>
       <tbody>
-        <tr><td>Selling price</td><td>$249, fixed</td><td>$200 rising $20/yr to $280</td><td>Simpler and lower price risk; inside the range the original assumed buyers pay</td></tr>
-        <tr><td>Manufactured unit cost</td><td>$122.59</td><td>$121.41 (incl. $17 equipment)</td><td>Bought-in parts; BOM cuts; display cost corrected</td></tr>
-        <tr><td>Fully loaded unit cost (5,000/yr)</td><td>$185.58</td><td>$173.81</td><td>Price-linked costs rise with price</td></tr>
-        <tr><td>Cash contribution per unit</td><td>$68.79</td><td>$46.79 (Y1) &rarr; $112.39 (Y5)</td><td></td></tr>
-        <tr><td>Sales volume</td><td colspan="2">1,200 &rarr; 5,000 units/yr; 15,800 over five years (unchanged)</td><td>0.42% of the serviceable market</td></tr>
-        <tr><td>Capital equipment and tooling</td><td>$20K stations + $42K tooling</td><td>$595K machines + $40K tooling</td><td>Contract manufacturing</td></tr>
-        <tr><td>Development and launch; inventory</td><td>$100K; $22.7K rising to $94.6K</td><td>$100K; flat $15K</td><td>Two months of stock</td></tr>
-        <tr><td>Start-up investment</td><td>$185.3K</td><td>$750K</td><td></td></tr>
-        <tr><td>Maximum funding (with $50K reserve)</td><td>$250.2K</td><td>$821.8K</td><td></td></tr>
-        <tr><td>Break-even (cumulative cash)</td><td>Year 4</td><td>Year 5</td><td></td></tr>
-        <tr><td>NPV at 12% / IRR</td><td><strong>+$173,596 / 31.2%</strong></td><td>&minus;$196,316 / 4.15%</td><td></td></tr>
+        <tr><td>Selling price</td><td>$249, fixed</td><td>$249, fixed</td><td>Unchanged</td></tr>
+        <tr><td>Manufactured unit cost</td><td>$94.81</td><td>$122.59</td><td>Stamping replaces CNC (&minus;$20); display at volume price (&minus;$12)</td></tr>
+        <tr><td>Contribution per unit</td><td>$104.04</td><td>$68.79</td><td></td></tr>
+        <tr><td>Fully loaded unit cost</td><td>$219.98 (Y1) &rarr; $153.97 (Y5)</td><td>$185.58 (5,000/yr)</td><td>Fixed costs spread over more units</td></tr>
+        <tr><td>Sales volume</td><td>5,000 &rarr; 75,000/yr; 187,500 in five years (5% of SAM)</td><td>1,200 &rarr; 5,000/yr; 15,800 (0.42%)</td><td>Final market-share target</td></tr>
+        <tr><td>Capital equipment and tooling</td><td>$234,000 equipment + $131,000 tooling</td><td>$20K stations + $42K tooling</td><td>Own press and dies at volume</td></tr>
+        <tr><td>Development and launch</td><td>$150,000</td><td>$100K</td><td>Adds certification and a 50-unit pilot</td></tr>
+        <tr><td>Start-up investment (Year 0)</td><td>$548,735</td><td>$185.3K</td><td></td></tr>
+        <tr><td>Funding raised; lowest cash</td><td>$600K; $51,264 (end of Year 0)</td><td>$251K; $51K (Year 1)</td><td></td></tr>
+        <tr><td>Negative years after Year 0</td><td><strong>None</strong></td><td>Year 1 (&minus;$15K)</td><td></td></tr>
+        <tr><td>Break-even (cumulative cash)</td><td>Year 2 (1.7 yr)</td><td>Year 4</td><td></td></tr>
+        <tr><td>NPV / IRR</td><td><strong>+$5.96M at 15% / 129%</strong></td><td>+$174K at 12% / 31%</td><td>Template rate 15%, tax 34%</td></tr>
       </tbody></table></div>
   </section>
 
   <section class="section" id="cashflow">
-    <h2>Cumulative cash flow and break-even</h2>
+    <h2>Cash generated and payback</h2>
     <figure><svg viewBox="0 0 760 400" style="width:100%;height:auto;font-family:inherit" role="img" aria-labelledby="cf-inv-t">
-<title id="cf-inv-t">Cumulative project cash flow, Years 0 to 5. Revised plan (fixed $249, contract manufacturing) bottoms out at −$200K and breaks even in Year 4, ending at +$397K. Original plan ($200 rising to $280, owned machines) bottoms out at −$772K and breaks even in Year 5 at +$140K.</title>
-<line x1="92" x2="610" y1="321.1" y2="321.1" stroke="#c4c8d3" stroke-width="1"/>
-<text x="82" y="326.1" text-anchor="end" font-size="13" fill="#575d70">−$800K</text>
-<line x1="92" x2="610" y1="275.4" y2="275.4" stroke="#c4c8d3" stroke-width="1"/>
-<text x="82" y="280.4" text-anchor="end" font-size="13" fill="#575d70">−$600K</text>
-<line x1="92" x2="610" y1="229.7" y2="229.7" stroke="#c4c8d3" stroke-width="1"/>
-<text x="82" y="234.7" text-anchor="end" font-size="13" fill="#575d70">−$400K</text>
-<line x1="92" x2="610" y1="184.0" y2="184.0" stroke="#c4c8d3" stroke-width="1"/>
-<text x="82" y="189.0" text-anchor="end" font-size="13" fill="#575d70">−$200K</text>
-<line x1="92" x2="610" y1="138.3" y2="138.3" stroke="#c4c8d3" stroke-width="1"/>
-<text x="82" y="143.3" text-anchor="end" font-size="13" fill="#575d70">$0</text>
-<line x1="92" x2="610" y1="92.6" y2="92.6" stroke="#c4c8d3" stroke-width="1"/>
-<text x="82" y="97.6" text-anchor="end" font-size="13" fill="#575d70">+$200K</text>
-<line x1="92" x2="610" y1="46.9" y2="46.9" stroke="#c4c8d3" stroke-width="1"/>
-<text x="82" y="51.9" text-anchor="end" font-size="13" fill="#575d70">+$400K</text>
-<line x1="92" x2="610" y1="138.3" y2="138.3" stroke="#20232e" stroke-width="2"/>
-<text x="100" y="130.3" font-size="13" font-weight="700" fill="#20232e">Break-even ($0)</text>
-<text x="92.0" y="368" text-anchor="middle" font-size="13" fill="#575d70">Y0</text>
-<text x="195.6" y="368" text-anchor="middle" font-size="13" fill="#575d70">Y1</text>
-<text x="299.2" y="368" text-anchor="middle" font-size="13" fill="#575d70">Y2</text>
-<text x="402.8" y="368" text-anchor="middle" font-size="13" fill="#575d70">Y3</text>
-<text x="506.4" y="368" text-anchor="middle" font-size="13" fill="#575d70">Y4</text>
-<text x="610.0" y="368" text-anchor="middle" font-size="13" fill="#575d70">Y5</text>
-<text x="351.0" y="392" text-anchor="middle" font-size="13" fill="#575d70">Year (0 = launch investment)</text>
-<polyline points="92.0,309.7 195.6,314.7 299.2,300.8 402.8,264.5 506.4,201.4 610.0,106.3" fill="none" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round"/>
-<circle cx="92.0" cy="309.7" r="5.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>Original plan, Year 0: −$750K</title></circle>
-<circle cx="195.6" cy="314.7" r="5.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>Original plan, Year 1: −$772K</title></circle>
-<circle cx="299.2" cy="300.8" r="5.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>Original plan, Year 2: −$711K</title></circle>
-<circle cx="402.8" cy="264.5" r="5.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>Original plan, Year 3: −$552K</title></circle>
-<circle cx="506.4" cy="201.4" r="5.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>Original plan, Year 4: −$276K</title></circle>
-<circle cx="610.0" cy="106.3" r="5.0" fill="#2a78d6" stroke="#e9ebf0" stroke-width="2"><title>Original plan, Year 5: +$140K</title></circle>
-<polyline points="92.0,180.6 195.6,184.0 299.2,174.8 402.8,153.2 506.4,118.2 610.0,47.6" fill="none" stroke="#1baf7a" stroke-width="2.5" stroke-linejoin="round"/>
-<circle cx="92.0" cy="180.6" r="5.0" fill="#1baf7a" stroke="#e9ebf0" stroke-width="2"><title>Revised plan, Year 0: −$185K</title></circle>
-<circle cx="195.6" cy="184.0" r="5.0" fill="#1baf7a" stroke="#e9ebf0" stroke-width="2"><title>Revised plan, Year 1: −$200K</title></circle>
-<circle cx="299.2" cy="174.8" r="5.0" fill="#1baf7a" stroke="#e9ebf0" stroke-width="2"><title>Revised plan, Year 2: −$160K</title></circle>
-<circle cx="402.8" cy="153.2" r="5.0" fill="#1baf7a" stroke="#e9ebf0" stroke-width="2"><title>Revised plan, Year 3: −$65K</title></circle>
-<circle cx="506.4" cy="118.2" r="5.0" fill="#1baf7a" stroke="#e9ebf0" stroke-width="2"><title>Revised plan, Year 4: +$88K</title></circle>
-<circle cx="610.0" cy="47.6" r="5.0" fill="#1baf7a" stroke="#e9ebf0" stroke-width="2"><title>Revised plan, Year 5: +$397K</title></circle>
-<text x="622.0" y="61.6" font-size="12" fill="#575d70">revised, $249</text>
-<text x="622.0" y="43.6" font-size="14" font-weight="700" fill="#20232e">+$397K</text>
-<text x="622.0" y="124.3" font-size="14" font-weight="700" fill="#20232e">+$140K</text>
-<text x="622.0" y="140.3" font-size="12" fill="#575d70">original</text>
+<title id="cf-inv-t">Cash generated since launch, Years 1 to 5: $105K, $777K, $2.7M, $6.2M, $11.5M. It passes the $549K Year-0 investment after 1.7 years.</title>
+<line x1="92" x2="620" y1="330.0" y2="330.0" stroke="#20232e" stroke-width="1.5"/>
+<text x="82" y="334.6" text-anchor="end" font-size="13" fill="#575d70">$0</text>
+<line x1="92" x2="620" y1="280.0" y2="280.0" stroke="#d5d8e0" stroke-width="1"/>
+<text x="82" y="284.6" text-anchor="end" font-size="13" fill="#575d70">$2M</text>
+<line x1="92" x2="620" y1="230.0" y2="230.0" stroke="#d5d8e0" stroke-width="1"/>
+<text x="82" y="234.6" text-anchor="end" font-size="13" fill="#575d70">$4M</text>
+<line x1="92" x2="620" y1="180.0" y2="180.0" stroke="#d5d8e0" stroke-width="1"/>
+<text x="82" y="184.6" text-anchor="end" font-size="13" fill="#575d70">$6M</text>
+<line x1="92" x2="620" y1="130.0" y2="130.0" stroke="#d5d8e0" stroke-width="1"/>
+<text x="82" y="134.6" text-anchor="end" font-size="13" fill="#575d70">$8M</text>
+<line x1="92" x2="620" y1="80.0" y2="80.0" stroke="#d5d8e0" stroke-width="1"/>
+<text x="82" y="84.5" text-anchor="end" font-size="13" fill="#575d70">$10M</text>
+<line x1="92" x2="620" y1="30.0" y2="30.0" stroke="#d5d8e0" stroke-width="1"/>
+<text x="82" y="34.5" text-anchor="end" font-size="13" fill="#575d70">$12M</text>
+<line x1="92" x2="620" y1="316.3" y2="316.3" stroke="#eda100" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="630" y="320.8" font-size="12" font-weight="700" fill="#b37800">$549K invested</text>
+<text x="92.0" y="349.5" text-anchor="middle" font-size="13" fill="#575d70">Y1</text>
+<text x="224.0" y="349.5" text-anchor="middle" font-size="13" fill="#575d70">Y2</text>
+<text x="356.0" y="349.5" text-anchor="middle" font-size="13" fill="#575d70">Y3</text>
+<text x="488.0" y="349.5" text-anchor="middle" font-size="13" fill="#575d70">Y4</text>
+<text x="620.0" y="349.5" text-anchor="middle" font-size="13" fill="#575d70">Y5</text>
+<text x="356.0" y="369.0" text-anchor="middle" font-size="13" fill="#575d70">Cash generated since launch (cumulative free cash flow, Years 1&#8211;5)</text>
+<polyline points="92.0,327.4 224.0,310.6 356.0,262.0 488.0,174.1 620.0,42.4" fill="none" stroke="#1baf7a" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="92.0" cy="327.4" r="5" fill="#1baf7a" stroke="#fff" stroke-width="2"><title>Year 1: $105K</title></circle>
+<text x="98.5" y="318.3" text-anchor="start" font-size="13" font-weight="700" fill="#20232e">$105K</text>
+<circle cx="224.0" cy="310.6" r="5" fill="#1baf7a" stroke="#fff" stroke-width="2"><title>Year 2: $777K</title></circle>
+<text x="231.8" y="298.9" text-anchor="start" font-size="13" font-weight="700" fill="#20232e">$777K</text>
+<circle cx="356.0" cy="262.0" r="5" fill="#1baf7a" stroke="#fff" stroke-width="2"><title>Year 3: $2.7M</title></circle>
+<text x="350.8" y="251.6" text-anchor="end" font-size="13" font-weight="700" fill="#20232e">$2.7M</text>
+<circle cx="488.0" cy="174.1" r="5" fill="#1baf7a" stroke="#fff" stroke-width="2"><title>Year 4: $6.2M</title></circle>
+<text x="482.8" y="163.7" text-anchor="end" font-size="13" font-weight="700" fill="#20232e">$6.2M</text>
+<circle cx="620.0" cy="42.4" r="5" fill="#1baf7a" stroke="#fff" stroke-width="2"><title>Year 5: $11.5M</title></circle>
+<text x="614.8" y="32.0" text-anchor="end" font-size="13" font-weight="700" fill="#20232e">$11.5M</text>
+<line x1="179.1" x2="179.1" y1="303.3" y2="329.3" stroke="#1baf7a" stroke-width="3"/>
+<text x="172.6" y="274.7" text-anchor="middle" font-size="13" font-weight="700" fill="#1a7f5a">payback 1.7 yr</text>
 </svg>
-      <figcaption><b>Figure 1.</b> Cumulative unlevered project cash flow. The revised plan needs a quarter of the original start-up cash and
-      breaks even a year earlier. Source: <a href="assets/docs/cupickle-financial-forecast-revised.xlsx">revised financial model (XLSX)</a>; original: <a href="assets/docs/cupickle-financial-forecast.xlsx">original forecast (XLSX)</a>.</figcaption>
+      <figcaption><b>Figure 1.</b> Cash generated since launch (cumulative free cash flow from Year 1) against the $549K Year-0 investment: it passes the investment after 1.8 years. Source: <a href="assets/docs/cupickle-financial-model.xlsx">financial model (XLSX)</a>, sheet &ldquo;DCF&rdquo;.</figcaption>
     </figure>
   </section>
 
@@ -178,13 +172,13 @@
     <div class="table-wrap"><table>
       <thead><tr><th>Analysis</th><th>Key result</th><th>Detail</th></tr></thead>
       <tbody>
-        <tr><td>Market</td><td>24.3M U.S. players; 3.75M serviceable; the need is supported, willingness to pay $249 is not yet tested</td><td><a href="business-opportunity.html">Opportunity</a></td></tr>
+        <tr><td>Market</td><td>24.3M U.S. players; 3.75M serviceable; target 5% of them in five years; willingness to pay $249 not yet tested</td><td><a href="business-opportunity.html#market">Opportunity</a></td></tr>
         <tr><td>Proof of concept</td><td>Builds and runs; single-press grading of 6 good vs. 6 worn balls inconclusive</td><td><a href="validation.html#poc-results">POC results</a></td></tr>
-        <tr><td>Mass manufacturing</td><td>Contract-machined aluminium, contract-molded case; in-house 14-min assembly and calibration</td><td><a href="manufacturing.html">Manufacturing</a></td></tr>
-        <tr><td>Cost model</td><td>Materials 48% of fully loaded cost; electronics the largest block</td><td><a href="cost-model.html">Cost Model</a></td></tr>
-        <tr><td>Five-year forecast and DCF</td><td>Revenue $3.93M; NPV +$174K; IRR 31%</td><td><a href="financial-forecast.html#dcf">DCF</a></td></tr>
-        <tr><td>Cash balance</td><td>Low point $51K in Year 1 with $251K raised</td><td><a href="financial-forecast.html#cash">Cash balance</a></td></tr>
-        <tr><td>Risk</td><td>Positive with a $100/h shop rate or a 30% discount rate; break-even with sales &minus;30%; negative below $224</td><td><a href="financial-forecast.html#scenarios">Scenarios</a></td></tr>
+        <tr><td>Mass manufacturing</td><td>Stamped plates on an owned 200-ton press; contract-molded case; 12-min in-house assembly and calibration; one shift to Year 5</td><td><a href="manufacturing.html">Manufacturing</a></td></tr>
+        <tr><td>Cost model</td><td>$94.81 to make; electronics the largest block; fully loaded $153.97 in Year 5</td><td><a href="cost-model.html">Cost Model</a></td></tr>
+        <tr><td>Five-year forecast and DCF</td><td>Revenue $46.69M; NPV +$5.96M; IRR 129%; positive every year</td><td><a href="financial-forecast.html#dcf">DCF</a></td></tr>
+        <tr><td>Cash balance</td><td>Low point $51,264 at the end of Year 0 with $600K raised; rising every quarter after</td><td><a href="financial-forecast.html#cash">Cash balance</a></td></tr>
+        <tr><td>Risk</td><td>NPV positive down to $152 and with half the sales; negative only on the old 1,200&ndash;5,000 volume</td><td><a href="financial-forecast.html#scenarios">Scenarios</a></td></tr>
       </tbody></table></div>
   </section>
 
@@ -194,26 +188,28 @@
       <thead><tr><th>Risk</th><th>Consequence</th><th>Mitigation</th></tr></thead>
       <tbody>
         <tr><td>Grading not proven (POC inconclusive)</td><td>No product without it</td><td>Spherical seat so the press lands on the top centre; test a 4&ndash;5 mm press against 2 mm; then the blind bounce test</td></tr>
-        <tr><td>Players will not pay $249</td><td>NPV negative below $224</td><td>Willingness-to-pay study with frequent players before tooling</td></tr>
-        <tr><td>Bought-in parts quote above the model</td><td>Every +$10/unit costs about $86K of NPV; NPV reaches zero at +$20/unit (about $58 per part set)</td><td>Quote the drawing set at 1,000 and 5,000 pieces from two suppliers per part family</td></tr>
-        <tr><td>Contract quotes above $70/h</td><td>At $100/h NPV falls to +$68K</td><td>Quote two shops per part family</td></tr>
-        <tr><td>Early liquidity</td><td>Cash low point $51K in Year 1</td><td>Stage the raise; keep the $50K reserve</td></tr>
+        <tr><td>5% share not reached</td><td>Half the sales still gives NPV +$2.3M; the old 1,200&ndash;5,000 ramp gives &minus;$752K</td><td>Pre-orders through clubs before dies are ordered; partner with a paddle or ball brand for reach</td></tr>
+        <tr><td>Players will not pay $249</td><td>Year 1 turns negative below $212; NPV negative below $152</td><td>Willingness-to-pay study with frequent players before tooling</td></tr>
+        <tr><td>Electronics quote above the model</td><td>+$20/unit cuts NPV to +$4.5M</td><td>OEM quotes for motor, PCB and display at 50,000 pieces</td></tr>
+        <tr><td>Press, die or mold over budget</td><td>Twice the estimate: NPV +$5.8M, Year-0 need $800K</td><td>Quote two die shops; used press with inspection</td></tr>
+        <tr><td>Launch liquidity</td><td>Cash low $51,264 before the first sales quarter</td><td>Second tranche only at the production gate; pre-orders</td></tr>
       </tbody></table></div>
   </section>
 
   <section class="section" id="recommendation">
     <h2>Investment recommendation</h2>
     <div class="callout">
-      <span class="callout-title">Recommendation: additional engineering and validation before production investment</span>
-      <p><strong>The team recommends an investment of $100,000 to support</strong> the spherical-seat redesign, a repeat POC grading test at 2 mm and 4&ndash;5 mm,
-      the blind bounce-test validation, a willingness-to-pay study and contract-manufacturing quotes, <strong>because the analysis projects</strong>
-      a positive NPV (+$174K at 12%, IRR 31%, break-even Year 4) with only $251K of total funding, while the proof of concept has not yet shown
-      that one press can tell a good ball from a worn one.</p>
-      <p><strong>Release the remaining $150K production tranche only if:</strong> (1) the redesigned POC separates good from worn balls and grades
-      &ge; 90% of 20 blind balls like the USA Pickleball bounce test; (2) frequent players confirm willingness to pay &ge; $229; (3) shop quotes keep
-      bought-in fabrication at or below about $100 per machine-hour; (4) quoted custom parts stay under about $58 per unit set (NPV zero there).</p>
+      <span class="callout-title">Recommendation: proceed, in two tranches</span>
+      <p><strong>The team recommends an investment of $600,000 to support</strong> validation and launch ($150K now: spherical-seat redesign, repeat POC
+      grading test at 2 mm and 4&ndash;5 mm, blind bounce-test validation, willingness-to-pay study, certification and a 50-unit pilot) and an in-house stamping,
+      assembly and calibration plant ($450K: press, dies, mold, stations and first inventory) <strong>because the analysis projects</strong> an NPV of
+      +$5.96M at 15% (IRR 129%), payback in Year 2 and positive cash flow in every year from a 5,000-unit start, with the cash balance never below $51,264.</p>
+      <p><strong>Release the $450K production tranche only if:</strong> (1) the redesigned POC separates good from worn balls and grades
+      &ge; 90% of 20 blind balls like the USA Pickleball bounce test; (2) frequent players confirm willingness to pay &ge; $212; (3) club and retail
+      pre-orders or letters of intent cover at least half of Year 1 (2,500 units); (4) press, die and electronics quotes stay within the scenario limits above.</p>
     </div>
-    <p>Spreadsheets: <a href="assets/docs/cupickle-financial-forecast-revised.xlsx">revised financial model (XLSX)</a> (every change listed on its &ldquo;Read Me &amp; Revisions&rdquo; sheet) &middot; <a href="assets/docs/cupickle-cost-model.xlsx">original cost model (XLSX)</a> &middot; <a href="assets/docs/cupickle-financial-forecast.xlsx">original forecast (XLSX)</a>.</p>
+    <p>Spreadsheets: <a href="assets/docs/cupickle-financial-model.xlsx">financial model (XLSX)</a>, course template tabs BoM, Manufacturing Costs, Process Flow, Manufacturing Layout, Product Cost Summary, DCF, Proforma, Bar Chart, plus Inputs and Scenarios (changes listed on &ldquo;Read Me&rdquo;) &middot;
+    earlier versions: <a href="assets/docs/cupickle-financial-forecast-revised.xlsx">contract-machining model</a>, <a href="assets/docs/cupickle-cost-model.xlsx">original cost model</a>, <a href="assets/docs/cupickle-financial-forecast.xlsx">original forecast</a>.</p>
   </section>
 
   <nav class="pager" aria-label="Section navigation">
